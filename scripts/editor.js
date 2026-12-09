@@ -383,6 +383,25 @@ function resetImagePicker() {
   clearChildren(document.getElementById("new-image-previews"));
 }
 
+function specInputs() {
+  return document.querySelectorAll("#vehicle-form [data-spec]");
+}
+
+function fillSpecFields(specs) {
+  specInputs().forEach((input) => {
+    input.value = (specs && specs[input.dataset.spec]) || "";
+  });
+}
+
+function readSpecFields() {
+  const specs = {};
+  specInputs().forEach((input) => {
+    const value = input.value.trim();
+    if (value) specs[input.dataset.spec] = value;
+  });
+  return specs;
+}
+
 function openAddForm() {
   editingId = null;
   resetImagePicker();
@@ -394,6 +413,7 @@ function openAddForm() {
   document.getElementById("field-category").value = categories[0] ? categories[0].id : "";
   document.getElementById("field-country").value = countries[0] ? countries[0].id : "";
   document.getElementById("field-aliases").value = "";
+  fillSpecFields(null);
   clearChildren(document.getElementById("existing-image-gallery"));
   document.getElementById("vehicle-form").classList.remove("hidden");
   document.getElementById("field-name").focus();
@@ -410,6 +430,7 @@ function openEditForm(vehicle) {
   document.getElementById("field-category").value = vehicle.category;
   document.getElementById("field-country").value = vehicle.country;
   document.getElementById("field-aliases").value = (vehicle.aliases || []).join(", ");
+  fillSpecFields(vehicle.specs);
   renderExistingImageGallery(vehicle);
   document.getElementById("vehicle-form").classList.remove("hidden");
   document.getElementById("vehicle-form").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -459,6 +480,8 @@ async function handleFormSubmit(event) {
 
   const vehicle = { id, name, category, country, images };
   if (aliases.length) vehicle.aliases = aliases;
+  const specs = readSpecFields();
+  if (Object.keys(specs).length) vehicle.specs = specs;
 
   if (previous) {
     vehicles = vehicles.map((v) => (v.id === editingId ? vehicle : v));

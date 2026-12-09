@@ -15,7 +15,16 @@
       "ah64",
       "apache",
       "AH-64"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm M230",
+      "armementSecondaire": "Missiles antichars Hellfire, missiles Stinger, roquettes 70 mm (Spike en option)",
+      "equipage": "2",
+      "masse": "5,2 t à vide, 10,4 t maximum",
+      "vitesse": "293 km/h",
+      "autonomie": "476 km",
+      "utilisateurs": "États-Unis, Royaume-Uni, Israël, Pays-Bas, Japon, Inde, Égypte, Arabie saoudite, Corée du Sud"
+    }
   },
   {
     "id": "2a65",
@@ -28,7 +37,14 @@
       "img/artillerie/2a65-3.jpg",
       "img/artillerie/2a65-4.jpg",
       "img/artillerie/2a65-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier remorqué 152 mm",
+      "equipage": "6 à 11",
+      "masse": "6,8 t",
+      "autonomie": "24,7 km",
+      "utilisateurs": "Russie, Ukraine, Biélorussie, Géorgie, Kazakhstan, Syrie, Turkménistan"
+    }
   },
   {
     "id": "2s1",
@@ -41,7 +57,15 @@
       "img/artillerie/2s1-3.jpg",
       "img/artillerie/2s1-4.jpeg",
       "img/artillerie/2s1-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier 122 mm 2A31",
+      "equipage": "4",
+      "masse": "16 t",
+      "vitesse": "60 km/h sur route, 30 km/h en tout-terrain, 4,5 km/h sur l'eau",
+      "autonomie": "15,3 km (21,9 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Russie, Ukraine, Pologne et une trentaine de pays"
+    }
   },
   {
     "id": "2s3",
@@ -54,7 +78,16 @@
       "img/artillerie/2s3-3.jpg",
       "img/artillerie/2s3-4.jpeg",
       "img/artillerie/2s3-5.jpeg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier 152 mm D-22",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "28 t",
+      "vitesse": "63 km/h sur route, 45 km/h en tout-terrain",
+      "autonomie": "18,5 km (24 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Russie, Ukraine, Syrie, Irak"
+    }
   },
   {
     "id": "2s5",
@@ -67,7 +100,16 @@
       "img/artillerie/2s5-3.jpg",
       "img/artillerie/2s5-4.jpg",
       "img/artillerie/2s5-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 152 mm 2A37",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "5",
+      "masse": "28,2 t",
+      "vitesse": "62 km/h sur route",
+      "autonomie": "28,4 km (33 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Russie, Biélorussie, Ukraine, Érythrée"
+    }
   },
   {
     "id": "2s7",
@@ -80,7 +122,15 @@
       "img/artillerie/2s7-3.jpg",
       "img/artillerie/2s7-4.jpg",
       "img/artillerie/2s7-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 203 mm 2A44",
+      "equipage": "7 à bord (14 servants au total)",
+      "masse": "46,5 t",
+      "vitesse": "50 km/h",
+      "autonomie": "37,5 km (47,5 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Russie, Ukraine, Azerbaïdjan, Géorgie, Angola, Corée du Nord"
+    }
   },
   {
     "id": "2s19",
@@ -93,7 +143,16 @@
       "img/artillerie/2s19-3.jpg",
       "img/artillerie/2s19-4.jpg",
       "img/artillerie/2s19-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier 152 mm 2A64",
+      "armementSecondaire": "Mitrailleuse 12,7 mm",
+      "equipage": "5",
+      "masse": "42 t",
+      "vitesse": "60 km/h",
+      "autonomie": "24,7 km (29 km avec obus à culot réduit, 36 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Russie, Ukraine, Azerbaïdjan, Géorgie, Éthiopie, Venezuela"
+    }
   },
   {
     "id": "2s35",
@@ -106,7 +165,16 @@
       "img/artillerie/2s35-3.jpg",
       "img/artillerie/2s35-4.jpg",
       "img/artillerie/2s35-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier 152 mm 2A88",
+      "armementSecondaire": "Mitrailleuse 12,7 mm téléopérée",
+      "equipage": "2 à 3",
+      "masse": "48 à 55 t",
+      "vitesse": "60 km/h",
+      "autonomie": "Jusqu'à 80 km (obus à propulsion additionnelle)",
+      "utilisateurs": "Russie (service limité)"
+    }
   },
   {
     "id": "122d30",
@@ -119,7 +187,14 @@
       "img/artillerie/122d30-3.jpeg",
       "img/artillerie/122d30-4.jpg",
       "img/artillerie/122d30-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier remorqué 122 mm",
+      "equipage": "1 + 7",
+      "masse": "3,21 t",
+      "autonomie": "15,4 km (21,9 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Russie, Ukraine et plus de 60 pays"
+    }
   },
   {
     "id": "130m46",
@@ -132,7 +207,14 @@
       "img/artillerie/130m46-3.jpg",
       "img/artillerie/130m46-4.jpg",
       "img/artillerie/130m46-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon remorqué 130 mm",
+      "equipage": "8",
+      "masse": "7,7 t",
+      "autonomie": "27,15 km (35 km avec obus à culot réduit, 44 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Russie, Inde, Corée du Nord, Égypte, Syrie, Chine, Iran, Ukraine et une trentaine d'autres pays"
+    }
   },
   {
     "id": "152d20",
@@ -145,7 +227,14 @@
       "img/artillerie/152d20-3.jpg",
       "img/artillerie/152d20-4.jpg",
       "img/artillerie/152d20-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier remorqué 152 mm",
+      "equipage": "8",
+      "masse": "5,7 t",
+      "autonomie": "17,4 km (24 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Russie, Ukraine, Chine (Type 66)"
+    }
   },
   {
     "id": "m109",
@@ -158,7 +247,16 @@
       "img/artillerie/m109-3.jpg",
       "img/artillerie/m109-4.jpg",
       "img/artillerie/m109-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier 155 mm",
+      "armementSecondaire": "Mitrailleuse 12,7 mm M2",
+      "equipage": "4 (A6/A7) à 6 (premières versions)",
+      "masse": "25 à 29 t (A5/A6), 38 t (A7)",
+      "vitesse": "56 km/h",
+      "autonomie": "18 à 30 km selon version et obus (40 km avec obus guidé Excalibur)",
+      "utilisateurs": "États-Unis, Israël, Norvège, Corée du Sud et plus de 30 pays"
+    }
   },
   {
     "id": "155m777",
@@ -174,7 +272,14 @@
     ],
     "aliases": [
       "M777"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier remorqué ultra-léger 155 mm",
+      "equipage": "7 + 1",
+      "masse": "4,2 t",
+      "autonomie": "21 à 30 km (40 km avec obus guidé Excalibur)",
+      "utilisateurs": "États-Unis, Canada, Australie, Inde, Ukraine, Colombie, Arabie saoudite"
+    }
   },
   {
     "id": "pzh2000",
@@ -187,7 +292,16 @@
       "img/artillerie/pzh2000-3.jpg",
       "img/artillerie/pzh2000-4.jpeg",
       "img/artillerie/pzh2000-5.jpeg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier 155 mm L52",
+      "armementSecondaire": "Mitrailleuse 7,62 mm MG3",
+      "equipage": "5",
+      "masse": "55,8 t",
+      "vitesse": "67 km/h sur route, 45 km/h en tout-terrain",
+      "autonomie": "30 km (40 km avec obus à culot réduit, 54 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Allemagne, Pays-Bas, Italie, Grèce, Lituanie, Hongrie, Croatie, Qatar, Ukraine"
+    }
   },
   {
     "id": "ariete",
@@ -200,7 +314,16 @@
       "img/chars/ariete-3.jpg",
       "img/chars/ariete-4.jpg",
       "img/chars/ariete-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 120 mm",
+      "armementSecondaire": "2 mitrailleuses 7,62 mm",
+      "equipage": "4",
+      "masse": "54 t",
+      "vitesse": "65 km/h",
+      "autonomie": "600 km",
+      "utilisateurs": "Italie"
+    }
   },
   {
     "id": "bat-2",
@@ -216,7 +339,14 @@
     ],
     "aliases": [
       "BAT2"
-    ]
+    ],
+    "specs": {
+      "equipage": "2",
+      "masse": "39,7 t",
+      "vitesse": "60 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "bmd-1",
@@ -232,7 +362,16 @@
     ],
     "aliases": [
       "BMD1"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 73 mm 2A28 ; missile antichar 9M14 Malyutka",
+      "armementSecondaire": "3 mitrailleuses 7,62 mm",
+      "equipage": "2 + 6 passagers",
+      "masse": "7,5 t",
+      "vitesse": "80 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "600 km",
+      "utilisateurs": "Russie, Arménie, Azerbaïdjan, Moldavie, Ouzbékistan, Turkménistan, Cuba"
+    }
   },
   {
     "id": "bmd-2",
@@ -248,7 +387,16 @@
     ],
     "aliases": [
       "BMD2"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm 2A42 ; missiles antichars Konkurs",
+      "armementSecondaire": "2 mitrailleuses 7,62 mm",
+      "equipage": "2 + 6 passagers",
+      "masse": "11,5 t",
+      "vitesse": "80 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "450 km",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "bmd-3",
@@ -264,7 +412,16 @@
     ],
     "aliases": [
       "BMD3"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm 2A42 ; missiles antichars Konkurs ou Fagot",
+      "armementSecondaire": "Lance-grenades 30 mm AGS-17 ; mitrailleuses 7,62 mm et 5,45 mm",
+      "equipage": "3 + 4 passagers",
+      "masse": "12,9 t",
+      "vitesse": "70 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "bmd-4",
@@ -280,7 +437,16 @@
     ],
     "aliases": [
       "BMD4"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 100 mm 2A70 (tir de missiles) ; canon 30 mm 2A72",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 5 passagers",
+      "masse": "13,6 t (BMD-4M)",
+      "vitesse": "70 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "bmp-1",
@@ -296,7 +462,16 @@
     ],
     "aliases": [
       "BMP1"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 73 mm 2A28 ; missile antichar 9M14 Malyutka",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 8 passagers",
+      "masse": "13,2 t",
+      "vitesse": "65 km/h sur route, 7 km/h sur l'eau",
+      "autonomie": "600 km",
+      "utilisateurs": "Russie, Ukraine et plus de 40 pays"
+    }
   },
   {
     "id": "bmp-2",
@@ -312,7 +487,16 @@
     ],
     "aliases": [
       "BMP2"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm 2A42 ; missiles antichars Fagot ou Konkurs",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 7 passagers",
+      "masse": "14,3 t",
+      "vitesse": "65 km/h",
+      "autonomie": "600 km",
+      "utilisateurs": "Russie, Ukraine, Inde et plus de 30 pays"
+    }
   },
   {
     "id": "bmp-3",
@@ -328,7 +512,16 @@
     ],
     "aliases": [
       "BMP3"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 100 mm 2A70 (tir de missiles) ; canon 30 mm 2A72",
+      "armementSecondaire": "3 mitrailleuses 7,62 mm",
+      "equipage": "3 + 7 passagers",
+      "masse": "18,7 t",
+      "vitesse": "72 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "600 km",
+      "utilisateurs": "Russie, Émirats arabes unis, Koweït, Indonésie, Azerbaïdjan, Venezuela, Ukraine"
+    }
   },
   {
     "id": "bmr-600",
@@ -344,7 +537,15 @@
     ],
     "aliases": [
       "BMR600"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm, 7,62 mm ou lance-grenades 40 mm selon version",
+      "equipage": "2 + 11 passagers",
+      "masse": "14 t",
+      "vitesse": "100 km/h",
+      "autonomie": "1 000 km",
+      "utilisateurs": "Espagne, Égypte, Arabie saoudite, Maroc, Pérou"
+    }
   },
   {
     "id": "bradley",
@@ -357,7 +558,16 @@
       "img/vbci/bradley-3.jpg",
       "img/vbci/bradley-4.jpg",
       "img/vbci/bradley-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 25 mm M242 Bushmaster ; missiles antichars TOW",
+      "armementSecondaire": "Mitrailleuse 7,62 mm M240",
+      "equipage": "3 + 6 passagers",
+      "masse": "25 t (M2 d'origine) à 33 t (M2A3)",
+      "vitesse": "64 km/h",
+      "autonomie": "480 km",
+      "utilisateurs": "États-Unis, Arabie saoudite, Ukraine, Croatie, Liban"
+    }
   },
   {
     "id": "brdm-2",
@@ -370,7 +580,16 @@
       "img/reco/brdm-2-3.jpg",
       "img/reco/brdm-2-4.jpg",
       "img/reco/brdm-2-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 14,5 mm KPVT",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "7 t",
+      "vitesse": "100 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "750 km",
+      "utilisateurs": "Russie, Ukraine et plus de 40 pays"
+    }
   },
   {
     "id": "brdm-2-at5",
@@ -383,7 +602,15 @@
       "img/reco/brdm-2-at5-3.jpg",
       "img/reco/brdm-2-at5-4.jpg",
       "img/reco/brdm-2-at5-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Lanceur de missiles antichars 9M113 Konkurs (AT-5), 5 missiles",
+      "equipage": "2",
+      "masse": "7 t",
+      "vitesse": "100 km/h",
+      "autonomie": "750 km",
+      "utilisateurs": "Russie, Ukraine, Syrie"
+    }
   },
   {
     "id": "brdm-2-rkh",
@@ -396,7 +623,16 @@
       "img/reco/brdm-2-rkh-3.png",
       "img/reco/brdm-2-rkh-4.jpg",
       "img/reco/brdm-2-rkh-5.png"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 14,5 mm KPVT",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "7 t",
+      "vitesse": "100 km/h",
+      "autonomie": "750 km",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "brm-1",
@@ -412,7 +648,16 @@
     ],
     "aliases": [
       "BRM1"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 73 mm 2A28 Grom",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "6",
+      "masse": "13,2 t",
+      "vitesse": "65 km/h",
+      "autonomie": "600 km",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "brm-3",
@@ -428,7 +673,16 @@
     ],
     "aliases": [
       "BRM3"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm 2A72",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "6",
+      "masse": "19 t",
+      "vitesse": "70 km/h",
+      "autonomie": "600 km",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "btr-60",
@@ -444,7 +698,16 @@
     ],
     "aliases": [
       "BTR60"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 14,5 mm KPVT",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 14 passagers",
+      "masse": "10,3 t",
+      "vitesse": "80 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie (réserve) et plus de 50 pays"
+    }
   },
   {
     "id": "btr-70",
@@ -460,7 +723,16 @@
     ],
     "aliases": [
       "BTR70"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 14,5 mm KPVT (ou 12,7 mm DShK)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 7 passagers",
+      "masse": "11,5 t",
+      "vitesse": "80 km/h",
+      "autonomie": "400 à 600 km",
+      "utilisateurs": "Russie, Ukraine et plus de 20 pays"
+    }
   },
   {
     "id": "btr-80",
@@ -476,7 +748,16 @@
     ],
     "aliases": [
       "BTR80"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 14,5 mm KPVT",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 7 passagers",
+      "masse": "13,6 t",
+      "vitesse": "80 à 90 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "600 km",
+      "utilisateurs": "Russie, Ukraine, Kazakhstan et plus de 30 pays"
+    }
   },
   {
     "id": "btr-80a",
@@ -492,7 +773,16 @@
     ],
     "aliases": [
       "BTR80A"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm 2A72",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 7 passagers",
+      "masse": "14,6 t",
+      "vitesse": "80 km/h",
+      "autonomie": "600 km",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "challenger-2",
@@ -508,7 +798,16 @@
     ],
     "aliases": [
       "CHALLENGER"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon rayé 120 mm L30",
+      "armementSecondaire": "2 mitrailleuses 7,62 mm",
+      "equipage": "4",
+      "masse": "64 t (75 t avec blindage additionnel)",
+      "vitesse": "59 km/h",
+      "autonomie": "550 km sur route",
+      "utilisateurs": "Royaume-Uni, Oman, Ukraine"
+    }
   },
   {
     "id": "chieftain",
@@ -521,7 +820,16 @@
       "img/chars/chieftain-3.jpg",
       "img/chars/chieftain-4.jpg",
       "img/chars/chieftain-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon rayé 120 mm L11",
+      "armementSecondaire": "2 mitrailleuses 7,62 mm",
+      "equipage": "4",
+      "masse": "56 t",
+      "vitesse": "43 km/h (Mk 5)",
+      "autonomie": "500 km",
+      "utilisateurs": "Royaume-Uni (retiré), Iran, Irak, Jordanie, Koweït, Oman"
+    }
   },
   {
     "id": "fuchs",
@@ -534,7 +842,15 @@
       "img/vbtt/fuchs-3.jpg",
       "img/vbtt/fuchs-4.jpg",
       "img/vbtt/fuchs-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm MG3 (ou 12,7 mm selon version)",
+      "equipage": "2 + 10 passagers",
+      "masse": "17 t à vide, 23,5 t en ordre de combat",
+      "vitesse": "105 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "Allemagne, Pays-Bas, Arabie saoudite, Émirats arabes unis, Koweït"
+    }
   },
   {
     "id": "warrior",
@@ -547,7 +863,16 @@
       "img/vbci/warrior-3.jpg",
       "img/vbci/warrior-4.jpg",
       "img/vbci/warrior-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm RARDEN",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 7 passagers",
+      "masse": "25,4 t",
+      "vitesse": "75 km/h",
+      "autonomie": "660 km",
+      "utilisateurs": "Royaume-Uni, Koweït"
+    }
   },
   {
     "id": "gmz-3",
@@ -563,7 +888,15 @@
     ],
     "aliases": [
       "GMZ3"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "28,5 t",
+      "vitesse": "60 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie, Ukraine, Biélorussie, Kazakhstan, Moldavie, Turkménistan, Ouzbékistan"
+    }
   },
   {
     "id": "imr-2",
@@ -579,7 +912,15 @@
     ],
     "aliases": [
       "IMR2"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm NSV",
+      "equipage": "2",
+      "masse": "44,3 t",
+      "vitesse": "50 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "ka-50",
@@ -595,7 +936,16 @@
     ],
     "aliases": [
       "KA50"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm 2A42",
+      "armementSecondaire": "12 missiles antichars Vikhr, roquettes 80 mm",
+      "equipage": "1",
+      "masse": "7,7 t à vide, 10,8 t maximum",
+      "vitesse": "315 km/h",
+      "autonomie": "545 km",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "leopard-1",
@@ -608,7 +958,16 @@
       "img/chars/leopard-1-3.jpg",
       "img/chars/leopard-1-4.jpg",
       "img/chars/leopard-1-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 105 mm L7",
+      "armementSecondaire": "2 mitrailleuses 7,62 mm MG3",
+      "equipage": "4",
+      "masse": "42,2 t",
+      "vitesse": "65 km/h",
+      "autonomie": "600 km",
+      "utilisateurs": "Grèce, Turquie, Brésil, Chili, Ukraine"
+    }
   },
   {
     "id": "leopard-2-a5-6",
@@ -621,7 +980,16 @@
       "img/chars/leopard-2-a5-6-3.jpg",
       "img/chars/leopard-2-a5-6-4.jpg",
       "img/chars/leopard-2-a5-6-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 120 mm L44 (A5) / L55 (A6)",
+      "armementSecondaire": "2 mitrailleuses 7,62 mm MG3",
+      "equipage": "4",
+      "masse": "62,3 t (A6)",
+      "vitesse": "70 km/h",
+      "autonomie": "340 km sur route",
+      "utilisateurs": "Allemagne, Pologne, Grèce, Canada, Finlande, Portugal"
+    }
   },
   {
     "id": "m1-abrams",
@@ -637,7 +1005,16 @@
     ],
     "aliases": [
       "ABRAMS"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 120 mm M256",
+      "armementSecondaire": "Mitrailleuse 12,7 mm M2 ; 2 mitrailleuses 7,62 mm M240",
+      "equipage": "4",
+      "masse": "62 à 67 t selon version (66,8 t pour le M1A2 SEPv3)",
+      "vitesse": "67 km/h",
+      "autonomie": "426 km",
+      "utilisateurs": "États-Unis, Égypte, Irak, Koweït, Arabie saoudite, Australie, Pologne, Ukraine"
+    }
   },
   {
     "id": "m60",
@@ -650,7 +1027,16 @@
       "img/chars/m60-3.jpg",
       "img/chars/m60-4.jpg",
       "img/chars/m60-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 105 mm M68",
+      "armementSecondaire": "Mitrailleuse 12,7 mm M85 ; mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "47,7 t (M60A1)",
+      "vitesse": "48 km/h",
+      "autonomie": "480 km",
+      "utilisateurs": "États-Unis (retiré), Égypte, Turquie, Arabie saoudite, Israël, Jordanie, Thaïlande"
+    }
   },
   {
     "id": "m113",
@@ -663,7 +1049,15 @@
       "img/vbtt/m113-3.jpg",
       "img/vbtt/m113-4.jpg",
       "img/vbtt/m113-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm M2",
+      "equipage": "2 + 11 passagers",
+      "masse": "12,3 t (M113A3)",
+      "vitesse": "67,6 km/h sur route, 5,8 km/h sur l'eau",
+      "autonomie": "480 km",
+      "utilisateurs": "États-Unis, Israël, Australie, Égypte, Ukraine et plus de 50 pays"
+    }
   },
   {
     "id": "marder",
@@ -676,7 +1070,16 @@
       "img/vbci/marder-3.jpg",
       "img/vbci/marder-4.jpg",
       "img/vbci/marder-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 20 mm Rh 202 ; missile antichar MILAN",
+      "armementSecondaire": "Mitrailleuse 7,62 mm MG3",
+      "equipage": "3 + 6 passagers",
+      "masse": "33,5 t (1A3)",
+      "vitesse": "65 km/h",
+      "autonomie": "520 km",
+      "utilisateurs": "Allemagne, Chili, Indonésie, Jordanie, Grèce, Ukraine"
+    }
   },
   {
     "id": "mdk-2",
@@ -692,7 +1095,11 @@
     ],
     "aliases": [
       "MDK2"
-    ]
+    ],
+    "specs": {
+      "equipage": "2",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "merkava-3",
@@ -705,7 +1112,16 @@
       "img/chars/merkava-3-3.jpg",
       "img/chars/merkava-3-4.jpg",
       "img/chars/merkava-3-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 120 mm MG251",
+      "armementSecondaire": "2 ou 3 mitrailleuses 7,62 mm ; mortier 60 mm",
+      "equipage": "4",
+      "masse": "65 t",
+      "vitesse": "60 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Israël"
+    }
   },
   {
     "id": "merkava-4",
@@ -718,7 +1134,16 @@
       "img/chars/merkava-4-3.jpg",
       "img/chars/merkava-4-4.jpg",
       "img/chars/merkava-4-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 120 mm MG253",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; 3 mitrailleuses 7,62 mm ; mortier 60 mm",
+      "equipage": "4",
+      "masse": "65 t",
+      "vitesse": "64 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Israël"
+    }
   },
   {
     "id": "mi-24-hind",
@@ -736,7 +1161,16 @@
       "MI24",
       "HIND",
       "MI-24"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm Yak-B (ou canon 23/30 mm selon version)",
+      "armementSecondaire": "Missiles antichars, roquettes 57 et 80 mm, bombes",
+      "equipage": "2 à 3 (+ 8 soldats)",
+      "masse": "8,5 t à vide, 12 t maximum",
+      "vitesse": "320 km/h",
+      "autonomie": "450 km",
+      "utilisateurs": "Russie, Ukraine, Inde, Pologne et plus de 50 pays"
+    }
   },
   {
     "id": "mi-28-havoc",
@@ -754,7 +1188,16 @@
       "MI28",
       "HAVOC",
       "MI-28"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm 2A42",
+      "armementSecondaire": "16 missiles antichars Ataka, roquettes 80 ou 122 mm",
+      "equipage": "2",
+      "masse": "8,6 t à vide, 11,5 t maximum",
+      "vitesse": "320 km/h",
+      "autonomie": "435 km",
+      "utilisateurs": "Russie, Algérie, Irak, Ouganda"
+    }
   },
   {
     "id": "mtlb",
@@ -767,7 +1210,15 @@
       "img/vbtt/mtlb-3.jpg",
       "img/vbtt/mtlb-4.jpg",
       "img/vbtt/mtlb-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm PKT (versions modernisées : 12,7 mm, lance-grenades 30 mm ou canon 30 mm)",
+      "equipage": "2 + 11 passagers",
+      "masse": "11,9 t",
+      "vitesse": "61 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie, Ukraine, Biélorussie, Finlande, Bulgarie, Kazakhstan et une quinzaine d'autres pays"
+    }
   },
   {
     "id": "mtu-72",
@@ -783,7 +1234,15 @@
     ],
     "aliases": [
       "MTU72"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun (pose un pont de 20 m)",
+      "equipage": "2",
+      "masse": "40 t",
+      "vitesse": "60 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "patria-xa180",
@@ -799,7 +1258,15 @@
     ],
     "aliases": [
       "XA180"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm",
+      "equipage": "2 + 16 passagers",
+      "masse": "13,5 t",
+      "vitesse": "105 km/h sur route, 9 km/h sur l'eau",
+      "autonomie": "850 km",
+      "utilisateurs": "Finlande, Norvège, Suède, Pays-Bas, Estonie"
+    }
   },
   {
     "id": "piranha-3",
@@ -815,7 +1282,15 @@
     ],
     "aliases": [
       "PIRANHA"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Variable selon version (mitrailleuse 12,7 mm, lance-grenades ou missiles TOW)",
+      "equipage": "3 + 5 passagers",
+      "masse": "À partir de 9,3 t selon version",
+      "vitesse": "100 km/h",
+      "autonomie": "780 km",
+      "utilisateurs": "Suisse, Belgique, Danemark, Irlande, Suède, Roumanie, Brésil"
+    }
   },
   {
     "id": "plz-07",
@@ -831,7 +1306,16 @@
     ],
     "aliases": [
       "PLZ07"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier 122 mm",
+      "armementSecondaire": "Mitrailleuse 12,7 mm",
+      "equipage": "5",
+      "masse": "24,5 t",
+      "vitesse": "65 km/h",
+      "autonomie": "18 km (22 km avec obus à culot réduit, 27 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Chine"
+    }
   },
   {
     "id": "pt-91",
@@ -847,7 +1331,16 @@
     ],
     "aliases": [
       "PT91"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 125 mm 2A46",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "45,9 t",
+      "vitesse": "60 km/h",
+      "autonomie": "650 km (700 km avec réservoirs)",
+      "utilisateurs": "Pologne, Malaisie, Ukraine"
+    }
   },
   {
     "id": "pts-02",
@@ -863,7 +1356,15 @@
     ],
     "aliases": [
       "PTS02"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun",
+      "equipage": "2",
+      "masse": "25,6 t",
+      "vitesse": "60 km/h sur route, 15 km/h sur l'eau",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "puma",
@@ -875,7 +1376,16 @@
       "img/vbci/puma-2.png",
       "img/vbci/puma-4.jpg",
       "img/vbci/puma-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm MK30-2/ABM ; missile antichar Spike-LR",
+      "armementSecondaire": "Mitrailleuse 5,56 mm MG4",
+      "equipage": "3 + 6 passagers",
+      "masse": "31,4 t (protection A) à 43 t (protection C)",
+      "vitesse": "70 km/h",
+      "autonomie": "600 km",
+      "utilisateurs": "Allemagne"
+    }
   },
   {
     "id": "pzm",
@@ -891,7 +1401,12 @@
     ],
     "aliases": [
       "PZM2"
-    ]
+    ],
+    "specs": {
+      "equipage": "2",
+      "masse": "12,8 t",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "scimitar",
@@ -904,7 +1419,16 @@
       "img/reco/scimitar-3.jpg",
       "img/reco/scimitar-4.jpg",
       "img/reco/scimitar-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm RARDEN",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "7,8 t",
+      "vitesse": "80 km/h",
+      "autonomie": "450 km",
+      "utilisateurs": "Lettonie, Ukraine, Honduras, Nigeria, Jordanie"
+    }
   },
   {
     "id": "stryker",
@@ -917,7 +1441,15 @@
       "img/vbtt/stryker-3.jpg",
       "img/vbtt/stryker-4.jpg",
       "img/vbtt/stryker-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelleau téléopéré : mitrailleuse 12,7 mm M2 ou lance-grenades 40 mm Mk 19",
+      "equipage": "2 + 9 passagers",
+      "masse": "16,5 t (transport de troupes) à 18,8 t (canon automoteur)",
+      "vitesse": "97 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "États-Unis, Bulgarie, Ukraine"
+    }
   },
   {
     "id": "t-55",
@@ -933,7 +1465,16 @@
     ],
     "aliases": [
       "T55"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon rayé 100 mm D-10T",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm DShK",
+      "equipage": "4",
+      "masse": "36 t",
+      "vitesse": "51 km/h",
+      "autonomie": "325 km (610 km avec réservoirs)",
+      "utilisateurs": "Russie (réserve), Ukraine, Inde, Vietnam, Angola et une cinquantaine d'armées au total"
+    }
   },
   {
     "id": "t-62",
@@ -949,7 +1490,16 @@
     ],
     "aliases": [
       "T62"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 115 mm U-5TS",
+      "armementSecondaire": "Mitrailleuse 7,62 mm PKT ; mitrailleuse 12,7 mm DShK (selon version)",
+      "equipage": "4",
+      "masse": "37 t",
+      "vitesse": "50 km/h",
+      "autonomie": "450 km",
+      "utilisateurs": "Russie, Syrie, Corée du Nord, Égypte, Iran, Vietnam, Algérie, Cuba"
+    }
   },
   {
     "id": "t-64",
@@ -961,7 +1511,16 @@
       "img/chars/t-64-5.jpg",
       "img/chars/t-64-3.jpg",
       "img/chars/t-64-5.webp"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A46 (tir de missiles)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
+      "equipage": "3",
+      "masse": "42,5 t (T-64B)",
+      "vitesse": "60 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Ukraine, Russie, Ouzbékistan, RD Congo"
+    }
   },
   {
     "id": "t-72",
@@ -974,7 +1533,16 @@
       "img/chars/t-72-3.jpg",
       "img/chars/t-72-4.jpg",
       "img/chars/t-72-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A46M",
+      "armementSecondaire": "Mitrailleuse 7,62 mm PKT ; mitrailleuse 12,7 mm",
+      "equipage": "3",
+      "masse": "44,5 t (T-72B)",
+      "vitesse": "60 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie, Ukraine, Syrie, Inde, Pologne, Iran et plus de 40 pays"
+    }
   },
   {
     "id": "t-80",
@@ -987,7 +1555,16 @@
       "img/chars/t-80-3.jpg",
       "img/chars/t-80-4.jpg",
       "img/chars/t-80-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A46 (tir de missiles)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
+      "equipage": "3",
+      "masse": "42,5 t",
+      "vitesse": "70 km/h (turbine à gaz)",
+      "autonomie": "335 km",
+      "utilisateurs": "Russie, Ukraine, Biélorussie, Kazakhstan, Ouzbékistan"
+    }
   },
   {
     "id": "t-90",
@@ -1000,7 +1577,16 @@
       "img/chars/t-90-3.jpg",
       "img/chars/t-90-4.jpg",
       "img/chars/t-90-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A46M-5 (tir de missiles)",
+      "armementSecondaire": "Mitrailleuse 12,7 mm Kord ; mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "46,5 t (T-90A)",
+      "vitesse": "60 km/h",
+      "autonomie": "550 km",
+      "utilisateurs": "Russie, Inde, Algérie, Azerbaïdjan, Irak, Vietnam, Turkménistan, Arménie"
+    }
   },
   {
     "id": "t-14",
@@ -1016,7 +1602,16 @@
     ],
     "aliases": [
       "T14"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A82-1M (tourelle téléopérée)",
+      "armementSecondaire": "Mitrailleuse 12,7 mm Kord ; mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "55 t",
+      "vitesse": "75 à 80 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie (pré-série)"
+    }
   },
   {
     "id": "t-72-b3",
@@ -1029,7 +1624,16 @@
       "img/chars/t-72-b3-3.jpg",
       "img/chars/t-72-b3-4.jpg",
       "img/chars/t-72-b3-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A46M-5 (tir de missiles)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm PKT ; mitrailleuse 12,7 mm Kord",
+      "equipage": "3",
+      "masse": "Environ 45 t",
+      "vitesse": "60 km/h",
+      "autonomie": "Jusqu'à 700 km",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "tmm-3",
@@ -1045,7 +1649,15 @@
     ],
     "aliases": [
       "TMM3"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun (pont mécanisé de 4 travées de 10,5 m)",
+      "equipage": "3",
+      "masse": "20 t",
+      "vitesse": "60 km/h",
+      "autonomie": "530 km",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "tmm-6",
@@ -1061,7 +1673,12 @@
     ],
     "aliases": [
       "TMM6"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun (pont mécanisé)",
+      "equipage": "3",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "ztz-98",
@@ -1076,7 +1693,16 @@
     ],
     "aliases": [
       "ZTZ98"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "51 t",
+      "vitesse": "76 km/h",
+      "autonomie": "600 à 650 km",
+      "utilisateurs": "Chine"
+    }
   },
   {
     "id": "ztz-99",
@@ -1092,7 +1718,16 @@
     ],
     "aliases": [
       "ZTZ99"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "Environ 55 t",
+      "vitesse": "76 km/h",
+      "autonomie": "600 à 650 km",
+      "utilisateurs": "Chine"
+    }
   },
   {
     "id": "100-t12",
@@ -1105,7 +1740,14 @@
       "img/autres/100-t12-3.jpg",
       "img/autres/100-t12-4.jpg",
       "img/autres/100-t12-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse remorqué 100 mm",
+      "equipage": "6",
+      "masse": "2,75 t",
+      "autonomie": "3 km en tir direct (8,2 km en tir indirect)",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "2a45",
@@ -1118,7 +1760,14 @@
       "img/autres/2a45-3.jpg",
       "img/autres/2a45-4.jpg",
       "img/autres/2a45-5.png"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse remorqué 125 mm (tir de missiles)",
+      "equipage": "7",
+      "masse": "6,5 t (6,8 t en version automotrice)",
+      "autonomie": "2 km en tir direct (5 km avec le missile 9M119, 12 km en tir explosif)",
+      "utilisateurs": "Russie, Ukraine, Viêt Nam, Mexique"
+    }
   },
   {
     "id": "2s25",
@@ -1131,7 +1780,16 @@
       "img/artillerie/2s25-3.jpg",
       "img/artillerie/2s25-4.jpg",
       "img/artillerie/2s25-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A75 (tir de missiles)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "18 t",
+      "vitesse": "70 km/h sur route, 45 km/h en tout-terrain, 10 km/h sur l'eau",
+      "autonomie": "Environ 4 km en tir direct (5 km au missile)",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "2s9",
@@ -1144,7 +1802,15 @@
       "img/artillerie/2s9-3.jpg",
       "img/artillerie/2s9-4.jpg",
       "img/artillerie/2s9-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mortier-canon 120 mm 2A60",
+      "equipage": "4",
+      "masse": "8,7 t",
+      "vitesse": "60 km/h sur route, 9 km/h sur l'eau",
+      "autonomie": "8,8 km (12,8 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Russie, Ukraine, Biélorussie, Azerbaïdjan, Syrie, Venezuela et d'autres pays de l'ex-URSS"
+    }
   },
   {
     "id": "aav7",
@@ -1157,7 +1823,15 @@
       "img/vbtt/aav7-3.jpg",
       "img/vbtt/aav7-4.avif",
       "img/vbtt/aav7-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Lance-grenades 40 mm Mk 19 ; mitrailleuse 12,7 mm M2",
+      "equipage": "3 + 21 passagers",
+      "masse": "29,1 t",
+      "vitesse": "72 km/h sur route, 13 km/h sur l'eau",
+      "autonomie": "480 km",
+      "utilisateurs": "États-Unis (Marines), Argentine, Brésil, Corée du Sud, Indonésie, Italie, Japon, Philippines, Taïwan, Thaïlande"
+    }
   },
   {
     "id": "ah-1-cobra",
@@ -1174,7 +1848,16 @@
     "aliases": [
       "AH-1",
       "AH1"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 20 mm M197",
+      "armementSecondaire": "Missiles TOW ou Hellfire, roquettes 70 mm, missiles AIM-9",
+      "equipage": "2",
+      "masse": "4,6 t à vide, 6,7 t maximum",
+      "vitesse": "282 km/h",
+      "autonomie": "590 km",
+      "utilisateurs": "Pakistan, Japon, Corée du Sud, Turquie, Taïwan (retiré de l'US Army)"
+    }
   },
   {
     "id": "m3-amphibious-rig",
@@ -1187,7 +1870,15 @@
       "img/genie/m3-amphibious-rig-3.jpg",
       "img/genie/m3-amphibious-rig-4.jpg",
       "img/genie/m3-amphibious-rig-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun",
+      "equipage": "2 à 3",
+      "masse": "Environ 28 t",
+      "vitesse": "80 km/h sur route, 14 km/h sur l'eau",
+      "autonomie": "750 km",
+      "utilisateurs": "Allemagne, Royaume-Uni, Indonésie, Lettonie, Singapour, Corée du Sud, Suède, Taïwan, Ukraine"
+    }
   },
   {
     "id": "amx-10-rc",
@@ -1204,7 +1895,16 @@
     "aliases": [
       "AMX-10",
       "AMX10"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 105 mm F2 à moyenne pression",
+      "armementSecondaire": "Mitrailleuse coaxiale 7,62 mm",
+      "equipage": "4",
+      "masse": "15,8 t (jusqu'à 22 t avec le kit de protection SEPAR)",
+      "vitesse": "85 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "France, Maroc, Qatar, Ukraine, Cameroun"
+    }
   },
   {
     "id": "arjun",
@@ -1217,7 +1917,16 @@
       "img/chars/arjun-3.jpg",
       "img/chars/arjun-4.jpg",
       "img/chars/arjun-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon rayé 120 mm",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "58,5 t",
+      "vitesse": "70 km/h",
+      "autonomie": "450 km",
+      "utilisateurs": "Inde"
+    }
   },
   {
     "id": "as90",
@@ -1230,7 +1939,16 @@
       "img/artillerie/as90-3.jpg",
       "img/artillerie/as90-4.jpg",
       "img/artillerie/as90-5.avif"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier 155 mm L31",
+      "armementSecondaire": "Mitrailleuse 7,62 mm L7",
+      "equipage": "5",
+      "masse": "45 t",
+      "vitesse": "55 km/h",
+      "autonomie": "24,7 km (munition standard)",
+      "utilisateurs": "Royaume-Uni, Ukraine"
+    }
   },
   {
     "id": "k2",
@@ -1243,7 +1961,16 @@
       "img/chars/k2-3.jpg",
       "img/chars/k2-4.jpg",
       "img/chars/k2-5.webp"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 120 mm L55",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "56 t",
+      "vitesse": "70 km/h",
+      "autonomie": "450 km",
+      "utilisateurs": "Corée du Sud, Pologne"
+    }
   },
   {
     "id": "bmo-t",
@@ -1259,7 +1986,14 @@
     ],
     "aliases": [
       "BMOT"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm",
+      "equipage": "2 + 7 passagers",
+      "masse": "46 t",
+      "vitesse": "60 km/h",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "boxer",
@@ -1272,7 +2006,15 @@
       "img/vbci/boxer-3.jpg",
       "img/vbci/boxer-4.jpg",
       "img/vbci/boxer-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Variable selon module (mitrailleuse 7,62 mm à canon 30 mm)",
+      "equipage": "3 + 7 passagers",
+      "masse": "36,5 t (transport de troupes) à 38,5 t (A3)",
+      "vitesse": "103 km/h",
+      "autonomie": "1 050 km maximum (650 km en moyenne)",
+      "utilisateurs": "Allemagne, Pays-Bas, Lituanie, Australie, Royaume-Uni, Ukraine, Qatar"
+    }
   },
   {
     "id": "centauro",
@@ -1285,7 +2027,16 @@
       "img/reco/centauro-3.webp",
       "img/reco/centauro-4.jpg",
       "img/reco/centauro-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 105 mm (120 mm sur le Centauro 2)",
+      "armementSecondaire": "2 mitrailleuses 7,62 mm",
+      "equipage": "4",
+      "masse": "24 t (Centauro 1), 30 t (Centauro 2)",
+      "vitesse": "108 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "Italie, Espagne, Brésil, Oman, Jordanie, Ukraine"
+    }
   },
   {
     "id": "cobra",
@@ -1298,7 +2049,15 @@
       "img/reco/cobra-3.jpg",
       "img/reco/cobra-4.jpg",
       "img/reco/cobra-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm ou lance-grenades 40 mm",
+      "equipage": "1 + 8 passagers",
+      "masse": "6,2 t",
+      "vitesse": "115 km/h",
+      "autonomie": "752 km",
+      "utilisateurs": "Turquie, Géorgie, Bangladesh, Nigeria, Algérie, Azerbaïdjan, Pakistan, Émirats arabes unis et une quinzaine d'autres pays"
+    }
   },
   {
     "id": "cv90",
@@ -1311,7 +2070,16 @@
       "img/vbci/cv90-3.jpg",
       "img/vbci/cv90-4.jpg",
       "img/vbci/cv90-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30, 35 ou 40 mm selon version",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 7 à 8 passagers",
+      "masse": "23 à 38 t selon version",
+      "vitesse": "70 km/h",
+      "autonomie": "900 km sur route",
+      "utilisateurs": "Suède, Norvège, Danemark, Finlande, Pays-Bas, Suisse, Estonie, Slovaquie, Ukraine"
+    }
   },
   {
     "id": "dachs",
@@ -1324,7 +2092,15 @@
       "img/genie/dachs-3.jpg",
       "img/genie/dachs-4.jpg",
       "img/genie/dachs-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm MG3",
+      "equipage": "3",
+      "masse": "43 t",
+      "vitesse": "62 km/h",
+      "autonomie": "650 km",
+      "utilisateurs": "Allemagne, Italie, Norvège, Indonésie, Ukraine et d'autres pays"
+    }
   },
   {
     "id": "dardo",
@@ -1337,7 +2113,16 @@
       "img/vbci/dardo-3.jpg",
       "img/vbci/dardo-4.jpg",
       "img/vbci/dardo-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 25 mm KBA ; missiles antichars TOW",
+      "armementSecondaire": "2 mitrailleuses 7,62 mm",
+      "equipage": "3 + 6 passagers",
+      "masse": "23,4 t",
+      "vitesse": "70 km/h",
+      "autonomie": "600 km",
+      "utilisateurs": "Italie"
+    }
   },
   {
     "id": "dragon",
@@ -1350,7 +2135,16 @@
       "img/vbci/dragon-3.jpg",
       "img/vbci/dragon-4.jpg",
       "img/vbci/dragon-5.webp"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelle téléopérée Guardian 30 avec canon 30 mm",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 8 passagers",
+      "masse": "30 t",
+      "vitesse": "100 km/h",
+      "autonomie": "550 km",
+      "utilisateurs": "Espagne"
+    }
   },
   {
     "id": "eagle-iv",
@@ -1366,7 +2160,15 @@
     ],
     "aliases": [
       "EAGLE 4"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelleau téléopéré 12,7 mm ou 7,62 mm",
+      "equipage": "Jusqu'à 5",
+      "masse": "7,6 t",
+      "vitesse": "110 km/h",
+      "autonomie": "700 km",
+      "utilisateurs": "Allemagne, Danemark"
+    }
   },
   {
     "id": "fennek",
@@ -1379,7 +2181,15 @@
       "img/reco/fennek-3.jpg",
       "img/reco/fennek-4.jpg",
       "img/reco/fennek-5.avif"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Lance-grenades 40 mm GMG ou mitrailleuse 7,62 mm MG3 (version allemande), mitrailleuse 12,7 mm M2 (version néerlandaise)",
+      "equipage": "3",
+      "masse": "9,7 à 10,4 t",
+      "vitesse": "115 km/h",
+      "autonomie": "860 km",
+      "utilisateurs": "Allemagne, Pays-Bas, Qatar, Ukraine"
+    }
   },
   {
     "id": "a129-mangusta",
@@ -1396,7 +2206,16 @@
     "aliases": [
       "A129",
       "MANGUSTA"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 20 mm M197",
+      "armementSecondaire": "8 missiles antichars TOW ou Spike, roquettes 70/81 mm",
+      "equipage": "2",
+      "masse": "2,5 t à vide, 4,6 t maximum",
+      "vitesse": "278 km/h",
+      "autonomie": "510 km",
+      "utilisateurs": "Italie (le T129 est un dérivé turc)"
+    }
   },
   {
     "id": "ch-47-chinook",
@@ -1414,7 +2233,15 @@
       "CH-47",
       "CH47",
       "CHINOOK"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Jusqu'à 3 mitrailleuses 7,62 mm M240 ou Minigun M134",
+      "equipage": "3 (+ 33 à 55 passagers)",
+      "masse": "11,1 t à vide, 24,5 t maximum",
+      "vitesse": "310 km/h",
+      "autonomie": "740 km",
+      "utilisateurs": "États-Unis, Royaume-Uni, Canada, Australie, Pays-Bas, Espagne, Italie, Japon, Inde"
+    }
   },
   {
     "id": "tigre",
@@ -1427,7 +2254,16 @@
       "img/helicopteres/tigre-3.jpg",
       "img/helicopteres/tigre-4.webp",
       "img/helicopteres/tigre-5.webp"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm 30M781",
+      "armementSecondaire": "8 missiles Hellfire, Spike-ER, PARS 3 ou HOT selon le pays ; roquettes 68 mm ; missiles Mistral",
+      "equipage": "2",
+      "masse": "3,1 t à vide, 6,6 t maximum",
+      "vitesse": "290 km/h",
+      "autonomie": "740 km armé (1 130 km en convoyage)",
+      "utilisateurs": "France, Allemagne, Espagne (retiré en Australie)"
+    }
   },
   {
     "id": "mi-8-hip",
@@ -1445,7 +2281,15 @@
       "MI-8",
       "MI8",
       "HIP"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Selon version : jusqu'à 4 t sur 6 points d'emport (roquettes 57 mm, bombes, missiles antichars) et 1 à 2 mitrailleuses de sabord",
+      "equipage": "3 (+ 24 passagers)",
+      "masse": "7,1 t à vide, 13 t maximum",
+      "vitesse": "250 km/h",
+      "autonomie": "495 km",
+      "utilisateurs": "Russie, Ukraine, Inde et plus de 50 pays"
+    }
   },
   {
     "id": "f-16",
@@ -1461,7 +2305,16 @@
     ],
     "aliases": [
       "F16"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 20 mm M61 Vulcan",
+      "armementSecondaire": "Jusqu'à 7,7 t de missiles et bombes sur 9 points d'emport",
+      "equipage": "1 (2 en biplace)",
+      "masse": "8,6 t à vide, 19,2 t maximum",
+      "vitesse": "Mach 2,05 (2 178 km/h)",
+      "autonomie": "4 217 km (convoyage)",
+      "utilisateurs": "États-Unis, Israël, Turquie, Pologne, Grèce, Corée du Sud, Ukraine et plus de 20 pays"
+    }
   },
   {
     "id": "f-35",
@@ -1477,7 +2330,16 @@
     ],
     "aliases": [
       "F35"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 25 mm GAU-22/A (interne sur F-35A)",
+      "armementSecondaire": "Missiles et bombes : 2,6 t en soute, jusqu'à 8,2 t au total avec les points externes",
+      "equipage": "1",
+      "masse": "13,3 t à vide, 29,9 t maximum",
+      "vitesse": "Mach 1,6 (1 976 km/h)",
+      "autonomie": "2 800 km",
+      "utilisateurs": "États-Unis, Royaume-Uni, Italie, Israël, Japon, Australie, Pays-Bas, Norvège, Danemark, Belgique, Pologne, Corée du Sud et d'autres pays"
+    }
   },
   {
     "id": "f-15",
@@ -1493,7 +2355,16 @@
     ],
     "aliases": [
       "F15"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 20 mm M61 Vulcan",
+      "armementSecondaire": "Jusqu'à 7,3 t sur 9 points d'emport (missiles AIM-7, AIM-9, AIM-120) ; plus pour le F-15E",
+      "equipage": "1 (2 sur F-15E)",
+      "masse": "13,2 t à vide, 30,8 t maximum",
+      "vitesse": "Mach 2,5 (2 655 km/h)",
+      "autonomie": "5 600 km (convoyage)",
+      "utilisateurs": "États-Unis, Israël, Arabie saoudite, Japon, Corée du Sud, Qatar"
+    }
   },
   {
     "id": "rafale",
@@ -1506,7 +2377,16 @@
       "img/avions/rafale-3.webp",
       "img/avions/rafale-4.jpg",
       "img/avions/rafale-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm 30M791",
+      "armementSecondaire": "Jusqu'à 9,5 t sur 14 points d'emport (13 sur Rafale M) : Meteor, MICA, SCALP, AASM",
+      "equipage": "1 ou 2",
+      "masse": "9,85 à 10,6 t à vide, 24,5 t maximum",
+      "vitesse": "Mach 1,8 (1 912 km/h)",
+      "autonomie": "3 700 km (convoyage)",
+      "utilisateurs": "France, Inde, Qatar, Égypte, Grèce, Croatie, Émirats arabes unis (Indonésie et Serbie en commande)"
+    }
   },
   {
     "id": "typhoon",
@@ -1519,7 +2399,16 @@
       "img/avions/typhoon-3.avif",
       "img/avions/typhoon-4.jpg",
       "img/avions/typhoon-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 27 mm Mauser BK-27",
+      "armementSecondaire": "Jusqu'à 9 t sur 13 points d'emport",
+      "equipage": "1 ou 2",
+      "masse": "11 t à vide, 23,5 t maximum",
+      "vitesse": "Mach 2,35 (2 495 km/h)",
+      "autonomie": "3 790 km (convoyage)",
+      "utilisateurs": "Allemagne, Royaume-Uni, Italie, Espagne, Autriche, Arabie saoudite, Koweït, Qatar, Oman"
+    }
   },
   {
     "id": "mirage-2000",
@@ -1535,7 +2424,16 @@
     ],
     "aliases": [
       "MIRAGE"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "2 canons 30 mm DEFA 554",
+      "armementSecondaire": "Missiles Magic 2, Super 530, MICA, bombes (jusqu'à 6,3 t)",
+      "equipage": "1 (2 en biplace)",
+      "masse": "7,5 t à vide, 17 t maximum",
+      "vitesse": "Mach 2,2 (2 336 km/h)",
+      "autonomie": "3 335 km (convoyage)",
+      "utilisateurs": "France, Inde, Grèce, Émirats arabes unis, Taïwan, Égypte, Pérou, Ukraine"
+    }
   },
   {
     "id": "mig-29",
@@ -1551,7 +2449,16 @@
     ],
     "aliases": [
       "MIG29"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm GSh-30-1",
+      "armementSecondaire": "Jusqu'à 4 t sur 7 points d'emport",
+      "equipage": "1 (2 en biplace)",
+      "masse": "11 t à vide, 18 t maximum",
+      "vitesse": "Mach 2,3 (2 450 km/h)",
+      "autonomie": "1 430 km (2 100 km avec réservoirs)",
+      "utilisateurs": "Russie, Inde, Ukraine, Pologne, Algérie, Iran, Serbie"
+    }
   },
   {
     "id": "su-27",
@@ -1567,7 +2474,16 @@
     ],
     "aliases": [
       "SU27"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm GSh-30-1",
+      "armementSecondaire": "Jusqu'à 4,4 t de missiles sur 10 points d'emport",
+      "equipage": "1",
+      "masse": "16,4 t à vide, 33 t maximum",
+      "vitesse": "Mach 2,35 (2 500 km/h)",
+      "autonomie": "3 530 km",
+      "utilisateurs": "Russie, Chine, Ukraine, Kazakhstan, Vietnam"
+    }
   },
   {
     "id": "su-35",
@@ -1583,7 +2499,16 @@
     ],
     "aliases": [
       "SU35"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm GSh-30-1",
+      "armementSecondaire": "Jusqu'à 8 t sur 12 points d'emport",
+      "equipage": "1",
+      "masse": "19 t à vide, 34,5 t maximum",
+      "vitesse": "Mach 2,25 (2 400 km/h)",
+      "autonomie": "3 600 km (4 500 km avec réservoirs)",
+      "utilisateurs": "Russie, Chine, Algérie"
+    }
   },
   {
     "id": "j-10",
@@ -1599,7 +2524,16 @@
     ],
     "aliases": [
       "J10"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 23 mm GSh-23",
+      "armementSecondaire": "Jusqu'à 5,6 t sur 11 points d'emport",
+      "equipage": "1",
+      "masse": "14 t maximum (masse à vide non publiée)",
+      "vitesse": "Mach 1,8",
+      "autonomie": "1 850 km (2 950 km en convoyage)",
+      "utilisateurs": "Chine, Pakistan, Ouzbékistan"
+    }
   },
   {
     "id": "ak-47",
@@ -1615,7 +2549,13 @@
     ],
     "aliases": [
       "AK47"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Fusil d'assaut 7,62 × 39 mm, chargeur 30 coups, cadence 600 coups/min",
+      "masse": "3,47 kg (vide)",
+      "autonomie": "350 m",
+      "utilisateurs": "Russie (réserve) et plus de 100 pays"
+    }
   },
   {
     "id": "aks-47",
@@ -1631,7 +2571,13 @@
     ],
     "aliases": [
       "AKS47"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Fusil d'assaut 7,62 × 39 mm à crosse repliable, chargeur 30 coups",
+      "masse": "4,3 kg (vide)",
+      "autonomie": "350 m",
+      "utilisateurs": "URSS (troupes aéroportées, équipages) et de nombreux pays"
+    }
   },
   {
     "id": "akm",
@@ -1644,7 +2590,13 @@
       "img/armement-leger/akm-3.jpg",
       "img/armement-leger/akm-4.jpg",
       "img/armement-leger/akm-5.png"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Fusil d'assaut 7,62 × 39 mm, chargeur 30 coups, cadence 600 coups/min",
+      "masse": "3,3 kg (vide)",
+      "autonomie": "300 m",
+      "utilisateurs": "Plus de 100 pays"
+    }
   },
   {
     "id": "ak-74",
@@ -1659,7 +2611,13 @@
     ],
     "aliases": [
       "AK74"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Fusil d'assaut 5,45 × 39 mm, chargeur 30 coups, cadence 650 coups/min",
+      "masse": "3,07 kg (vide)",
+      "autonomie": "500 m",
+      "utilisateurs": "Russie, Ukraine et une trentaine de pays"
+    }
   },
   {
     "id": "rpd",
@@ -1672,7 +2630,13 @@
       "img/armement-leger/rpd-3.png",
       "img/armement-leger/rpd-4.jpg",
       "img/armement-leger/rpd-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse légère 7,62 × 39 mm, bande de 100 cartouches, cadence 650 à 750 coups/min",
+      "masse": "7,4 kg (vide)",
+      "autonomie": "800 m",
+      "utilisateurs": "Russie (retiré), Chine (Type 56), Vietnam, Pakistan et de nombreux pays d'Afrique et d'Asie"
+    }
   },
   {
     "id": "wz-10",
@@ -1688,7 +2652,16 @@
     ],
     "aliases": [
       "WZ10"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 23 mm PX-10A",
+      "armementSecondaire": "Missiles air-sol HJ-8, HJ-9, AKD-10, roquettes 57 à 90 mm, missiles air-air TY-90",
+      "equipage": "2",
+      "masse": "5,5 t à vide, 7,2 t maximum",
+      "vitesse": "300 km/h",
+      "autonomie": "800 à 1 120 km",
+      "utilisateurs": "Chine, Pakistan"
+    }
   },
   {
     "id": "wz-09",
@@ -1704,7 +2677,16 @@
     ],
     "aliases": [
       "WZ09"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "2 canons 23 mm (versions armées)",
+      "armementSecondaire": "Missiles antichars HJ-8, roquettes, missiles air-air TY-90",
+      "equipage": "1 ou 2 pilotes (+ 10 passagers)",
+      "masse": "2,1 t à vide, 4,1 t maximum",
+      "vitesse": "305 km/h",
+      "autonomie": "1 000 km",
+      "utilisateurs": "Chine, Pakistan, Namibie, Bolivie"
+    }
   },
   {
     "id": "wiesel-2",
@@ -1717,7 +2699,15 @@
       "img/reco/wiesel-2-3.jpg",
       "img/reco/wiesel-2-4.jpg",
       "img/reco/wiesel-2-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 20 mm Rh 202 ou missiles antichars TOW (Wiesel 1)",
+      "equipage": "2 à 3",
+      "masse": "2,75 à 4,78 t selon version",
+      "vitesse": "70 km/h",
+      "autonomie": "200 km",
+      "utilisateurs": "Allemagne"
+    }
   },
   {
     "id": "vec",
@@ -1730,7 +2720,16 @@
       "img/reco/vec-3.jpg",
       "img/reco/vec-4.jpg",
       "img/reco/vec-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 25 mm M242",
+      "armementSecondaire": "Mitrailleuse 7,62 mm MG3",
+      "equipage": "5",
+      "masse": "13,7 t",
+      "vitesse": "90 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "Espagne"
+    }
   },
   {
     "id": "gaz-tigr",
@@ -1746,7 +2745,15 @@
     ],
     "aliases": [
       "TIGR"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm ou 12,7 mm, ou lance-grenades 30 mm AGS-17 (selon version)",
+      "equipage": "2 + 9 à 11 passagers",
+      "masse": "7,2 t",
+      "vitesse": "140 km/h sur route, 80 km/h en tout-terrain",
+      "autonomie": "1 000 km",
+      "utilisateurs": "Russie, Chine, Algérie, Arménie, Biélorussie, Kazakhstan, Ukraine et une douzaine d'autres pays"
+    }
   },
   {
     "id": "ptl-02",
@@ -1762,7 +2769,16 @@
     ],
     "aliases": [
       "PTL02"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 100 mm",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "19 t",
+      "vitesse": "85 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "Chine"
+    }
   },
   {
     "id": "jackal",
@@ -1775,7 +2791,16 @@
       "img/reco/jackal-3.jpg",
       "img/reco/jackal-4.jpg",
       "img/reco/jackal-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm ou lance-grenades 40 mm",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "2 à 3",
+      "masse": "Environ 5,4 t à vide",
+      "vitesse": "130 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "Royaume-Uni"
+    }
   },
   {
     "id": "humvee",
@@ -1788,7 +2813,15 @@
       "img/reco/humvee-3.jpg",
       "img/reco/humvee-4.jpg",
       "img/reco/humvee-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Selon version : mitrailleuse 12,7 mm ou 7,62 mm, lance-grenades 40 mm, missiles TOW",
+      "equipage": "4",
+      "masse": "2,4 à 2,7 t à vide, 3,5 à 3,9 t en charge (plus lourd en version blindée)",
+      "vitesse": "89 km/h en charge (plus de 113 km/h en pointe)",
+      "autonomie": "400 à 560 km",
+      "utilisateurs": "États-Unis et plus de 50 pays"
+    }
   },
   {
     "id": "dingo",
@@ -1801,7 +2834,15 @@
       "img/reco/dingo-3.jpg",
       "img/reco/dingo-4.jpg",
       "img/reco/dingo-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelleau téléopéré : mitrailleuse 12,7 mm ou 7,62 mm, ou lance-grenades 40 mm",
+      "equipage": "2 + 8 passagers",
+      "masse": "8,8 à 11,9 t",
+      "vitesse": "90 km/h",
+      "autonomie": "1 000 km",
+      "utilisateurs": "Allemagne, Belgique, Luxembourg, Autriche, République tchèque, Norvège, Qatar, Serbie, Ukraine"
+    }
   },
   {
     "id": "ajax",
@@ -1814,7 +2855,15 @@
       "img/vbci/ajax-3.jpg",
       "img/vbci/ajax-4.jpg",
       "img/vbci/ajax-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 40 mm CTAS40",
+      "armementSecondaire": "Mitrailleuse coaxiale 7,62 mm L94A1",
+      "equipage": "3",
+      "masse": "38 t (jusqu'à 42 t avec évolutions)",
+      "vitesse": "70 km/h",
+      "utilisateurs": "Royaume-Uni"
+    }
   },
   {
     "id": "bmp-boumerang",
@@ -1829,7 +2878,16 @@
     "aliases": [
       "BOUMERANG",
       "BMPBOUMERANG"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelle Bumerang-BM : canon 30 mm 2A42 et missiles antichars Kornet (ou canon 57 mm sur tourelle Baïkal)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 7 à 8 passagers",
+      "masse": "34 t",
+      "vitesse": "100 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "Russie (pré-série)"
+    }
   },
   {
     "id": "btr-kurganets-25",
@@ -1846,7 +2904,15 @@
       "KURGANETS-25",
       "KURGANETS",
       "KURGANETS25"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelleau téléopéré avec mitrailleuse 12,7 mm (version transport de troupes)",
+      "equipage": "3 + 8 passagers",
+      "masse": "25 t",
+      "vitesse": "80 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie (pré-série)"
+    }
   },
   {
     "id": "kto-rosomak",
@@ -1862,7 +2928,16 @@
     ],
     "aliases": [
       "ROSOMAK"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm Mk44 Bushmaster II (missiles Spike-LR sur tourelle ZSSW-30)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 6 à 8 passagers",
+      "masse": "22 t",
+      "vitesse": "100 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "Pologne, Ukraine, Émirats arabes unis"
+    }
   },
   {
     "id": "pandur",
@@ -1875,7 +2950,15 @@
       "img/vbtt/pandur-3.jpg",
       "img/vbtt/pandur-4.jpg",
       "img/vbtt/pandur-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm M2 (autres options selon version)",
+      "equipage": "2 + 8 passagers",
+      "masse": "13,5 t",
+      "vitesse": "100 km/h",
+      "autonomie": "700 km",
+      "utilisateurs": "Autriche, Belgique, Gabon, Koweït, Slovénie, Ukraine, États-Unis"
+    }
   },
   {
     "id": "t-15",
@@ -1890,7 +2973,15 @@
     ],
     "aliases": [
       "T15"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelle Bumerang-BM : canon 30 mm 2A42 et missiles antichars Kornet",
+      "armementSecondaire": "Mitrailleuse 7,62 mm (12,7 mm selon version)",
+      "equipage": "3 + 8 passagers",
+      "masse": "48 t",
+      "vitesse": "80 km/h",
+      "utilisateurs": "Russie (pré-série)"
+    }
   },
   {
     "id": "ribbon-bridge",
@@ -1903,7 +2994,11 @@
       "img/genie/ribbon-bridge-3.jpg",
       "img/genie/ribbon-bridge-4.jpg",
       "img/genie/ribbon-bridge-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun (pont flottant modulaire)",
+      "utilisateurs": "États-Unis, Australie, Canada, Ukraine"
+    }
   },
   {
     "id": "pmp",
@@ -1916,7 +3011,11 @@
       "img/genie/pmp-3.png",
       "img/genie/pmp-4.png",
       "img/genie/pmp-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun (pont flottant modulaire : 227 m pour 60 t ou 382 m pour 20 t, 32 pontons)",
+      "utilisateurs": "Russie, Ukraine et de nombreux pays"
+    }
   },
   {
     "id": "pmm-2",
@@ -1932,7 +3031,15 @@
     ],
     "aliases": [
       "PMM2"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun (bac automoteur amphibie)",
+      "equipage": "3",
+      "masse": "35,5 t",
+      "vitesse": "60 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "m9-ace",
@@ -1948,7 +3055,15 @@
     ],
     "aliases": [
       "M9"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun",
+      "equipage": "1",
+      "masse": "16,3 t (24,4 t ballasté)",
+      "vitesse": "48 km/h",
+      "autonomie": "322 km",
+      "utilisateurs": "États-Unis, Corée du Sud, Taïwan"
+    }
   },
   {
     "id": "ztd-05",
@@ -1964,7 +3079,16 @@
     ],
     "aliases": [
       "ZTD05"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 105 mm",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "26,5 t",
+      "vitesse": "65 km/h sur route, 28 à 30 km/h sur l'eau",
+      "autonomie": "500 km",
+      "utilisateurs": "Chine, Venezuela, Thaïlande"
+    }
   },
   {
     "id": "type-10",
@@ -1980,7 +3104,16 @@
     ],
     "aliases": [
       "TYPE10"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 120 mm L44",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "44 t (48 t avec blindage complet)",
+      "vitesse": "70 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Japon"
+    }
   },
   {
     "id": "t-90-ms",
@@ -1993,7 +3126,16 @@
       "img/chars/t-90-ms-3.jpg",
       "img/chars/t-90-ms-4.jpg",
       "img/chars/t-90-ms-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A46M-5 (tir de missiles)",
+      "armementSecondaire": "Mitrailleuse 12,7 mm Kord ; mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "48 t",
+      "vitesse": "60 km/h",
+      "autonomie": "550 km",
+      "utilisateurs": "Russie (T-90M)"
+    }
   },
   {
     "id": "k1",
@@ -2006,7 +3148,16 @@
       "img/chars/k1-3.jpg",
       "img/chars/k1-4.jpg",
       "img/chars/k1-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 105 mm (K1) ou 120 mm (K1A1)",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "51,1 t (K1) à 53,2 t (K1A1)",
+      "vitesse": "65 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Corée du Sud"
+    }
   },
   {
     "id": "altay",
@@ -2018,7 +3169,16 @@
       "img/chars/altay-2.jpg",
       "img/chars/altay-3.jpg",
       "img/chars/altay-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 120 mm L55",
+      "armementSecondaire": "Tourelleau téléopéré 12,7 mm ou 7,62 mm ; mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "65 t",
+      "vitesse": "65 km/h",
+      "autonomie": "450 km",
+      "utilisateurs": "Turquie"
+    }
   },
   {
     "id": "fv-433-abbot",
@@ -2036,7 +3196,16 @@
       "FV-433",
       "FV433",
       "ABBOT"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 105 mm L13",
+      "armementSecondaire": "Mitrailleuse 7,62 mm L4A4",
+      "equipage": "4 dans la tourelle (6 servants au total)",
+      "masse": "16,56 t",
+      "vitesse": "47 km/h",
+      "autonomie": "15 à 17,4 km selon la munition",
+      "utilisateurs": "Royaume-Uni (retiré), Inde (retiré)"
+    }
   },
   {
     "id": "152-d1",
@@ -2049,7 +3218,14 @@
       "img/artillerie/152-d1-3.jpg",
       "img/artillerie/152-d1-4.jpg",
       "img/artillerie/152-d1-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier remorqué 152 mm",
+      "equipage": "8",
+      "masse": "3,6 t",
+      "autonomie": "12,4 km",
+      "utilisateurs": "Russie (réserve), Chine (Type 54), Cuba, Arménie, Kirghizistan, Turkménistan, Mozambique, Rwanda"
+    }
   },
   {
     "id": "105-m101",
@@ -2062,7 +3238,14 @@
       "img/artillerie/105-m101-3.jpg",
       "img/artillerie/105-m101-4.jpg",
       "img/artillerie/105-m101-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier remorqué 105 mm",
+      "equipage": "8",
+      "masse": "2,26 t",
+      "autonomie": "11,3 km (14,5 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "États-Unis (retiré) et plus de 60 pays"
+    }
   },
   {
     "id": "2a36",
@@ -2075,7 +3258,14 @@
       "img/artillerie/2a36-3.jpg",
       "img/artillerie/2a36-4.jpg",
       "img/artillerie/2a36-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon remorqué 152 mm",
+      "equipage": "8",
+      "masse": "9,8 t",
+      "autonomie": "27 à 40 km selon l'obus",
+      "utilisateurs": "Russie, Ukraine, Arménie, Azerbaïdjan, Finlande, Géorgie, Moldavie, Turkménistan, Ouzbékistan"
+    }
   },
   {
     "id": "spg9",
@@ -2088,7 +3278,14 @@
       "img/autres/spg9-3.jpg",
       "img/autres/spg9-4.jpg",
       "img/autres/spg9-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon sans recul 73 mm",
+      "equipage": "2",
+      "masse": "47,5 kg (59,5 kg avec trépied)",
+      "autonomie": "800 m (portée efficace)",
+      "utilisateurs": "Russie, Ukraine et plus de 40 pays"
+    }
   },
   {
     "id": "aks-74u",
@@ -2104,7 +3301,13 @@
     ],
     "aliases": [
       "AKS74U"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Carabine courte 5,45 × 39 mm, chargeur 30 coups, cadence 700 coups/min",
+      "masse": "2,7 kg (vide)",
+      "autonomie": "300 à 400 m",
+      "utilisateurs": "Russie, Ukraine, Biélorussie, Syrie et d'autres pays"
+    }
   },
   {
     "id": "rpk",
@@ -2117,7 +3320,13 @@
       "img/armement-leger/rpk-3.jpg",
       "img/armement-leger/rpk-4.jpg",
       "img/armement-leger/rpk-5.jpeg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Fusil-mitrailleur 7,62 × 39 mm, chargeur 40 coups ou tambour 75 coups, cadence 600 coups/min",
+      "masse": "4,8 kg (vide)",
+      "autonomie": "800 m",
+      "utilisateurs": "Pays de l'ex-URSS et plusieurs pays d'Afrique et d'Asie"
+    }
   },
   {
     "id": "type-56",
@@ -2133,7 +3342,13 @@
     ],
     "aliases": [
       "TYPE56"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Fusil d'assaut 7,62 × 39 mm (copie chinoise de l'AK-47), chargeur 30 coups, cadence 650 coups/min",
+      "masse": "3,8 kg (vide)",
+      "autonomie": "300 à 400 m",
+      "utilisateurs": "Chine (réserve), Pakistan, Bangladesh, Iran et de nombreux pays d'Afrique"
+    }
   },
   {
     "id": "sks",
@@ -2146,7 +3361,13 @@
       "img/armement-leger/sks-3.jpg",
       "img/armement-leger/sks-4.jpg",
       "img/armement-leger/sks-5.jpeg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Carabine semi-automatique 7,62 × 39 mm, magasin fixe de 10 coups",
+      "masse": "3,85 kg",
+      "autonomie": "400 m",
+      "utilisateurs": "Russie (usage cérémoniel), Chine, Vietnam et de nombreux pays"
+    }
   },
   {
     "id": "amd-63",
@@ -2162,7 +3383,13 @@
     ],
     "aliases": [
       "AMD63"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Fusil d'assaut 7,62 × 39 mm (version hongroise de l'AKM), chargeur 30 coups",
+      "masse": "3,1 kg",
+      "autonomie": "350 m",
+      "utilisateurs": "Hongrie (retiré) ; la famille AMD a été exportée (Afghanistan, Géorgie, Libye, Maroc, Syrie, Viêt Nam…)"
+    }
   },
   {
     "id": "nakpadon",
@@ -2175,7 +3402,13 @@
       "img/vbtt/nakpadon-3.jpg",
       "img/vbtt/nakpadon-4.jpg",
       "img/vbtt/nakpadon-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "4 mitrailleuses 7,62 mm FN MAG ; lance-grenades 40 mm",
+      "equipage": "Environ 10 fantassins",
+      "masse": "Environ 55 t",
+      "utilisateurs": "Israël"
+    }
   },
   {
     "id": "achzarit",
@@ -2188,7 +3421,16 @@
       "img/vbtt/achzarit-3.jpg",
       "img/vbtt/achzarit-4.jpg",
       "img/vbtt/achzarit-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelleau téléopéré OWS avec mitrailleuse 7,62 mm",
+      "armementSecondaire": "2 mitrailleuses 7,62 mm FN MAG",
+      "equipage": "3 + 7 passagers",
+      "masse": "44 t",
+      "vitesse": "65 km/h (Achzarit 2)",
+      "autonomie": "600 km",
+      "utilisateurs": "Israël"
+    }
   },
   {
     "id": "namer",
@@ -2201,7 +3443,16 @@
       "img/vbci/namer-3.jpg",
       "img/vbci/namer-4.png",
       "img/vbci/namer-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelleau téléopéré Samson : mitrailleuse 12,7 mm ou lance-grenades 40 mm",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; mortier 60 mm",
+      "equipage": "3 + 9 passagers",
+      "masse": "Plus de 60 t",
+      "vitesse": "60 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Israël"
+    }
   },
   {
     "id": "sa-6-gainful",
@@ -2219,7 +3470,15 @@
       "SA-6",
       "SA6",
       "GAINFUL"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "3 missiles sol-air 3M9 (système 2K12 Kub)",
+      "equipage": "3",
+      "masse": "19,5 t",
+      "vitesse": "44 km/h",
+      "autonomie": "6 à 24 km (altitude 100 m à 14 km)",
+      "utilisateurs": "Russie (retiré), Égypte, Syrie, Pologne, Ukraine, Vietnam"
+    }
   },
   {
     "id": "sa-8-gecko",
@@ -2237,7 +3496,15 @@
       "SA-8",
       "SA8",
       "GECKO"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "6 missiles sol-air 9M33 (système 9K33 Osa)",
+      "equipage": "5",
+      "masse": "17,5 t",
+      "vitesse": "80 km/h",
+      "autonomie": "10 km (altitude 5 km)",
+      "utilisateurs": "Russie, Ukraine, Pologne, Grèce, Inde, Syrie, Arménie, Azerbaïdjan, Biélorussie et une dizaine d'autres pays"
+    }
   },
   {
     "id": "sa-11-gadfly",
@@ -2255,7 +3522,15 @@
       "SA-11",
       "SA11",
       "GADFLY"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "4 missiles sol-air 9M38 (système 9K37 Buk)",
+      "equipage": "4",
+      "masse": "34 t",
+      "vitesse": "65 km/h",
+      "autonomie": "32 km (altitude 22 km)",
+      "utilisateurs": "Russie, Ukraine, Biélorussie, Inde, Égypte, Algérie, Arménie, Azerbaïdjan, Géorgie, Chypre et d'autres pays"
+    }
   },
   {
     "id": "bm-21",
@@ -2271,7 +3546,15 @@
     ],
     "aliases": [
       "BM21"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "40 tubes de 122 mm (système Grad)",
+      "equipage": "3",
+      "masse": "13,7 t",
+      "vitesse": "75 km/h",
+      "autonomie": "0,5 à 52 km selon la roquette",
+      "utilisateurs": "Russie, Ukraine et plus de 50 pays"
+    }
   },
   {
     "id": "bm-30",
@@ -2287,7 +3570,15 @@
     ],
     "aliases": [
       "BM30"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "12 tubes de 300 mm (système Smerch)",
+      "equipage": "3",
+      "masse": "43,7 t",
+      "vitesse": "60 km/h",
+      "autonomie": "Jusqu'à 120 km (200 km avec la roquette 9M544)",
+      "utilisateurs": "Russie, Ukraine, Biélorussie, Algérie, Inde, Koweït, Émirats arabes unis, Venezuela et d'autres pays"
+    }
   },
   {
     "id": "rm-70",
@@ -2303,7 +3594,16 @@
     ],
     "aliases": [
       "RM70"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "40 tubes de 122 mm (+ 40 roquettes de rechargement)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm vz. 59",
+      "equipage": "6",
+      "masse": "33,7 t",
+      "vitesse": "85 km/h",
+      "autonomie": "Jusqu'à 40 km selon la roquette",
+      "utilisateurs": "République tchèque, Slovaquie, Pologne, Grèce, Finlande, Ukraine et une quinzaine d'autres pays"
+    }
   },
   {
     "id": "mq-9-reaper",
@@ -2321,7 +3621,15 @@
       "MQ-9",
       "MQ9",
       "REAPER"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Jusqu'à 8 missiles Hellfire, ou bombes guidées GBU-12 / GBU-38",
+      "equipage": "Aucun à bord (2 opérateurs au sol)",
+      "masse": "2,2 t à vide, 4,8 t maximum",
+      "vitesse": "480 km/h",
+      "autonomie": "1 900 km (27 h d'endurance)",
+      "utilisateurs": "États-Unis, Royaume-Uni, Italie, France, Belgique, Canada et d'autres pays alliés"
+    }
   },
   {
     "id": "hermes-450",
@@ -2334,7 +3642,15 @@
       "img/autres/hermes-450-3.jpg",
       "img/autres/hermes-450-4.jpg",
       "img/autres/hermes-450-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Reconnaissance ; version israélienne armée : 4 missiles Spike ou bombes planantes Mikholit",
+      "equipage": "Aucun à bord",
+      "masse": "550 kg maximum",
+      "vitesse": "176 km/h",
+      "autonomie": "300 km (17 h d'endurance, 30 h pour le 450LE)",
+      "utilisateurs": "Israël, Brésil, Colombie, Azerbaïdjan, Géorgie, Mexique, Philippines, Singapour, Thaïlande et d'autres pays"
+    }
   },
   {
     "id": "hermes-900",
@@ -2347,7 +3663,15 @@
       "img/autres/hermes-900-3.jpg",
       "img/autres/hermes-900-4.jpg",
       "img/autres/hermes-900-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Reconnaissance (charge utile de 300 kg) ; version israélienne armée : 4 missiles Spike",
+      "equipage": "Aucun à bord",
+      "masse": "1,18 t maximum",
+      "vitesse": "220 km/h",
+      "autonomie": "36 h d'endurance",
+      "utilisateurs": "Israël, Suisse, Brésil, Chili, Colombie, Mexique, Azerbaïdjan, Inde, Philippines, Thaïlande et d'autres pays"
+    }
   },
   {
     "id": "bayraktar-tb2",
@@ -2364,7 +3688,15 @@
     "aliases": [
       "BAYRAKTAR",
       "TB2"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Munitions guidées MAM-L / MAM-C, missiles UMTAS, roquettes Cirit",
+      "equipage": "Aucun à bord",
+      "masse": "700 kg maximum",
+      "vitesse": "222 km/h",
+      "autonomie": "Plus de 20 h d'endurance",
+      "utilisateurs": "Turquie, Ukraine, Azerbaïdjan, Pologne, Qatar, Maroc, Roumanie, Pakistan et une vingtaine d'autres pays"
+    }
   },
   {
     "id": "rq-20-puma",
@@ -2381,7 +3713,15 @@
     "aliases": [
       "RQ-20",
       "RQ20"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Reconnaissance (caméras jour/nuit)",
+      "equipage": "Aucun à bord (lancé à la main)",
+      "masse": "5,9 kg",
+      "vitesse": "83 km/h",
+      "autonomie": "15 km (2 h d'endurance)",
+      "utilisateurs": "États-Unis, Albanie et d'autres pays"
+    }
   },
   {
     "id": "rq-11-raven",
@@ -2399,7 +3739,15 @@
       "RQ-11",
       "RQ11",
       "RAVEN"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Reconnaissance (caméras jour/nuit)",
+      "equipage": "Aucun à bord (lancé à la main)",
+      "masse": "1,9 kg",
+      "vitesse": "Environ 30 km/h",
+      "autonomie": "10 km (90 min d'endurance)",
+      "utilisateurs": "États-Unis, Australie, Estonie, Italie, Danemark, Espagne, République tchèque, Ukraine et d'autres pays"
+    }
   },
   {
     "id": "orlan-10",
@@ -2415,7 +3763,15 @@
     ],
     "aliases": [
       "ORLAN10"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Reconnaissance, réglage d'artillerie, guerre électronique",
+      "equipage": "Aucun à bord",
+      "masse": "15 kg",
+      "vitesse": "150 km/h",
+      "autonomie": "600 km (16 h d'endurance)",
+      "utilisateurs": "Russie, Arménie, Biélorussie, Chine, Kazakhstan, Kirghizistan, Birmanie, Syrie, Ouzbékistan, Venezuela"
+    }
   },
   {
     "id": "leleka-100",
@@ -2431,7 +3787,15 @@
     ],
     "aliases": [
       "LELEKA100"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Reconnaissance",
+      "equipage": "Aucun à bord (lancé à la main)",
+      "masse": "5,5 kg",
+      "vitesse": "70 km/h en croisière",
+      "autonomie": "100 km (liaison 45 km, 2,5 h d'endurance)",
+      "utilisateurs": "Ukraine"
+    }
   },
   {
     "id": "fh70",
@@ -2444,7 +3808,14 @@
       "img/artillerie/fh70-3.jpg",
       "img/artillerie/fh70-4.jpg",
       "img/artillerie/fh70-5.webp"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier remorqué 155 mm (moteur auxiliaire)",
+      "equipage": "8",
+      "masse": "9,3 t",
+      "autonomie": "24,7 km (31,5 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Italie, Japon, Liban, Maroc, Oman, Arabie saoudite, Ukraine (anciennement Allemagne, Royaume-Uni, Estonie…)"
+    }
   },
   {
     "id": "122-m30",
@@ -2457,7 +3828,14 @@
       "img/artillerie/122-m30-3.jpg",
       "img/artillerie/122-m30-4.jpg",
       "img/artillerie/122-m30-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Obusier remorqué 122 mm",
+      "equipage": "8",
+      "masse": "2,45 t en batterie (3,1 t en transport)",
+      "autonomie": "11,8 km",
+      "utilisateurs": "Russie (réserve), Syrie et de nombreux pays"
+    }
   },
   {
     "id": "l118-lightgun",
@@ -2474,7 +3852,14 @@
     "aliases": [
       "L118",
       "LIGHTGUN"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon remorqué léger 105 mm",
+      "equipage": "6 (3 au minimum)",
+      "masse": "1,98 t",
+      "autonomie": "17,2 km (20,6 km avec obus à propulsion additionnelle)",
+      "utilisateurs": "Royaume-Uni, États-Unis (M119), Australie, Nouvelle-Zélande, Ukraine"
+    }
   },
   {
     "id": "dragunov",
@@ -2487,7 +3872,13 @@
       "img/armement-leger/dragunov-3.webp",
       "img/armement-leger/dragunov-4.jpg",
       "img/armement-leger/dragunov-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Fusil de précision semi-automatique 7,62 × 54 mm R, chargeur 10 coups",
+      "masse": "4,3 kg (avec lunette)",
+      "autonomie": "800 m (1 300 m avec lunette)",
+      "utilisateurs": "Russie, Ukraine, Inde, Iran et de nombreux pays"
+    }
   },
   {
     "id": "brem-1",
@@ -2499,7 +3890,15 @@
       "img/genie/brem-1-2.jpg",
       "img/genie/brem-1-3.jpg",
       "img/genie/brem-1-4.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm",
+      "equipage": "3",
+      "masse": "41 t",
+      "vitesse": "60 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Russie, Ukraine, Inde"
+    }
   },
   {
     "id": "brem-2",
@@ -2512,7 +3911,14 @@
       "img/genie/brem-2-3.jpg",
       "img/genie/brem-2-4.png",
       "img/genie/brem-2-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "15 t",
+      "vitesse": "65 km/h",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "brem-3",
@@ -2537,7 +3943,13 @@
       "img/genie/brem-k-3.jpg",
       "img/genie/brem-k-4.jpg",
       "img/genie/brem-k-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "vitesse": "80 km/h",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "t-80-bvm",
@@ -2550,7 +3962,16 @@
       "img/chars/t-80-bvm-3.jpg",
       "img/chars/t-80-bvm-4.webp",
       "img/chars/t-80-bvm-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A46M-4 (tir de missiles)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
+      "equipage": "3",
+      "masse": "Environ 50 t",
+      "vitesse": "75 km/h (turbine à gaz)",
+      "autonomie": "Environ 500 km (avec réservoirs externes)",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "t-80-u",
@@ -2563,7 +3984,16 @@
       "img/chars/t-80-u-3.jpg",
       "img/chars/t-80-u-4.jpg",
       "img/chars/t-80-u-5.png"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A46M-1 (tir de missiles)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
+      "equipage": "3",
+      "masse": "46 t",
+      "vitesse": "70 km/h (turbine à gaz)",
+      "autonomie": "415 km (avec réservoirs externes)",
+      "utilisateurs": "Russie, Ukraine, Corée du Sud, Chypre"
+    }
   },
   {
     "id": "tos-1",
@@ -2579,7 +4009,15 @@
     ],
     "aliases": [
       "TOS1"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "30 tubes de 220 mm à roquettes thermobariques (24 sur TOS-1A)",
+      "equipage": "3",
+      "masse": "45,3 t",
+      "vitesse": "60 km/h",
+      "autonomie": "0,5 à 10 km",
+      "utilisateurs": "Russie, Azerbaïdjan, Arménie, Algérie, Syrie, Irak"
+    }
   },
   {
     "id": "pt-76",
@@ -2595,7 +4033,16 @@
     ],
     "aliases": [
       "PT76"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 76,2 mm D-56T",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "14,6 t",
+      "vitesse": "44 km/h sur route, 10 km/h sur l'eau",
+      "autonomie": "370 à 400 km (480 à 510 km avec réservoirs)",
+      "utilisateurs": "Vietnam, Corée du Nord, Indonésie, Cuba, Angola, Laos"
+    }
   },
   {
     "id": "t-64-bv",
@@ -2611,7 +4058,16 @@
     ],
     "aliases": [
       "T64 BV"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm 2A46 (tir de missiles)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
+      "equipage": "3",
+      "masse": "42,5 t",
+      "vitesse": "60 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Ukraine"
+    }
   },
   {
     "id": "bmpt",
@@ -2623,7 +4079,16 @@
       "img/chars/bmpt1-2.webp",
       "img/chars/bmpt1-3.jpg",
       "img/chars/bmpt-4.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "2 canons 30 mm 2A42 ; 4 lance-missiles antichars Ataka-T 130 mm",
+      "armementSecondaire": "2 lance-grenades 30 mm ; mitrailleuse 7,62 mm",
+      "equipage": "5",
+      "masse": "48 t",
+      "vitesse": "60 km/h",
+      "autonomie": "550 km",
+      "utilisateurs": "Russie, Algérie, Kazakhstan"
+    }
   },
   {
     "id": "bmpt-2",
@@ -2638,7 +4103,16 @@
     ],
     "aliases": [
       "BMPT2"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "2 canons 30 mm 2A42 ; 4 lance-missiles antichars Ataka-T 130 mm",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "44 t",
+      "vitesse": "60 km/h",
+      "autonomie": "550 km",
+      "utilisateurs": "Russie, Algérie"
+    }
   },
   {
     "id": "bmpt-72",
@@ -2653,7 +4127,16 @@
     ],
     "aliases": [
       "BMPT72"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "2 canons 30 mm 2A42 ; 4 lance-missiles antichars Ataka-T 130 mm",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "44 t",
+      "vitesse": "60 km/h",
+      "autonomie": "550 km",
+      "utilisateurs": "Russie, Algérie"
+    }
   },
   {
     "id": "zsu-23-4",
@@ -2666,7 +4149,15 @@
       "img/autres/zsu-23-4-3.webp",
       "img/autres/zsu-23-4-4.jpg",
       "img/autres/zsu-23-4-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "4 canons 23 mm 2A7",
+      "equipage": "4",
+      "masse": "19 t",
+      "vitesse": "50 km/h sur route, 30 km/h en tout-terrain",
+      "autonomie": "7 km en portée maximale (5,1 km en altitude)",
+      "utilisateurs": "Russie, Ukraine, Inde, Égypte, Syrie et plus de 30 pays"
+    }
   },
   {
     "id": "leclerc",
@@ -2679,7 +4170,16 @@
       "img/chars/leclerc-3.jpg",
       "img/chars/leclerc-4.jpeg",
       "img/chars/leclerc-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 120 mm CN120-26",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "54,5 à 57,6 t selon la série",
+      "vitesse": "71 km/h",
+      "autonomie": "550 km (650 km avec réservoirs)",
+      "utilisateurs": "France, Émirats arabes unis, Jordanie"
+    }
   },
   {
     "id": "vbl",
@@ -2692,7 +4192,15 @@
       "img/reco/vbl-3.jpg",
       "img/reco/vbl-4.jpg",
       "img/reco/vbl-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm ou 12,7 mm, ou missile antichar (selon version)",
+      "equipage": "3",
+      "masse": "3,5 à 4 t",
+      "vitesse": "95 km/h",
+      "autonomie": "600 à 800 km",
+      "utilisateurs": "France, Mexique, Portugal, Grèce, Koweït, Oman, Qatar, Nigeria et une dizaine de pays africains"
+    }
   },
   {
     "id": "magach-7",
@@ -2708,7 +4216,16 @@
     ],
     "aliases": [
       "MAGACH"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 105 mm M68",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "Environ 50 t",
+      "vitesse": "50 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Israël (retiré du service actif)"
+    }
   },
   {
     "id": "wz-551",
@@ -2724,7 +4241,16 @@
     ],
     "aliases": [
       "WZ551"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 25 mm (ZSL-92) ; 12,7 mm ou 30 mm selon version",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 9 passagers",
+      "masse": "12,5 à 15,8 t selon version",
+      "vitesse": "85 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "Chine et une trentaine de pays (Algérie, Argentine, Iran, Pakistan, Venezuela…)"
+    }
   },
   {
     "id": "zbd-05",
@@ -2740,7 +4266,16 @@
     ],
     "aliases": [
       "ZBD05"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm ; missile antichar HJ-73",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "3 + 8 passagers",
+      "masse": "26,5 t",
+      "vitesse": "65 km/h sur route, 30 km/h sur l'eau",
+      "autonomie": "500 km",
+      "utilisateurs": "Chine, Venezuela, Thaïlande"
+    }
   },
   {
     "id": "zbd-04",
@@ -2756,7 +4291,16 @@
     ],
     "aliases": [
       "ZBD04"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 100 mm ; canon automatique 30 mm",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; missiles antichars HJ-8 ou HJ-10 (versions AT)",
+      "equipage": "3 + 7 passagers",
+      "masse": "20 à 24 t selon version",
+      "vitesse": "65 km/h (75 km/h pour la ZBD-04A)",
+      "autonomie": "500 km",
+      "utilisateurs": "Chine"
+    }
   },
   {
     "id": "t-64-bulat",
@@ -2772,7 +4316,16 @@
     ],
     "aliases": [
       "BULAT"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm KBA-3 (tir de missiles)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
+      "equipage": "3",
+      "masse": "45 t",
+      "vitesse": "70 km/h",
+      "autonomie": "385 km",
+      "utilisateurs": "Ukraine"
+    }
   },
   {
     "id": "type-85",
@@ -2785,7 +4338,15 @@
       "img/vbtt/type-85-3.jpg",
       "img/vbtt/type-85-4.jpg",
       "img/vbtt/type-85-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm Type 54 (ou tourelleau 30 mm)",
+      "equipage": "2 + 13 passagers",
+      "masse": "13,6 t",
+      "vitesse": "65 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Thaïlande, Bangladesh, Birmanie, Nigeria, Corée du Nord, Sri Lanka, Zimbabwe"
+    }
   },
   {
     "id": "type-85-2",
@@ -2798,7 +4359,16 @@
       "img/chars/type-85-2-3.jpg",
       "img/chars/type-85-2-4.jpg",
       "img/chars/type-85-2-5.webp"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm (Type 85-IIAP) ou canon rayé 105 mm (premières versions)",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
+      "equipage": "3",
+      "masse": "39,5 à 44 t selon version",
+      "vitesse": "57 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Pakistan, Ouganda"
+    }
   },
   {
     "id": "ztz-96",
@@ -2813,7 +4383,16 @@
     ],
     "aliases": [
       "ZTZ96"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse 125 mm",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "41 t (42,8 t pour le Type 96A)",
+      "vitesse": "65 km/h",
+      "autonomie": "400 km",
+      "utilisateurs": "Chine, Tanzanie, Soudan"
+    }
   },
   {
     "id": "freccia",
@@ -2826,7 +4405,16 @@
       "img/vbtt/freccia-3.jpg",
       "img/vbtt/freccia-4.avif",
       "img/vbtt/freccia-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 25 mm KBA ; missiles antichars Spike",
+      "armementSecondaire": "Mitrailleuse coaxiale 7,62 mm ; lance-grenades 40 mm",
+      "equipage": "3 + 8 passagers",
+      "masse": "22 t",
+      "vitesse": "110 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "Italie"
+    }
   },
   {
     "id": "griffon",
@@ -2839,7 +4427,15 @@
       "img/vbtt/griffon-3.jpg",
       "img/vbtt/griffon-4.jpg",
       "img/vbtt/griffon-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelleau téléopéré : mitrailleuse 12,7 mm ou 7,62 mm, ou lance-grenades 40 mm",
+      "equipage": "2 + 8 passagers",
+      "masse": "25 t",
+      "vitesse": "90 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "France, Belgique"
+    }
   },
   {
     "id": "jaguar",
@@ -2852,7 +4448,16 @@
       "img/reco/jaguar-3.jpg",
       "img/reco/jaguar-4.jpg",
       "img/reco/jaguar-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 40 mm CTA ; missiles antichars Akeron MP (MMP)",
+      "armementSecondaire": "Tourelleau téléopéré avec mitrailleuse 7,62 mm",
+      "equipage": "3",
+      "masse": "25 t",
+      "vitesse": "90 km/h",
+      "autonomie": "800 km",
+      "utilisateurs": "France, Belgique"
+    }
   },
   {
     "id": "vbci",
@@ -2865,7 +4470,16 @@
       "img/vbci/vbci-3.jpg",
       "img/vbci/vbci-4.jpg",
       "img/vbci/vbci-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 25 mm M811 (40 mm CTA sur VBCI Mk2)",
+      "armementSecondaire": "Mitrailleuse coaxiale 7,62 mm",
+      "equipage": "3 + 8 fantassins",
+      "masse": "28 t (jusqu'à 32 t avec surblindage)",
+      "vitesse": "100 km/h",
+      "autonomie": "750 km",
+      "utilisateurs": "France"
+    }
   },
   {
     "id": "ulan",
@@ -2878,7 +4492,16 @@
       "img/vbci/ulan-3.jpg",
       "img/vbci/ulan-4.jpg",
       "img/vbci/ulan-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm Mk 30-2",
+      "armementSecondaire": "Mitrailleuse 7,62 mm FN MAG",
+      "equipage": "3 + 8 passagers",
+      "masse": "28 t",
+      "vitesse": "72 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "Autriche"
+    }
   },
   {
     "id": "pizzaro",
@@ -2891,7 +4514,16 @@
       "img/vbci/pizzaro-3.jpg",
       "img/vbci/pizzaro-4.webp",
       "img/vbci/pizzaro-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm Mk 30-2",
+      "armementSecondaire": "Mitrailleuse 7,62 mm MG3",
+      "equipage": "3 + 8 passagers",
+      "masse": "26,3 t",
+      "vitesse": "72 km/h",
+      "autonomie": "600 km",
+      "utilisateurs": "Espagne"
+    }
   },
   {
     "id": "vab",
@@ -2904,7 +4536,15 @@
       "img/vbtt/vab-3.jpg",
       "img/vbtt/vab-4.avif",
       "img/vbtt/vab-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm AA52 ou 12,7 mm M2",
+      "equipage": "2 + 10 passagers",
+      "masse": "13 t en ordre de combat (15,8 t en charge pour le VAB Ultima)",
+      "vitesse": "110 km/h sur route, 8 km/h sur l'eau",
+      "autonomie": "1 200 km",
+      "utilisateurs": "France, Maroc, Liban, Koweït, Arabie saoudite, Oman, Côte d'Ivoire, Ukraine et une dizaine d'autres pays"
+    }
   },
   {
     "id": "vamtac",
@@ -2917,7 +4557,15 @@
       "img/reco/vamtac-3.jpg",
       "img/reco/vamtac-4.jpg",
       "img/reco/vamtac-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 12,7 mm ou 7,62 mm, ou lance-grenades 40 mm",
+      "equipage": "1 + 3",
+      "masse": "3,5 à 7 t selon blindage",
+      "vitesse": "135 km/h",
+      "autonomie": "Plus de 600 km",
+      "utilisateurs": "Espagne, Portugal, Maroc, Arabie saoudite, Roumanie, Ukraine et une dizaine d'autres pays"
+    }
   },
   {
     "id": "lav-25",
@@ -2933,7 +4581,16 @@
     ],
     "aliases": [
       "LAV25"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 25 mm M242 Bushmaster",
+      "armementSecondaire": "2 mitrailleuses 7,62 mm M240",
+      "equipage": "3 + 6 passagers",
+      "masse": "12,8 t (14,4 t pour le LAV-25A2)",
+      "vitesse": "100 km/h",
+      "autonomie": "660 km",
+      "utilisateurs": "États-Unis, Arabie saoudite, Koweït"
+    }
   },
   {
     "id": "viking",
@@ -2946,7 +4603,15 @@
       "img/vbtt/viking-3.jpg",
       "img/vbtt/viking-4.webp",
       "img/vbtt/viking-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Variable selon version : mitrailleuse (5,56 à 12,7 mm) ou lance-grenades 40 mm sur tourelleau téléopéré",
+      "equipage": "4 + 8 passagers",
+      "masse": "Environ 8,5 t (5 t pour la cabine avant, 3,5 t pour la cabine arrière)",
+      "vitesse": "70 km/h sur route, 5 km/h sur l'eau",
+      "autonomie": "Jusqu'à 500 km",
+      "utilisateurs": "Royaume-Uni, Pays-Bas, Suède, France, Autriche, États-Unis"
+    }
   },
   {
     "id": "patria-xa360",
@@ -2962,7 +4627,15 @@
     ],
     "aliases": [
       "XA360"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Variable selon version (tourelle 30 mm, mortier 120 mm…)",
+      "equipage": "2 à 3 + 8 à 12 passagers",
+      "masse": "16 à 32 t selon version",
+      "vitesse": "100 km/h",
+      "autonomie": "600 à 1 000 km",
+      "utilisateurs": "Finlande, Pologne, Slovaquie, Slovénie, Croatie, Suède, Afrique du Sud"
+    }
   },
   {
     "id": "m1134-atgm",
@@ -2978,7 +4651,16 @@
     ],
     "aliases": [
       "M1134"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "2 lanceurs de missiles antichars TOW",
+      "armementSecondaire": "Mitrailleuse 7,62 mm",
+      "equipage": "4",
+      "masse": "18,8 t",
+      "vitesse": "100 km/h",
+      "autonomie": "500 km",
+      "utilisateurs": "États-Unis"
+    }
   },
   {
     "id": "m40-a1-106sr",
@@ -2995,7 +4677,15 @@
     "aliases": [
       "M40A1",
       "106SR"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon sans recul 105 mm (dit « 106 mm »)",
+      "armementSecondaire": "Fusil de réglage 12,7 mm M8C",
+      "equipage": "2",
+      "masse": "209,5 kg",
+      "autonomie": "1,35 km (efficace)",
+      "utilisateurs": "États-Unis et plus de 30 pays (Corée du Sud, Grèce, Iran, Maroc, Turquie…)"
+    }
   },
   {
     "id": "shturm-s",
@@ -3012,7 +4702,15 @@
     "aliases": [
       "SHTURM",
       "SHTURMS"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Missiles antichars 9M114 Shturm (AT-6)",
+      "equipage": "2",
+      "masse": "12,3 t (sur MT-LB)",
+      "vitesse": "61 km/h",
+      "autonomie": "400 m à 5 km (missile)",
+      "utilisateurs": "Russie, Ukraine"
+    }
   },
   {
     "id": "zu-23-2",
@@ -3025,7 +4723,14 @@
       "img/autres/zu-23-2-3.jpg",
       "img/autres/zu-23-2-4.jpg",
       "img/autres/zu-23-2-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "2 canons 23 mm 2A14 (affût remorqué)",
+      "equipage": "2",
+      "masse": "950 kg",
+      "autonomie": "2,5 km (altitude 1,5 km)",
+      "utilisateurs": "Russie, Ukraine, Pologne et plus de 60 pays"
+    }
   },
   {
     "id": "leguan",
@@ -3038,7 +4743,14 @@
       "img/genie/leguan-3.avif",
       "img/genie/leguan-4.avif",
       "img/genie/leguan-5.webp"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun (pose un pont de 26 m)",
+      "equipage": "2",
+      "masse": "63,5 t (sur Leopard 2)",
+      "vitesse": "68 km/h",
+      "utilisateurs": "Allemagne, Belgique, Finlande, Suisse, Suède, Malaisie, États-Unis et d'autres pays"
+    }
   },
   {
     "id": "wolverine",
@@ -3051,7 +4763,14 @@
       "img/genie/wolverine-3.jpg",
       "img/genie/wolverine-4.jpg",
       "img/genie/wolverine-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun (pose un pont de 26 m)",
+      "equipage": "2",
+      "masse": "69,9 t",
+      "vitesse": "72 km/h",
+      "utilisateurs": "États-Unis"
+    }
   },
   {
     "id": "iveco-lince",
@@ -3067,7 +4786,15 @@
     ],
     "aliases": [
       "LINCE"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Tourelleau : mitrailleuse 12,7 mm ou 7,62 mm",
+      "equipage": "1 + 4 (jusqu'à 1 + 6 en version allongée)",
+      "masse": "7,1 à 8,5 t selon version",
+      "vitesse": "Plus de 130 km/h",
+      "autonomie": "Plus de 500 km",
+      "utilisateurs": "Italie, Albanie, Autriche, Belgique, Brésil, Espagne, Norvège, Russie"
+    }
   },
   {
     "id": "pandur-ii",
@@ -3083,7 +4810,15 @@
     ],
     "aliases": [
       "PANDUR 2"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 30 mm Mk44, missiles TOW, canon 105 mm ou mitrailleuse selon version",
+      "equipage": "3 + 8 passagers (version transport de troupes)",
+      "masse": "17,3 à 22 t (sans tourelle)",
+      "vitesse": "105 km/h",
+      "autonomie": "700 km",
+      "utilisateurs": "République tchèque, Portugal, Indonésie, Philippines"
+    }
   },
   {
     "id": "biber",
@@ -3096,7 +4831,15 @@
       "img/genie/biber-3.jpg",
       "img/genie/biber-4.jpg",
       "img/genie/biber-5.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun (pose un pont de 22 m)",
+      "equipage": "2",
+      "masse": "45,3 t",
+      "vitesse": "62 km/h",
+      "autonomie": "550 km",
+      "utilisateurs": "Allemagne (retiré), Australie, Canada, Pays-Bas, Danemark, Ukraine"
+    }
   },
   {
     "id": "2s4",
@@ -3113,7 +4856,16 @@
     "aliases": [
       "TULPAN",
       "TYULPAN"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mortier 240 mm 2B8",
+      "armementSecondaire": "Mitrailleuse 7,62 mm PKT",
+      "equipage": "4 + 5",
+      "masse": "27,5 t",
+      "vitesse": "60 km/h",
+      "autonomie": "18 km",
+      "utilisateurs": "Russie, Kazakhstan"
+    }
   },
   {
     "id": "100-mt12",
@@ -3131,7 +4883,14 @@
       "2A29",
       "MT-12",
       "MT12"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon lisse remorqué 100 mm (tir du missile 9K117 Kastet)",
+      "equipage": "6",
+      "masse": "3,1 t",
+      "autonomie": "3 km en tir direct (8,2 km en tir indirect)",
+      "utilisateurs": "Russie, Ukraine, Algérie, Bulgarie, Géorgie, Kazakhstan, Syrie, Viêt Nam et d'autres pays"
+    }
   },
   {
     "id": "khrizantema-s",
@@ -3148,7 +4907,15 @@
     "aliases": [
       "KRIZANTEMA-S",
       "KRIZANTEMA"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Missiles antichars 9M123 Khrizantema (2 en position de tir)",
+      "equipage": "2",
+      "masse": "21 t",
+      "vitesse": "70 km/h",
+      "autonomie": "400 m à 6 km (missile)",
+      "utilisateurs": "Russie, Libye, Azerbaïdjan"
+    }
   },
   {
     "id": "leopard-2-a7",
@@ -3165,7 +4932,16 @@
     "aliases": [
       "LEO 2 A7",
       "LEOPARD 2A7"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 120 mm L55",
+      "armementSecondaire": "Mitrailleuse 7,62 mm ; tourelleau téléopéré 12,7 mm ou 7,62 mm",
+      "equipage": "4",
+      "masse": "66,5 t (2A7V)",
+      "vitesse": "70 km/h",
+      "autonomie": "340 km sur route",
+      "utilisateurs": "Allemagne, Danemark, Hongrie, Qatar (et nombreuses commandes en cours)"
+    }
   },
   {
     "id": "sabra",
@@ -3177,7 +4953,16 @@
       "img/chars/sabra-2.jpg",
       "img/chars/sabra-3.webp",
       "img/chars/sabra-4.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 120 mm MG253",
+      "armementSecondaire": "Mitrailleuse 12,7 mm ; 2 mitrailleuses 7,62 mm ; mortier 60 mm",
+      "equipage": "4",
+      "masse": "59 t",
+      "vitesse": "55 km/h",
+      "autonomie": "450 km",
+      "utilisateurs": "Turquie (M60T)"
+    }
   },
   {
     "id": "mi-35-hind",
@@ -3194,7 +4979,16 @@
     "aliases": [
       "MI-35",
       "MI35"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Canon 23 mm GSh-23V (tourelle)",
+      "armementSecondaire": "Missiles antichars Shturm ou Ataka, roquettes 80 mm",
+      "equipage": "2 (+ 8 passagers)",
+      "masse": "8,1 t à vide, 11,8 t maximum",
+      "vitesse": "300 km/h",
+      "autonomie": "460 km",
+      "utilisateurs": "Russie, Brésil, Venezuela, Azerbaïdjan, Indonésie, Irak"
+    }
   },
   {
     "id": "mi-26-halo",
@@ -3212,7 +5006,15 @@
       "MI-26",
       "MI26",
       "HALO"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Aucun",
+      "equipage": "5 (+ 90 soldats ou 20 t de charge)",
+      "masse": "28,2 t à vide, 56 t maximum",
+      "vitesse": "295 km/h",
+      "autonomie": "500 km avec 7,7 t de charge (1 920 km en convoyage)",
+      "utilisateurs": "Russie, Ukraine, Inde, Algérie, Venezuela"
+    }
   },
   {
     "id": "uh-60-blackhawk",
@@ -3231,7 +5033,16 @@
       "UH60",
       "BLACK HAWK",
       "BLACKHAWK"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "2 mitrailleuses de sabord 7,62 mm (M240 ou Minigun) ou 12,7 mm",
+      "armementSecondaire": "Optionnel : roquettes 70 mm, missiles Hellfire ou Stinger sur ailettes",
+      "equipage": "4 (+ 11 passagers)",
+      "masse": "5,7 t à vide, 10 t maximum",
+      "vitesse": "294 km/h",
+      "autonomie": "2 220 km (convoyage avec réservoirs)",
+      "utilisateurs": "États-Unis, Australie, Israël, Turquie, Pologne, Colombie, Japon, Corée du Sud"
+    }
   },
   {
     "id": "ch-53-sea-stallion",
@@ -3249,7 +5060,15 @@
       "CH-53",
       "CH53",
       "SEA STALLION"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuses de sabord 12,7 mm (7,62 mm MG3 sur les CH-53G allemands)",
+      "equipage": "2 pilotes + 1 ou plusieurs membres d'équipage (+ 38 à 55 soldats)",
+      "masse": "10,7 t à vide, 19 t maximum",
+      "vitesse": "315 km/h",
+      "autonomie": "1 000 km",
+      "utilisateurs": "Allemagne, Israël (retiré de l'US Marine Corps)"
+    }
   },
   {
     "id": "roland",
@@ -3265,7 +5084,15 @@
     ],
     "aliases": [
       "ROLAND 2"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Missiles sol-air Roland (2 sur rampes + 8 en réserve)",
+      "equipage": "3",
+      "masse": "32,5 t (sur AMX-30)",
+      "vitesse": "60 km/h",
+      "autonomie": "8 km (altitude 5,5 km)",
+      "utilisateurs": "France, Allemagne, Nigeria, Qatar (anciennement Espagne, Brésil, Argentine, Irak…)"
+    }
   },
   {
     "id": "sa-18",
@@ -3283,6 +5110,13 @@
       "SA18",
       "GROUSE",
       "IGLA"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Missile sol-air portable 9M39 (système 9K38 Igla)",
+      "equipage": "1 tireur",
+      "masse": "17,9 kg (système complet)",
+      "autonomie": "5,2 km (6 km pour l'Igla-S ; altitude 3,5 km)",
+      "utilisateurs": "Russie, Ukraine, Inde, Vietnam, Corée du Nord et plus de 30 pays"
+    }
   }
 ]

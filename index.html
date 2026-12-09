@@ -160,12 +160,49 @@
       </fieldset>
     </details>
 
+    <button id="btn-review" class="btn-secondary">Révision</button>
+
     <a href="editor.html" class="editor-link">🛠️ Éditer les véhicules</a>
 
     <p class="credit">
       Powered by PRD-1RS
       <img src="img/credits/prd-4esc.png" alt="Écusson PRD-1RS" class="credit-logo">
     </p>
+  </main>
+
+  <main id="screen-review" class="screen hidden">
+    <div class="review-header">
+      <h1 class="wordmark wordmark--sm">Révision</h1>
+      <button id="btn-review-home" class="btn-link" type="button">← Accueil</button>
+    </div>
+    <div class="review-filters">
+      <input type="text" id="review-search" placeholder="Rechercher un véhicule…" aria-label="Rechercher un véhicule">
+      <div class="review-selects">
+        <select id="review-category" aria-label="Catégorie"><option value="">Toutes catégories</option></select>
+        <select id="review-country" aria-label="Pays"><option value="">Tous pays</option></select>
+      </div>
+      <label class="review-ceito"><input type="checkbox" id="review-ceito"> Liste CEITO uniquement</label>
+    </div>
+    <p id="review-count" class="selection-count"></p>
+    <div id="review-list"></div>
+    <p id="review-empty" class="empty-state hidden">Aucun véhicule trouvé.</p>
+  </main>
+
+  <main id="screen-sheet" class="screen hidden">
+    <button id="btn-sheet-back" class="btn-link" type="button">← Retour à la liste</button>
+    <h1 id="sheet-name" class="sheet-name"></h1>
+    <p id="sheet-meta" class="sheet-meta"></p>
+    <p id="sheet-aliases" class="sheet-aliases"></p>
+    <img id="sheet-image" src="img/placeholder.svg" alt="">
+    <div id="sheet-thumbs" class="sheet-thumbs"></div>
+    <h2 class="vehicle-picker-heading">Caractéristiques</h2>
+    <dl id="sheet-specs" class="sheet-specs"></dl>
+    <p id="sheet-specs-empty" class="empty-state hidden">Caractéristiques à compléter.</p>
+    <div class="sheet-nav">
+      <button id="btn-sheet-prev" class="btn-secondary" type="button">← Précédent</button>
+      <span id="sheet-position" class="sheet-position"></span>
+      <button id="btn-sheet-next" class="btn-secondary" type="button">Suivant →</button>
+    </div>
   </main>
 
   <main id="screen-game" class="screen hidden">
@@ -216,6 +253,7 @@
   <script src="scripts/data.js"></script>
   <script src="scripts/utils.js"></script>
   <script src="scripts/nav.js"></script>
+  <script src="scripts/review.js"></script>
   <script src="scripts/game.js"></script>
   <script src="scripts/main.js"></script>
 </body>

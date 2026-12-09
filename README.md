@@ -1,6 +1,6 @@
 # MiliGuessr
 
-Quiz de reconnaissance de matériel militaire : une photo s'affiche, il faut trouver le véhicule. Plus de 200 véhicules répartis en 13 catégories (chars, VBCI, VBTT, reconnaissance, artillerie, LRM, anti-char, génie, avions, hélicoptères, drones, anti-aérien, armement léger) et 10 pays.
+Quiz de reconnaissance de matériel militaire : une photo s'affiche, il faut trouver le véhicule. Une section **Révision** présente aussi une fiche par véhicule (photos et caractéristiques). Plus de 200 véhicules répartis en 13 catégories (chars, VBCI, VBTT, reconnaissance, artillerie, LRM, anti-char, génie, avions, hélicoptères, drones, anti-aérien, armement léger) et 10 pays.
 
 **Jouer en ligne : https://redouane-gn.github.io/MiliGuessr/**
 
@@ -45,7 +45,7 @@ cd MiliGuessr
 
 ## Comment jouer
 
-L'écran d'accueil propose deux modes de jeu, chacun avec son propre panneau de réglages juste en dessous.
+L'écran d'accueil propose deux modes de jeu, chacun avec son propre panneau de réglages juste en dessous, puis la section **Révision**.
 
 ### Partie classique — bouton « Jouer »
 
@@ -72,6 +72,23 @@ Une liste fixe de **136 véhicules** à connaître, sans avoir à cocher quoi qu
 
 Les deux panneaux sont indépendants : régler la partie classique ne change rien au Mode CEITO, et inversement.
 
+### Révision — bouton « Révision »
+
+Pour apprendre les véhicules avant de jouer. La liste présente tous les véhicules, groupés par catégorie, avec leur photo. En haut, on peut :
+- **rechercher** un véhicule par son nom ou un alias (majuscules et accents ignorés) ;
+- **filtrer** par catégorie et par pays ;
+- cocher **« Liste CEITO uniquement »** pour ne réviser que les véhicules du Mode CEITO.
+
+Un clic sur un véhicule ouvre sa **fiche** :
+
+| Partie de la fiche | Contenu |
+|---|---|
+| En-tête | Nom, catégorie, pays et alias |
+| Photos | Toutes les photos du véhicule (cliquer sur une vignette pour l'agrandir) |
+| Caractéristiques | Armement principal et secondaire, équipage, masse, vitesse maximale, autonomie (ou **portée** pour l'artillerie, les LRM, l'anti-char, l'anti-aérien et l'armement léger), principaux utilisateurs |
+
+**« Précédent »** et **« Suivant »** passent d'une fiche à l'autre en suivant la liste filtrée. **« Retour à la liste »** retrouve les filtres et la position dans la liste.
+
 ### Déroulement d'une partie
 
 - **Tirage** : chaque question prend un véhicule pas encore vu, puis une de ses photos au hasard. Aucun véhicule ne revient tant que la sélection en contient assez.
@@ -94,7 +111,7 @@ L'éditeur ajoute, modifie et supprime des véhicules en écrivant directement d
 
 1. Lancez le site en local (voir plus haut) et cliquez sur **🛠️ Éditer les véhicules** en bas de l'accueil, ou ouvrez http://localhost:8000/editor.html.
 2. Cliquez sur **« Connecter le dossier IDENTIF »** et sélectionnez **le dossier du projet** : `MiliGuessr`, celui qui contient `index.html`, `scripts/` et `img/`. Le navigateur demande l'autorisation de le modifier.
-3. Ajoutez, modifiez ou supprimez des véhicules. La répartition par catégorie et par pays en haut de la page montre vite ce qui manque.
+3. Ajoutez, modifiez ou supprimez des véhicules. La répartition par catégorie et par pays en haut de la page montre vite ce qui manque. La partie **« Caractéristiques »** du formulaire remplit la fiche de révision ; un champ laissé vide n'est pas affiché.
 4. Vérifiez sur l'accueil, puis [mettez en ligne](#mettre-en-ligne).
 
 Ce que fait l'éditeur pour vous :
@@ -113,7 +130,16 @@ Ajoutez la ou les photos dans `img/<categorie>/`, puis une entrée dans `scripts
   "category": "chars",
   "country": "france",
   "images": ["img/chars/leclerc.jpg", "img/chars/leclerc-2.jpg"],
-  "aliases": ["AMX-56"]
+  "aliases": ["AMX-56"],
+  "specs": {
+    "armementPrincipal": "Canon 120 mm CN120-26",
+    "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
+    "equipage": "3",
+    "masse": "56,5 t",
+    "vitesse": "71 km/h",
+    "autonomie": "550 km (650 km avec réservoirs)",
+    "utilisateurs": "France, Émirats arabes unis, Jordanie"
+  }
 }
 ```
 
@@ -125,6 +151,19 @@ Ajoutez la ou les photos dans `img/<categorie>/`, puis une entrée dans `scripts
 | `country` | Doit exister dans `scripts/countries.json` |
 | `images` | Chemins des photos ; une est tirée au hasard à chaque passage du véhicule |
 | `aliases` | *(optionnel)* autres réponses acceptées en mode écrit |
+| `specs` | *(optionnel)* caractéristiques affichées sur la fiche de révision (voir ci-dessous) |
+
+Les caractéristiques (`specs`) sont des textes libres, unités comprises. Chaque clé est facultative, et une clé absente n'est pas affichée sur la fiche :
+
+| Clé | Affiché comme |
+|---|---|
+| `armementPrincipal` | Armement principal (pour l'armement léger : type, calibre, chargeur) |
+| `armementSecondaire` | Armement secondaire |
+| `equipage` | Équipage (ex. « 3 + 7 passagers ») |
+| `masse` | Masse |
+| `vitesse` | Vitesse max. |
+| `autonomie` | Autonomie, ou **Portée** pour les catégories de tir (artillerie, LRM, anti-char, anti-aérien, armement léger) |
+| `utilisateurs` | Utilisateurs |
 
 **Conseils pour les alias** : ajoutez les écritures courantes (« T72 », « AH1 », surnom OTAN comme « HIND »). Évitez les fragments trop courts ou trop génériques (« K », « A1 », « RIG »), qui font accepter des réponses vagues.
 
@@ -164,7 +203,7 @@ Le workflow `.github/workflows/deploy.yml` copie le site **sans l'éditeur** (`e
 
 ```
 MiliGuessr/
-├── index.html              Accueil, écran de jeu et écran de résultats
+├── index.html              Accueil, Révision (liste et fiches), écran de jeu et écran de résultats
 ├── editor.html             Éditeur de véhicules (local uniquement)
 ├── scripts/
 │   ├── vehicles.json       Les véhicules (nom, catégorie, pays, photos, alias)
@@ -172,6 +211,7 @@ MiliGuessr/
 │   ├── countries.json      Les pays
 │   ├── data.js             Chargement des trois fichiers JSON
 │   ├── nav.js              Accueil : réglages, bouton Jouer, Mode CEITO et sa liste
+│   ├── review.js           Section Révision : liste filtrable et fiches des véhicules
 │   ├── game.js             Déroulement d'une partie : tirage, QCM, chrono, score, résultats
 │   ├── utils.js            Comparaison des réponses écrites, mélange aléatoire
 │   ├── main.js             Navigation entre les écrans

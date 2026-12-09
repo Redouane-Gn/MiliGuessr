@@ -125,6 +125,14 @@
   grid-column: 1 / -1;
 }
 
+.form-section-title {
+  margin: 0.6rem 0 0;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--bg-alt);
+  font-size: 0.85rem;
+  color: var(--paper);
+}
+
 .image-gallery {
   display: flex;
   flex-wrap: wrap;
