@@ -341,9 +341,9 @@
       "BAT2"
     ],
     "specs": {
-      "equipage": "2",
+      "equipage": "2 (+ 6 sapeurs)",
       "masse": "39,7 t",
-      "vitesse": "60 km/h",
+      "vitesse": "60 km/h sur route, 28 à 35 km/h en tout-terrain",
       "autonomie": "500 km",
       "utilisateurs": "Russie, Ukraine"
     }
@@ -541,7 +541,7 @@
     "specs": {
       "armementPrincipal": "Mitrailleuse 12,7 mm, 7,62 mm ou lance-grenades 40 mm selon version",
       "equipage": "2 + 11 passagers",
-      "masse": "14 t",
+      "masse": "15,4 t",
       "vitesse": "100 km/h",
       "autonomie": "1 000 km",
       "utilisateurs": "Espagne, Égypte, Arabie saoudite, Maroc, Pérou"
@@ -1097,7 +1097,10 @@
       "MDK2"
     ],
     "specs": {
+      "armementPrincipal": "Aucun (excavatrice rotative montée sur tracteur AT-T)",
       "equipage": "2",
+      "masse": "27,3 t",
+      "vitesse": "36 km/h",
       "utilisateurs": "Russie"
     }
   },
@@ -1360,8 +1363,8 @@
     "specs": {
       "armementPrincipal": "Aucun",
       "equipage": "2",
-      "masse": "25,6 t",
-      "vitesse": "60 km/h sur route, 15 km/h sur l'eau",
+      "masse": "24,2 t",
+      "vitesse": "60 km/h sur route, 11,7 à 12,9 km/h sur l'eau",
       "autonomie": "500 km",
       "utilisateurs": "Russie, Ukraine"
     }
@@ -1405,6 +1408,7 @@
     "specs": {
       "equipage": "2",
       "masse": "12,8 t",
+      "vitesse": "45 km/h",
       "utilisateurs": "Russie, Ukraine"
     }
   },
@@ -1517,7 +1521,7 @@
       "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
       "equipage": "3",
       "masse": "42,5 t (T-64B)",
-      "vitesse": "60 km/h",
+      "vitesse": "60 à 65 km/h selon version",
       "autonomie": "500 km",
       "utilisateurs": "Ukraine, Russie, Ouzbékistan, RD Congo"
     }
@@ -1652,9 +1656,9 @@
     ],
     "specs": {
       "armementPrincipal": "Aucun (pont mécanisé de 4 travées de 10,5 m)",
-      "equipage": "3",
-      "masse": "20 t",
-      "vitesse": "60 km/h",
+      "equipage": "8 servants pour le pont complet (4 véhicules)",
+      "masse": "20,4 t avec le bloc de pont",
+      "vitesse": "71 km/h au maximum",
       "autonomie": "530 km",
       "utilisateurs": "Russie, Ukraine"
     }
@@ -1676,7 +1680,10 @@
     ],
     "specs": {
       "armementPrincipal": "Aucun (pont mécanisé)",
-      "equipage": "3",
+      "equipage": "2",
+      "masse": "36,4 t",
+      "vitesse": "70 km/h sur route, 25 à 30 km/h en tout-terrain",
+      "autonomie": "1 100 km",
       "utilisateurs": "Russie"
     }
   },
@@ -2094,11 +2101,11 @@
       "img/genie/dachs-5.jpg"
     ],
     "specs": {
-      "armementPrincipal": "Mitrailleuse 7,62 mm MG3",
+      "armementPrincipal": "Aucun (engin du génie)",
       "equipage": "3",
       "masse": "43 t",
-      "vitesse": "62 km/h",
-      "autonomie": "650 km",
+      "vitesse": "62 km/h sur route, 45 km/h en tout-terrain",
+      "autonomie": "Environ 500 km sur route (300 km en tout-terrain)",
       "utilisateurs": "Allemagne, Italie, Norvège, Indonésie, Ukraine et d'autres pays"
     }
   },
@@ -2529,7 +2536,7 @@
       "armementPrincipal": "Canon 23 mm GSh-23",
       "armementSecondaire": "Jusqu'à 5,6 t sur 11 points d'emport",
       "equipage": "1",
-      "masse": "14 t maximum (masse à vide non publiée)",
+      "masse": "Environ 8,3 t à vide, 14 t en charge, 18 t maximum",
       "vitesse": "Mach 1,8",
       "autonomie": "1 850 km (2 950 km en convoyage)",
       "utilisateurs": "Chine, Pakistan, Ouzbékistan"
@@ -3035,8 +3042,8 @@
     "specs": {
       "armementPrincipal": "Aucun (bac automoteur amphibie)",
       "equipage": "3",
-      "masse": "35,5 t",
-      "vitesse": "60 km/h sur route, 10 km/h sur l'eau",
+      "masse": "36 t",
+      "vitesse": "55 km/h sur route",
       "autonomie": "500 km",
       "utilisateurs": "Russie, Ukraine"
     }
@@ -3059,7 +3066,7 @@
     "specs": {
       "armementPrincipal": "Aucun",
       "equipage": "1",
-      "masse": "16,3 t (24,4 t ballasté)",
+      "masse": "15,8 t en ordre de combat (24,4 t ballasté)",
       "vitesse": "48 km/h",
       "autonomie": "322 km",
       "utilisateurs": "États-Unis, Corée du Sud, Taïwan"
@@ -3231,7 +3238,7 @@
     "id": "105-m101",
     "name": "105 M101",
     "category": "artillerie",
-    "country": "russie",
+    "country": "usa",
     "images": [
       "img/artillerie/105-m101.jpg",
       "img/artillerie/105-m101-2.jpg",
@@ -3324,7 +3331,7 @@
     "specs": {
       "armementPrincipal": "Fusil-mitrailleur 7,62 × 39 mm, chargeur 40 coups ou tambour 75 coups, cadence 600 coups/min",
       "masse": "4,8 kg (vide)",
-      "autonomie": "800 m",
+      "autonomie": "1 000 m",
       "utilisateurs": "Pays de l'ex-URSS et plusieurs pays d'Afrique et d'Asie"
     }
   },
@@ -3405,7 +3412,7 @@
     ],
     "specs": {
       "armementPrincipal": "4 mitrailleuses 7,62 mm FN MAG ; lance-grenades 40 mm",
-      "equipage": "Environ 10 fantassins",
+      "equipage": "2 + 6 à 10 fantassins selon les sources",
       "masse": "Environ 55 t",
       "utilisateurs": "Israël"
     }
@@ -3694,7 +3701,7 @@
       "equipage": "Aucun à bord",
       "masse": "700 kg maximum",
       "vitesse": "222 km/h",
-      "autonomie": "Plus de 20 h d'endurance",
+      "autonomie": "20 à 27 h d'endurance selon les sources",
       "utilisateurs": "Turquie, Ukraine, Azerbaïdjan, Pologne, Qatar, Maroc, Roumanie, Pakistan et une vingtaine d'autres pays"
     }
   },
@@ -3744,7 +3751,7 @@
       "armementPrincipal": "Reconnaissance (caméras jour/nuit)",
       "equipage": "Aucun à bord (lancé à la main)",
       "masse": "1,9 kg",
-      "vitesse": "Environ 30 km/h",
+      "vitesse": "Environ 30 km/h en croisière (jusqu'à 95 km/h)",
       "autonomie": "10 km (90 min d'endurance)",
       "utilisateurs": "États-Unis, Australie, Estonie, Italie, Danemark, Espagne, République tchèque, Ukraine et d'autres pays"
     }
@@ -3892,11 +3899,11 @@
       "img/genie/brem-1-4.jpg"
     ],
     "specs": {
-      "armementPrincipal": "Mitrailleuse 12,7 mm",
+      "armementPrincipal": "Mitrailleuse 12,7 mm NSVT",
       "equipage": "3",
       "masse": "41 t",
-      "vitesse": "60 km/h",
-      "autonomie": "500 km",
+      "vitesse": "60 km/h sur route, 35 à 45 km/h en tout-terrain",
+      "autonomie": "700 km sur route",
       "utilisateurs": "Russie, Ukraine, Inde"
     }
   },
@@ -3913,10 +3920,12 @@
       "img/genie/brem-2-5.jpg"
     ],
     "specs": {
-      "armementPrincipal": "Mitrailleuse 7,62 mm",
+      "armementPrincipal": "Mitrailleuse 7,62 mm PKT",
+      "armementSecondaire": "Lance-roquettes RPG-16",
       "equipage": "3",
-      "masse": "15 t",
-      "vitesse": "65 km/h",
+      "masse": "13,6 t",
+      "vitesse": "65 km/h sur route, 7 km/h sur l'eau",
+      "autonomie": "550 à 600 km",
       "utilisateurs": "Russie, Ukraine"
     }
   },
@@ -3930,7 +3939,15 @@
       "img/genie/brem-3-2.jpg",
       "img/genie/brem-3-3.jpg",
       "img/genie/brem-3-4.jpg"
-    ]
+    ],
+    "specs": {
+      "armementPrincipal": "Mitrailleuse 7,62 mm PKT",
+      "equipage": "3",
+      "masse": "18,7 à 19 t",
+      "vitesse": "70 km/h sur route, 9 km/h sur l'eau",
+      "autonomie": "600 km",
+      "utilisateurs": "Russie"
+    }
   },
   {
     "id": "brem-k",
@@ -3945,9 +3962,11 @@
       "img/genie/brem-k-5.jpg"
     ],
     "specs": {
-      "armementPrincipal": "Mitrailleuse 7,62 mm",
-      "equipage": "3",
-      "vitesse": "80 km/h",
+      "armementPrincipal": "Mitrailleuse 7,62 mm PKT",
+      "equipage": "3 à 4",
+      "masse": "13,6 à 14,5 t",
+      "vitesse": "80 km/h sur route, 9 km/h sur l'eau",
+      "autonomie": "600 km",
       "utilisateurs": "Russie"
     }
   },
@@ -3968,7 +3987,7 @@
       "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
       "equipage": "3",
       "masse": "Environ 50 t",
-      "vitesse": "75 km/h (turbine à gaz)",
+      "vitesse": "70 km/h",
       "autonomie": "Environ 500 km (avec réservoirs externes)",
       "utilisateurs": "Russie"
     }
@@ -4064,7 +4083,7 @@
       "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
       "equipage": "3",
       "masse": "42,5 t",
-      "vitesse": "60 km/h",
+      "vitesse": "60 à 65 km/h",
       "autonomie": "500 km",
       "utilisateurs": "Ukraine"
     }
@@ -4155,7 +4174,7 @@
       "equipage": "4",
       "masse": "19 t",
       "vitesse": "50 km/h sur route, 30 km/h en tout-terrain",
-      "autonomie": "7 km en portée maximale (5,1 km en altitude)",
+      "autonomie": "2,5 km en tir efficace (7 km au maximum)",
       "utilisateurs": "Russie, Ukraine, Inde, Égypte, Syrie et plus de 30 pays"
     }
   },
@@ -4410,7 +4429,7 @@
       "armementPrincipal": "Canon 25 mm KBA ; missiles antichars Spike",
       "armementSecondaire": "Mitrailleuse coaxiale 7,62 mm ; lance-grenades 40 mm",
       "equipage": "3 + 8 passagers",
-      "masse": "22 t",
+      "masse": "22 à 26 t selon configuration",
       "vitesse": "110 km/h",
       "autonomie": "800 km",
       "utilisateurs": "Italie"
@@ -4681,7 +4700,7 @@
     "specs": {
       "armementPrincipal": "Canon sans recul 105 mm (dit « 106 mm »)",
       "armementSecondaire": "Fusil de réglage 12,7 mm M8C",
-      "equipage": "2",
+      "equipage": "2 à 3",
       "masse": "209,5 kg",
       "autonomie": "1,35 km (efficace)",
       "utilisateurs": "États-Unis et plus de 30 pays (Corée du Sud, Grèce, Iran, Maroc, Turquie…)"
@@ -4749,6 +4768,7 @@
       "equipage": "2",
       "masse": "63,5 t (sur Leopard 2)",
       "vitesse": "68 km/h",
+      "autonomie": "430 km sur route (250 km en tout-terrain)",
       "utilisateurs": "Allemagne, Belgique, Finlande, Suisse, Suède, Malaisie, États-Unis et d'autres pays"
     }
   },
@@ -4767,8 +4787,8 @@
     "specs": {
       "armementPrincipal": "Aucun (pose un pont de 26 m)",
       "equipage": "2",
-      "masse": "69,9 t",
-      "vitesse": "72 km/h",
+      "masse": "Environ 62 à 63 t avec le pont",
+      "vitesse": "56 à 72 km/h selon les sources",
       "utilisateurs": "États-Unis"
     }
   },
@@ -4836,7 +4856,7 @@
       "armementPrincipal": "Aucun (pose un pont de 22 m)",
       "equipage": "2",
       "masse": "45,3 t",
-      "vitesse": "62 km/h",
+      "vitesse": "62 km/h sur route",
       "autonomie": "550 km",
       "utilisateurs": "Allemagne (retiré), Australie, Canada, Pays-Bas, Danemark, Ukraine"
     }
@@ -4863,7 +4883,7 @@
       "equipage": "4 + 5",
       "masse": "27,5 t",
       "vitesse": "60 km/h",
-      "autonomie": "18 km",
+      "autonomie": "18 km (19,8 km avec munition à propulsion additionnelle)",
       "utilisateurs": "Russie, Kazakhstan"
     }
   },
