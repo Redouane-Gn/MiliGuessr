@@ -94,48 +94,72 @@ function imageFilename(id, indexInSequence, ext) {
   return indexInSequence === 0 ? id + "." + ext : id + "-" + (indexInSequence + 1) + "." + ext;
 }
 
-async function saveImageAt(category, id, file, indexInSequence) {
+// Chemins d'images utilisés par au moins un véhicule (en minuscules : Windows et macOS
+// ne distinguent pas la casse des noms de fichiers).
+function referencedImages() {
+  return new Set(vehicles.flatMap((v) => v.images || []).map((p) => p.toLowerCase()));
+}
+
+async function fileExists(dir, filename) {
+  try {
+    await dir.getFileHandle(filename);
+    return true;
+  } catch (err) {
+    if (err.name === "NotFoundError") return false;
+    throw err;
+  }
+}
+
+// Écrit une photo dans img/<categorie>/ sous le premier nom libre (id, id-2, id-3...).
+// Un fichier existant n'est jamais écrasé : après le retrait d'une photo, ou entre deux
+// véhicules « x » et « x-2 », le nom suivant dans l'ordre peut déjà être pris.
+async function saveImage(category, id, file, ext) {
   const imgDir = await ensureDir(dirHandle, "img");
   const catDir = await ensureDir(imgDir, category);
-  const ext = (file.name.split(".").pop() || "jpg").toLowerCase();
-  const filename = imageFilename(id, indexInSequence, ext);
+  const referenced = referencedImages();
+  let filename;
+  let path;
+  let i = 0;
+  do {
+    filename = imageFilename(id, i++, ext);
+    path = "img/" + category + "/" + filename;
+  } while (referenced.has(path.toLowerCase()) || (await fileExists(catDir, filename)));
   const fileHandle = await catDir.getFileHandle(filename, { create: true });
   const writable = await fileHandle.createWritable();
   await writable.write(file);
   await writable.close();
-  return "img/" + category + "/" + filename;
+  return path;
 }
 
-// Déplace toutes les images existantes d'un véhicule quand sa catégorie ou son id change.
-async function moveImages(images, oldCategory, newCategory, newId) {
-  const imgDir = await ensureDir(dirHandle, "img");
-  const catDir = await ensureDir(imgDir, newCategory);
+// Copie les photos d'un véhicule quand sa catégorie ou son id change. Les originaux ne sont
+// pas supprimés ici : voir deleteUnusedImages, à appeler une fois vehicles.json enregistré.
+async function copyImages(images, category, id, sameId) {
   const newPaths = [];
-  for (let i = 0; i < images.length; i++) {
-    let file;
-    let ext;
-    try {
-      const { dir, filename } = await resolvePath(images[i]);
-      file = await (await dir.getFileHandle(filename)).getFile();
-      ext = filename.split(".").pop();
-      const newFilename = imageFilename(newId, i, ext);
-      const newHandle = await catDir.getFileHandle(newFilename, { create: true });
-      const writable = await newHandle.createWritable();
-      await writable.write(file);
-      await writable.close();
-      if (oldCategory !== newCategory || filename !== newFilename) {
-        try {
-          await dir.removeEntry(filename);
-        } catch (err) {
-          // ignore
-        }
-      }
-      newPaths.push("img/" + newCategory + "/" + newFilename);
-    } catch (err) {
-      // fichier introuvable sur le disque, on laisse tomber cette image
+  for (const path of images) {
+    // Déjà dans le bon dossier avec le bon identifiant : on n'y touche pas.
+    if (sameId && path.startsWith("img/" + category + "/")) {
+      newPaths.push(path);
+      continue;
     }
+    let file;
+    try {
+      const { dir, filename } = await resolvePath(path);
+      file = await (await dir.getFileHandle(filename)).getFile();
+    } catch (err) {
+      if (err.name !== "NotFoundError") throw err;
+      newPaths.push(path); // fichier absent du disque : on garde la référence telle quelle
+      continue;
+    }
+    newPaths.push(await saveImage(category, id, file, path.split(".").pop()));
   }
   return newPaths;
+}
+
+async function deleteUnusedImages(paths) {
+  const referenced = referencedImages();
+  for (const path of paths) {
+    if (!referenced.has(path.toLowerCase())) await deleteImageFile(path);
+  }
 }
 
 // --- Connexion au dossier -------------------------------------------------
@@ -361,7 +385,6 @@ async function renderExistingImageGallery(vehicle) {
 
 async function removeExistingImage(vehicle, path) {
   if (!confirm("Supprimer cette photo ?")) return;
-  await deleteImageFile(path);
   const updated = { ...vehicle, images: (vehicle.images || []).filter((p) => p !== path) };
   vehicles = vehicles.map((v) => (v.id === vehicle.id ? updated : v));
   try {
@@ -370,6 +393,7 @@ async function removeExistingImage(vehicle, path) {
     showFeedback("Erreur lors de l'enregistrement : " + err.message, "error");
     return;
   }
+  await deleteUnusedImages([path]);
   showFeedback("Photo supprimée.", "success");
   renderExistingImageGallery(updated);
   renderAll();
@@ -407,7 +431,7 @@ function openAddForm() {
   resetImagePicker();
   document.getElementById("form-title").textContent = "Ajouter un véhicule";
   document.getElementById("btn-submit-form").textContent = "Ajouter le véhicule";
-  document.getElementById("btn-cancel-form").classList.add("hidden");
+  document.getElementById("btn-cancel-form").classList.remove("hidden");
   document.getElementById("field-name").value = "";
   document.getElementById("field-id").value = "";
   document.getElementById("field-category").value = categories[0] ? categories[0].id : "";
@@ -462,16 +486,20 @@ async function handleFormSubmit(event) {
 
   const previous = editingId ? vehicles.find((v) => v.id === editingId) : null;
   let images = previous ? [...(previous.images || [])] : [];
+  const previousImages = [...images];
+
+  if (!images.length && !pickedImageFiles.length) {
+    showFeedback("Ajoute au moins une photo.", "error");
+    return;
+  }
 
   try {
     if (previous && (previous.category !== category || previous.id !== id)) {
-      images = await moveImages(images, previous.category, category, id);
+      images = await copyImages(images, category, id, previous.id === id);
     }
     for (const file of pickedImageFiles) {
-      images.push(await saveImageAt(category, id, file, images.length));
-    }
-    if (!images.length) {
-      images = ["img/" + category + "/" + id + ".jpg"];
+      const ext = (file.name.split(".").pop() || "jpg").toLowerCase();
+      images.push(await saveImage(category, id, file, ext));
     }
   } catch (err) {
     showFeedback("Erreur lors de l'enregistrement des images : " + err.message, "error");
@@ -495,6 +523,8 @@ async function handleFormSubmit(event) {
     showFeedback("Erreur lors de l'enregistrement de vehicles.json : " + err.message, "error");
     return;
   }
+  // Les anciens fichiers ne sont supprimés qu'une fois le nouvel état enregistré.
+  await deleteUnusedImages(previousImages);
 
   showFeedback((previous ? "Véhicule modifié : " : "Véhicule ajouté : ") + name + " (" + images.length + " photo" + (images.length > 1 ? "s" : "") + ")", "success");
   closeForm();

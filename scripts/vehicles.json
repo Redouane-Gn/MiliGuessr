@@ -589,7 +589,10 @@
       "vitesse": "100 km/h sur route, 10 km/h sur l'eau",
       "autonomie": "750 km",
       "utilisateurs": "Russie, Ukraine et plus de 40 pays"
-    }
+    },
+    "aliases": [
+      "BRDM2"
+    ]
   },
   {
     "id": "brdm-2-at5",
@@ -1524,7 +1527,10 @@
       "vitesse": "60 à 65 km/h selon version",
       "autonomie": "500 km",
       "utilisateurs": "Ukraine, Russie, Ouzbékistan, RD Congo"
-    }
+    },
+    "aliases": [
+      "T64"
+    ]
   },
   {
     "id": "t-72",
@@ -1546,7 +1552,10 @@
       "vitesse": "60 km/h",
       "autonomie": "500 km",
       "utilisateurs": "Russie, Ukraine, Syrie, Inde, Pologne, Iran et plus de 40 pays"
-    }
+    },
+    "aliases": [
+      "T72"
+    ]
   },
   {
     "id": "t-80",
@@ -1568,7 +1577,10 @@
       "vitesse": "70 km/h (turbine à gaz)",
       "autonomie": "335 km",
       "utilisateurs": "Russie, Ukraine, Biélorussie, Kazakhstan, Ouzbékistan"
-    }
+    },
+    "aliases": [
+      "T80"
+    ]
   },
   {
     "id": "t-90",
@@ -1590,7 +1602,10 @@
       "vitesse": "60 km/h",
       "autonomie": "550 km",
       "utilisateurs": "Russie, Inde, Algérie, Azerbaïdjan, Irak, Vietnam, Turkménistan, Arménie"
-    }
+    },
+    "aliases": [
+      "T90"
+    ]
   },
   {
     "id": "t-14",
@@ -4387,7 +4402,10 @@
       "vitesse": "57 km/h",
       "autonomie": "500 km",
       "utilisateurs": "Pakistan, Ouganda"
-    }
+    },
+    "aliases": [
+      "TYPE85"
+    ]
   },
   {
     "id": "ztz-96",
@@ -4926,7 +4944,9 @@
     ],
     "aliases": [
       "KRIZANTEMA-S",
-      "KRIZANTEMA"
+      "KRIZANTEMA",
+      "KHRIZANTEMA",
+      "KHRIZANTEMAS"
     ],
     "specs": {
       "armementPrincipal": "Missiles antichars 9M123 Khrizantema (2 en position de tir)",
