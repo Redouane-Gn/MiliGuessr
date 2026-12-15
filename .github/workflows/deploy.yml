@@ -27,11 +27,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Bloque le déploiement si les données sont incohérentes (photo absente, id en double,
+      # alias ambigu…). Même contrôle en local : python scripts/check-data.py
+      - name: Vérifier les données
+        run: python3 scripts/check-data.py
+
       - name: Construire le site public (sans l'éditeur)
         run: |
           mkdir -p dist
           rsync -a --exclude='.git' --exclude='.github' --exclude='dist' --exclude='README.md' --exclude='.gitignore' ./ dist/
-          rm -f dist/editor.html dist/scripts/editor.js dist/style/editor.css
+          rm -f dist/editor.html dist/scripts/editor.js dist/style/editor.css dist/scripts/check-data.py
           sed -i '\|<a href="editor.html"|d' dist/index.html
 
       - name: Déployer sur la branche gh-pages

@@ -181,6 +181,16 @@ Ajoutez une entrée `{ "id": "...", "label": "..." }` dans `scripts/categories.j
 
 La liste est définie dans `scripts/nav.js`, dans le tableau `CEITO_VEHICLE_IDS` : les identifiants de `vehicles.json`, rangés par catégorie. Un véhicule ajouté avec l'éditeur n'en fait pas partie automatiquement : ajoutez son identifiant à ce tableau. Si le nombre de véhicules de la liste change, mettez aussi à jour l'option **« toute la liste »** de `index.html` (sélecteur `ceito-vehicle-count`) avec le nouveau total.
 
+### Vérifier les données
+
+Avant de pousser, lancez le contrôle de cohérence (Python 3 requis) :
+
+```bash
+python scripts/check-data.py
+```
+
+Il signale les **erreurs** qui bloqueraient le site : photo absente ou dont la casse diffère de celle de git, identifiant ou nom en double, catégorie ou pays inconnu, réponse écrite valable pour deux véhicules, liste CEITO incohérente. Les **avertissements** (photo orpheline ou trop lourde, caractéristiques manquantes…) n'empêchent rien. Le même contrôle s'exécute avant chaque déploiement : en cas d'erreur, rien n'est publié et le détail est dans l'onglet **Actions**.
+
 ---
 
 ## Mettre en ligne
@@ -218,6 +228,7 @@ MiliGuessr/
 │   ├── utils.js            Comparaison des réponses écrites, mélange aléatoire
 │   ├── main.js             Navigation entre les écrans
 │   ├── editor.js           Éditeur de véhicules
+│   ├── check-data.py       Contrôle de cohérence des données (aussi lancé au déploiement)
 │   └── serve.ps1           Serveur local pour Windows
 ├── style/
 │   ├── style.css           Thème du site
