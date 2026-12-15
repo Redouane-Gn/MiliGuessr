@@ -14,7 +14,9 @@ const state = {
   deck: [],
   deckPos: 0,
   shownImages: new Set(),
+  upcoming: null,
   timerId: null,
+  timerEnd: 0,
   answers: [],
 };
 
@@ -28,7 +30,8 @@ function pickImage(vehicle) {
   return candidates[Math.floor(Math.random() * candidates.length)];
 }
 
-function drawCard() {
+// Pioche la carte suivante (véhicule + photo).
+function pullCard() {
   if (state.deckPos >= state.deck.length) {
     const previousVehicle = state.deck[state.deck.length - 1];
     state.deck = shuffle(state.pool);
@@ -43,6 +46,20 @@ function drawCard() {
   const image = pickImage(vehicle);
   state.shownImages.add(image);
   return { vehicle, image };
+}
+
+// La carte de la question suivante est piochée dès l'affichage de la courante, et sa photo
+// préchargée : au clic sur "Suivant" elle est déjà là, sans attente (important sur mobile).
+function drawCard() {
+  const card = state.upcoming || pullCard();
+  state.upcoming = null;
+  return card;
+}
+
+function prefetchNextCard() {
+  if (state.round >= state.totalRounds) return;
+  state.upcoming = pullCard();
+  new Image().src = state.upcoming.image;
 }
 
 function dedupeByName(list) {
@@ -87,6 +104,7 @@ function startGame(pool, mode) {
   state.deck = shuffle(pool);
   state.deckPos = 0;
   state.shownImages = new Set();
+  state.upcoming = null;
   state.answers = [];
   updateHud();
   showScreen("game");
@@ -102,6 +120,7 @@ function nextRound() {
   setFeedback("", "");
   setQuestionImage(document.getElementById("question-image"), state.currentImage, state.currentVehicle);
   renderAnswerArea();
+  prefetchNextCard();
   if (state.timed) {
     document.getElementById("timer-bar-track").classList.remove("hidden");
     startTimer();
@@ -154,9 +173,11 @@ function renderAnswerArea() {
 function startTimer() {
   clearInterval(state.timerId);
   state.timeRemaining = state.timeLimit;
+  state.timerEnd = Date.now() + state.timeLimit;
   updateTimerBar();
   state.timerId = setInterval(() => {
-    state.timeRemaining -= 100;
+    // Calculé sur l'horloge réelle : un onglet ralenti ou en arrière-plan ne rallonge pas le temps.
+    state.timeRemaining = state.timerEnd - Date.now();
     updateTimerBar();
     if (state.timeRemaining <= 0) {
       clearInterval(state.timerId);

@@ -30,7 +30,7 @@ jobs:
       - name: Construire le site public (sans l'éditeur)
         run: |
           mkdir -p dist
-          rsync -a --exclude='.git' --exclude='.github' --exclude='dist' ./ dist/
+          rsync -a --exclude='.git' --exclude='.github' --exclude='dist' --exclude='README.md' --exclude='.gitignore' ./ dist/
           rm -f dist/editor.html dist/scripts/editor.js dist/style/editor.css
           sed -i '\|<a href="editor.html"|d' dist/index.html
 
@@ -39,3 +39,6 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
+          # Une seule révision sur gh-pages : sinon chaque déploiement y empile l'historique
+          # des photos et la branche ne fait que grossir.
+          force_orphan: true

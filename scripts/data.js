@@ -7,6 +7,7 @@ let CATEGORIES = [];
 let COUNTRIES = [];
 let VEHICLES = [];
 let dataReady = false;
+let dataFailed = false;
 
 function onDataReady(callback) {
   if (dataReady) {
@@ -16,17 +17,38 @@ function onDataReady(callback) {
   }
 }
 
+// Appelé si le chargement échoue (hors ligne, ouverture en file://, JSON invalide…).
+function onDataError(callback) {
+  if (dataFailed) {
+    callback();
+  } else {
+    document.addEventListener("data-error", callback, { once: true });
+  }
+}
+
+async function fetchJson(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(url + " : HTTP " + response.status);
+  return response.json();
+}
+
 async function loadData() {
-  const [categories, countries, vehicles] = await Promise.all([
-    fetch("scripts/categories.json").then((r) => r.json()),
-    fetch("scripts/countries.json").then((r) => r.json()),
-    fetch("scripts/vehicles.json").then((r) => r.json()),
-  ]);
-  CATEGORIES = categories;
-  COUNTRIES = countries;
-  VEHICLES = vehicles;
-  dataReady = true;
-  document.dispatchEvent(new Event("data-ready"));
+  try {
+    const [categories, countries, vehicles] = await Promise.all([
+      fetchJson("scripts/categories.json"),
+      fetchJson("scripts/countries.json"),
+      fetchJson("scripts/vehicles.json"),
+    ]);
+    CATEGORIES = categories;
+    COUNTRIES = countries;
+    VEHICLES = vehicles;
+    dataReady = true;
+    document.dispatchEvent(new Event("data-ready"));
+  } catch (error) {
+    console.error("Chargement des données impossible :", error);
+    dataFailed = true;
+    document.dispatchEvent(new Event("data-error"));
+  }
 }
 
 loadData();

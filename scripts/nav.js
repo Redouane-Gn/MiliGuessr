@@ -187,6 +187,14 @@ function initNav() {
     updateSelectionCount();
   });
 
+  onDataError(() => {
+    playBtn.textContent = "Indisponible";
+    const warning = document.getElementById("menu-warning");
+    warning.textContent =
+      "Impossible de charger les données. Vérifiez votre connexion puis rechargez la page (en local, passez par le serveur : voir le README).";
+    warning.classList.remove("hidden");
+  });
+
   categoryList.addEventListener("change", updateSelectionCount);
   countryList.addEventListener("change", updateSelectionCount);
   vehiclePickerList.addEventListener("change", updateSelectionCount);
