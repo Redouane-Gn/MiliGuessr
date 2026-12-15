@@ -7,7 +7,8 @@ Write-Host "Serving $root on http://localhost:8000/ (Ctrl+C pour arrêter)"
 $mime = @{
   ".html" = "text/html"; ".css" = "text/css"; ".js" = "application/javascript";
   ".svg" = "image/svg+xml"; ".jpg" = "image/jpeg"; ".jpeg" = "image/jpeg";
-  ".png" = "image/png"; ".webp" = "image/webp"; ".json" = "application/json"
+  ".png" = "image/png"; ".webp" = "image/webp"; ".json" = "application/json";
+  ".avif" = "image/avif"; ".jfif" = "image/jpeg"; ".gif" = "image/gif"; ".ico" = "image/x-icon"
 }
 
 while ($listener.IsListening) {

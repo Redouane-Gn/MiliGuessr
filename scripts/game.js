@@ -344,4 +344,31 @@ document.addEventListener("DOMContentLoaded", () => {
       nextRound();
     }
   });
+
+  document.getElementById("btn-quit").addEventListener("click", () => {
+    if (!window.confirm("Quitter la partie en cours ? Le score sera perdu.")) return;
+    clearInterval(state.timerId);
+    document.getElementById("btn-next").classList.add("hidden");
+    showScreen("menu");
+  });
+
+  // Raccourcis clavier pendant une partie : 1-4 choisissent une proposition du QCM,
+  // Entrée passe à la question suivante une fois la réponse donnée.
+  document.addEventListener("keydown", (event) => {
+    if (event.repeat || event.ctrlKey || event.metaKey || event.altKey) return;
+    if (document.getElementById("screen-game").classList.contains("hidden")) return;
+    const nextBtn = document.getElementById("btn-next");
+    if (event.key === "Enter" && !nextBtn.classList.contains("hidden")) {
+      // Si le bouton a le focus, le navigateur déclenche déjà son clic : ne pas le doubler.
+      if (document.activeElement !== nextBtn) {
+        event.preventDefault();
+        nextBtn.click();
+      }
+      return;
+    }
+    if (state.mode === "qcm" && /^[1-4]$/.test(event.key)) {
+      const option = document.querySelectorAll("#answer-qcm .qcm-option")[Number(event.key) - 1];
+      if (option && !option.disabled) option.click();
+    }
+  });
 });

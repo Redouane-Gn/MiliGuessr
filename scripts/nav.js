@@ -79,7 +79,8 @@ function renderVehiclePicker(container, vehicles, categories) {
     list.className = "checkbox-list";
     vehiclesInCat.forEach((v) => {
       const li = document.createElement("li");
-      li.dataset.searchText = normalize(v.name);
+      // La recherche porte aussi sur les alias (ex. "T72" retrouve "T-72"), comme en Révision.
+      li.dataset.searchText = [v.name, ...(v.aliases || [])].map(normalize).join("|");
       const label = document.createElement("label");
       const input = document.createElement("input");
       input.type = "checkbox";
@@ -261,6 +262,7 @@ function initNav() {
 
     const pool = VEHICLES.filter((v) => CEITO_VEHICLE_IDS.includes(v.id));
 
+    hideMenuWarning();
     state.timed = timeMode === "timed";
     state.timeLimit = seconds * 1000;
     state.totalRounds = totalRounds;

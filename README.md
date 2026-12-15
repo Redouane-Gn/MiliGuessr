@@ -95,7 +95,9 @@ Un clic sur un véhicule ouvre sa **fiche** :
 - **QCM** : les 4 propositions sont de la même catégorie (pas d'avion parmi des chars). Après la réponse, la bonne s'affiche en vert et la mauvaise en rouge.
 - **Réponse écrite** : on peut taper le nom ou un de ses alias. Les majuscules, les accents et les espaces en trop sont ignorés, et un tiret compte comme un espace : « t 72 b3 » vaut « T-72 B3 ». Une écriture collée (« T72 ») n'est acceptée que si elle est déclarée en alias.
 - **Chronomètre** : quand la barre arrive au bout, la manche est perdue et la bonne réponse s'affiche.
-- La bonne réponse reste affichée jusqu'au clic sur **« Suivant »**.
+- La bonne réponse reste affichée jusqu'au clic sur **« Suivant »** (ou la touche **Entrée**).
+- **Clavier** : en QCM, les touches **1** à **4** choisissent la proposition correspondante.
+- **« ✕ Quitter »** (en haut à gauche) abandonne la partie en cours et ramène à l'accueil, après confirmation.
 
 ### Résultats
 
