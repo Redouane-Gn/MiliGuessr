@@ -83,13 +83,19 @@ main { max-width: 1180px; margin: 0 auto; padding: clamp(0.75rem, 3vw, 2rem); ou
 
 /* Accueil : une colonne, une action principale. */
 .home { max-width: 480px; margin: 0 auto; display: grid; gap: 0.75rem; text-align: center; }
-.home h1 { font-size: clamp(1.8rem, 6vw, 2.3rem); margin: 1rem 0; text-align: left; }
+.home h1 { font-size: clamp(2.8rem, 13vw, 4rem); margin-top: 1.25rem; }
+.tagline { margin: -0.5rem 0 1rem; font-size: 1.05rem; }
+body[data-view="home"] .brand { visibility: hidden; } /* le nom est déjà en grand au centre */
 .big { min-height: 56px; font-size: 1.1rem; }
 .home .btn--primary { min-height: 68px; border-radius: 18px; font-size: 1.3rem; }
-.home > details { background: var(--sheet); border-radius: 16px; padding: 0.8rem 1rem; box-shadow: var(--shadow); }
 details { text-align: left; }
 summary { cursor: pointer; font-weight: 700; min-height: 32px; }
+/* « Réglages » a la même allure que les autres boutons de l'accueil ; ouvert, il s'étend vers le bas. */
+.home > details { background: var(--sheet); border-radius: 14px; box-shadow: var(--shadow); }
+.home > details > summary { display: flex; align-items: center; justify-content: center; min-height: 56px; border-radius: 14px; font-size: 1.1rem; font-weight: 600; list-style: none; }
+.home > details > summary::-webkit-details-marker { display: none; }
 .options { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin: 0.75rem 0; }
+.home .options { margin: 0; padding: 0.25rem 1rem 1rem; }
 .seg { display: inline-flex; background: var(--fill); border-radius: 999px; padding: 3px; }
 .seg button { border: 0; background: none; border-radius: 999px; min-height: 40px; padding: 0 0.85rem; }
 .seg button[aria-pressed="true"] { background: var(--raised); box-shadow: var(--shadow); font-weight: 700; }
@@ -195,7 +201,7 @@ section > h2 { font-size: 1.35rem; margin: 1.25rem 0 0.6rem; }
 .credit { display: none; text-align: center; font-size: 0.85rem; color: var(--ink-2); padding: 1rem 1rem 1.5rem; }
 body[data-view="home"] .credit { display: block; }
 .credit a { color: inherit; }
-.credit p { display: flex; align-items: center; justify-content: center; gap: 0.6rem; margin: 0.6rem 0 0; }
+.credit p { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; margin: 0.6rem 0 0; }
 .credit img { height: 56px; }
 
 /* Téléphone : barre d'onglets en bas, à portée de pouce. */

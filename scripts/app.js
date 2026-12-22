@@ -167,22 +167,15 @@ function setPref(key, value) {
 
 function home() {
   const errors = VEHICLES.filter((v) => level(v) === 1);
-  const acquired = VEHICLES.filter((v) => level(v) === 3).length;
   const picked = selection();
   const narrowed = chosen.size || lands.size;
-
-  const rows = CATEGORIES.map((category) => {
-    const list = VEHICLES.filter((v) => v.category === category.id);
-    if (!list.length) return null;
-    const done = list.filter((v) => level(v) === 3).length;
-    return el("div", { class: "row" }, el("span", {}, category.label), bar(done, list.length), el("span", { class: "muted" }, `${done}/${list.length}`));
-  });
 
   const play = button(narrowed ? `Jouer (${plural(picked.length, "choisi")})` : "Jouer", () => start(selection()), "btn--primary big");
   play.disabled = !picked.length;
 
   show(el("div", { class: "home" },
-    el("h1", {}, "Identifie le matériel militaire."),
+    el("h1", {}, "MiliGuessr"),
+    el("p", { class: "tagline muted" }, "Identifie le matériel militaire."),
     play,
     button("Choisir les véhicules", picker, "big"),
     errors.length ? button(`Revoir mes erreurs (${errors.length})`, () => start(errors, true), "big") : null,
@@ -190,10 +183,7 @@ function home() {
       el("div", { class: "options" },
         segmented("Réponse", [["qcm", "4 choix"], ["text", "Écrite"]], prefs.answer, (v) => setPref("answer", v)),
         choice("Questions", [...ROUND_CHOICES.map((n) => [n, String(n)]), [0, "Toute la sélection"]], prefs.rounds, (v) => setPref("rounds", v)),
-        choice("Chronomètre", [[0, "Sans temps"], ...SECOND_CHOICES.map((n) => [n, `${n} s par question`])], prefs.seconds, (v) => setPref("seconds", v)))),
-    el("details", {}, el("summary", {}, `Ma progression : ${acquired} acquis sur ${VEHICLES.length}`),
-      el("p", { class: "muted" }, "Un véhicule est acquis après deux bonnes réponses d'affilée. Les ratés reviennent en premier."),
-      bar(acquired, VEHICLES.length), rows)), "home");
+        choice("Chronomètre", [[0, "Sans temps"], ...SECOND_CHOICES.map((n) => [n, `${n} s par question`])], prefs.seconds, (v) => setPref("seconds", v))))), "home");
 }
 
 /* ---------- Démarrage ---------- */

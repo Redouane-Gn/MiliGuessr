@@ -20,7 +20,7 @@ Quiz de reconnaissance de matériel militaire : une photo s'affiche, à vous de 
 
 **Bon à savoir**
 - Les véhicules ratés reviennent en premier.
-- Un véhicule est **acquis** après deux bonnes réponses d'affilée.
+- Dans **Révision**, la pastille passe au vert après deux bonnes réponses d'affilée.
 - La progression reste sur l'appareil : le téléphone et l'ordinateur ont chacun la leur.
 - En réponse écrite, les majuscules, accents, espaces et tirets ne comptent pas : « t72b3 » vaut « T-72 B3 ».
 - Au clavier : **1** à **4** pour répondre, **Entrée** pour continuer.
@@ -132,7 +132,7 @@ Les miniatures de la Révision sont créées à la publication. Pour les génér
 | Fichier ou dossier | Rôle |
 |---|---|
 | `index.html` | La page du site |
-| `scripts/app.js` | Accueil, réglages, progression |
+| `scripts/app.js` | Accueil, réglages, mémoire des réponses |
 | `scripts/picker.js` | Choix des véhicules |
 | `scripts/game.js` | Partie et bilan |
 | `scripts/cards.js` | Révision et fiches |
