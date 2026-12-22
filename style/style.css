@@ -125,8 +125,8 @@ summary { cursor: pointer; font-weight: 700; min-height: 32px; }
 .group details { flex: 1; min-width: 0; padding: 0.6rem 0; }
 .picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.1rem 0.75rem; padding-top: 0.4rem; }
 .pick { display: flex; align-items: center; gap: 0.5rem; min-height: 38px; }
-.picker-bar { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; padding: 0.75rem 0; background: var(--paper); border-top: 1px solid var(--line); }
-.picker-bar .btn--primary { flex: 1; }
+.bottom-bar { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; padding: 0.75rem 0; background: var(--paper); border-top: 1px solid var(--line); }
+.bottom-bar .btn--primary { flex: 1; }
 
 /* Partie */
 .play { max-width: 860px; margin: 0 auto; }
@@ -159,6 +159,7 @@ summary { cursor: pointer; font-weight: 700; min-height: 32px; }
 .debrief.ok { background: color-mix(in srgb, var(--good) 14%, var(--sheet)); }
 .debrief.ko { background: color-mix(in srgb, var(--bad) 12%, var(--sheet)); }
 .debrief .btn:not(.btn--primary) { background: var(--fill); }
+.debrief .next { margin-left: auto; } /* sous le pouce droit */
 .debrief h2 { font-size: 1.5rem; }
 .facts { margin: 0.5rem 0; display: grid; grid-template-columns: auto 1fr; gap: 0.15rem 0.9rem; font-size: 0.93rem; }
 .facts dt { color: var(--ink-2); }
@@ -170,8 +171,21 @@ summary { cursor: pointer; font-weight: 700; min-height: 32px; }
 .compare figcaption { font-size: 0.85rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.75rem; }
 
-/* Bilan */
-.score { font-size: clamp(3.5rem, 12vw, 6rem); font-variant-numeric: tabular-nums; }
+/* Bilan : la note en anneau, puis le détail et les véhicules à revoir. */
+.good { --tone: var(--good); }
+.mid { --tone: var(--mid); }
+.bad { --tone: var(--bad); }
+.result { max-width: 560px; margin: 0 auto; text-align: center; }
+.result h1 { font-size: 1.8rem; margin: 0.5rem 0 1rem; }
+.ring { width: 170px; height: 170px; margin: 0 auto 1rem; padding: 10px; border-radius: 50%; background: conic-gradient(var(--tone) calc(var(--pct) * 1%), var(--line) 0); }
+.ring span { display: flex; align-items: center; justify-content: center; height: 100%; border-radius: 50%; background: var(--paper); color: var(--tone); font-size: 2.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.score { margin: 0 0 0.6rem; font-size: 1.3rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.badge { display: inline-block; margin: 0 0 0.5rem; padding: 0.4rem 1.1rem; border-radius: 999px; font-weight: 700; background: color-mix(in srgb, var(--tone) 18%, var(--sheet)); }
+.result section { margin-top: 1rem; text-align: left; }
+.result section > h2 { margin-top: 0; }
+.stats { background: var(--sheet); border-radius: 16px; box-shadow: var(--shadow); padding: 0.9rem 1rem 0.5rem; }
+.stats .row i { background: var(--tone); }
+.result .bottom-bar { position: static; margin-top: 1rem; }
 
 /* Fiches */
 .filters { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 0.9rem; }
@@ -195,7 +209,6 @@ summary { cursor: pointer; font-weight: 700; min-height: 32px; }
 section > h2 { font-size: 1.35rem; margin: 1.25rem 0 0.6rem; }
 .track--long { gap: 0; }
 .track--long i { border-radius: 0; }
-.verdict { font-size: 1.15rem; font-weight: 700; margin: 0.25rem 0 0.5rem; }
 .position { align-self: center; font-variant-numeric: tabular-nums; }
 .loading { text-align: center; padding: 3rem 1rem; }
 .credit { display: none; text-align: center; font-size: 0.85rem; color: var(--ink-2); padding: 1rem 1rem 1.5rem; }
@@ -219,9 +232,9 @@ body[data-view="home"] .credit { display: block; }
   .tabs button { flex: 1; }
   main { padding-bottom: 5rem; }
   .credit { padding-bottom: 5rem; }
-  .picker-bar { bottom: calc(3.4rem + env(safe-area-inset-bottom)); }
-  .picker-bar .btn { flex: 1; }
-  .picker-bar .btn--primary { flex-basis: 100%; }
+  .bottom-bar { bottom: calc(3.4rem + env(safe-area-inset-bottom)); }
+  .bottom-bar .btn { flex: 1; }
+  .bottom-bar .btn--primary { flex-basis: 100%; }
   .filters select { flex: 1 1 140px; min-width: 0; }
   body[data-view="play"] .tabs { display: none; }
   body[data-view="play"] main { padding-bottom: 1rem; }

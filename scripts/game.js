@@ -132,7 +132,7 @@ function answer(picked, timedOut) {
     el("h2", {}, verdict),
     el("div", { class: "muted" }, `${labelOf(CATEGORIES, v.category)} · ${labelOf(COUNTRIES, v.country)}`),
     !ok && picked ? el("div", { class: "compare" }, figure(picked, imagesOf(picked)[0], "Ta réponse"), figure(v, image, "La bonne")) : null,
-    el("div", { class: "actions" }, nextButton, button("Voir la fiche", () => sheet(v, [v], keepScreen("play", "Revenir à la partie", quitGame))))));
+    el("div", { class: "actions" }, button("Voir la fiche", () => sheet(v, [v], keepScreen("play", "Revenir à la partie", quitGame))), nextButton)));
   nextButton.focus({ preventScroll: true });
   $("#debrief").scrollIntoView({ block: "nearest", behavior: "smooth" });
 }
@@ -145,16 +145,20 @@ function appreciation(percent) {
   return "Raté !";
 }
 
+// Couleur d'un taux de réussite : vert dès 70 %, rouge sous 50 %.
+const tier = (percent) => (percent >= 70 ? "good" : percent >= 50 ? "mid" : "bad");
+
 // Réussite par catégorie ou par pays, seulement si la sélection en comptait plusieurs.
 function stats(title, key, reference) {
   if (new Set(game.pool.map((v) => v[key])).size < 2) return null;
   const rows = reference.map((item) => {
     const answered = game.results.filter((r) => r.v[key] === item.id);
     if (!answered.length) return null;
-    return { label: item.label, good: answered.filter((r) => r.ok).length, total: answered.length };
-  }).filter(Boolean).sort((a, b) => b.good / b.total - a.good / a.total);
-  return el("section", {}, el("h2", {}, title), rows.map((r) =>
-    el("div", { class: "row" }, el("span", {}, r.label), bar(r.good, r.total), el("span", { class: "muted" }, `${Math.round((100 * r.good) / r.total)} %`))));
+    const good = answered.filter((r) => r.ok).length;
+    return { label: item.label, good, total: answered.length, percent: Math.round((100 * good) / answered.length) };
+  }).filter(Boolean).sort((a, b) => b.percent - a.percent);
+  return el("section", { class: "stats" }, el("h2", {}, title), rows.map((r) =>
+    el("div", { class: `row ${tier(r.percent)}` }, el("span", {}, r.label), bar(r.good, r.total), el("span", { class: "muted" }, `${r.percent} %`))));
 }
 
 function end() {
@@ -163,18 +167,20 @@ function end() {
   const missed = [...new Map(game.results.filter((r) => !r.ok).map((r) => [r.v.id, r])).values()];
   const { pool, capped } = game;
 
-  show(el("div", { class: "play" },
-    el("h1", { class: "score" }, `${good}/${game.results.length}`),
-    el("p", { class: "verdict" }, `${percent} % · ${appreciation(percent)}`),
-    el("div", { class: "actions" },
-      missed.length ? button("Rejouer mes erreurs", () => start(missed.map((r) => r.v), true), "btn--primary") : null,
-      button("Rejouer", () => start(pool, capped), missed.length ? "" : "btn--primary"),
-      button("Accueil", () => home())),
-    missed.length ? el("section", {}, el("h2", {}, "À revoir"), el("div", { class: "grid" }, missed.map((r) =>
+  show(el("div", { class: "result" },
+    el("h1", {}, "Test terminé"),
+    el("div", { class: `ring ${tier(percent)}`, style: `--pct:${percent}` }, el("span", {}, `${percent} %`)),
+    el("p", { class: "score" }, `${good} / ${game.results.length}`),
+    el("p", { class: `badge ${tier(percent)}` }, appreciation(percent)),
+    stats("Par catégorie", "category", CATEGORIES),
+    stats("Par pays", "country", COUNTRIES),
+    missed.length ? el("section", {}, el("h2", {}, `À revoir (${missed.length})`), el("div", { class: "grid" }, missed.map((r) =>
       el("button", { type: "button", class: "card", onclick: () => sheet(r.v, missed.map((m) => m.v), keepScreen("end", "Revenir au bilan", () => home())) },
         thumbImg(r.image, ""), el("span", {}, r.v.name))))) : null,
-    stats("Par catégorie", "category", CATEGORIES),
-    stats("Par pays", "country", COUNTRIES)), "end", () => home());
+    el("div", { class: "bottom-bar" },
+      button("Accueil", () => home()),
+      missed.length ? button("Rejouer mes erreurs", () => start(missed.map((r) => r.v), true), "btn--primary") : null,
+      button("Rejouer", () => start(pool, capped), missed.length ? "" : "btn--primary"))), "end", () => home());
 }
 
 // Clavier pendant une partie : 1 à 4 pour répondre, Entrée pour passer à la suite.

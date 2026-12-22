@@ -69,5 +69,5 @@ function picker() {
     el("h2", {}, "Pays"), el("p", { class: "muted" }, "Aucun pays coché : tous les pays."), countries,
     el("h2", {}, "Véhicules"), el("p", { class: "muted" }, "Coche une catégorie entière, ou ouvre-la pour choisir un par un. Rien de coché : tous."),
     search, groups.map((g) => g.node), empty,
-    el("div", { class: "picker-bar" }, button("Retour", () => home()), button("Tout effacer", reset), play)), "home", () => home());
+    el("div", { class: "bottom-bar" }, button("Retour", () => home()), button("Tout effacer", reset), play)), "home", () => home());
 }
