@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiliGuessr</title>
+<meta name="description" content="MiliGuessr : quiz d'identification de véhicules militaires (chars, blindés, artillerie, hélicoptères…).">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="stylesheet" href="style/style.css">
+<!-- Appliqué avant le premier affichage : pas d'écran clair en mode sombre (même règle que isNight dans app.js). -->
+<script>
+  let theme;
+  try { theme = JSON.parse(localStorage.getItem("miliguessr")).prefs.theme; } catch (e) {}
+  if (theme === "dark" || (theme !== "light" && matchMedia("(prefers-color-scheme: dark)").matches)) document.documentElement.setAttribute("data-night", "");
+</script>
+</head>
+<body data-view="home">
+  <header class="top">
+    <button type="button" class="brand" data-go="home">MiliGuessr</button>
+    <nav class="tabs" aria-label="Sections">
+      <button type="button" data-go="home" data-tab="home">Accueil</button>
+      <button type="button" data-go="cards" data-tab="cards">Révision</button>
+    </nav>
+    <button type="button" id="night" class="night" aria-pressed="false">Mode sombre</button>
+  </header>
+
+  <main id="app"><p class="loading">Chargement…</p></main>
+
+  <footer class="credit">
+    <p>Powered by PRD-1RS <img src="img/credits/prd-4esc.webp" width="56" height="56" alt="Écusson PRD-1RS"></p>
+  </footer>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/utils.js"></script>
+  <script src="scripts/app.js"></script>
+  <script src="scripts/picker.js"></script>
+  <script src="scripts/game.js"></script>
+  <script src="scripts/cards.js"></script>
+</body>
+</html>
