@@ -32,11 +32,21 @@ jobs:
       - name: Vérifier les données
         run: python3 scripts/check-data.py
 
+      # Miniatures de la Révision : générées ici, jamais versionnées (le dépôt ne grossit pas).
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Générer les miniatures
+        run: |
+          pip install --quiet pillow
+          python3 scripts/make-thumbs.py
+
       - name: Construire le site public (sans l'éditeur)
         run: |
           mkdir -p dist
           rsync -a --exclude='.git' --exclude='.github' --exclude='dist' --exclude='README.md' --exclude='.gitignore' ./ dist/
-          rm -f dist/editor.html dist/scripts/editor.js dist/style/editor.css dist/scripts/check-data.py
+          rm -f dist/editor.html dist/scripts/editor.js dist/style/editor.css dist/scripts/check-data.py dist/scripts/make-thumbs.py dist/scripts/serve.ps1
           sed -i '\|<a href="editor.html"|d' dist/index.html
 
       - name: Déployer sur la branche gh-pages

@@ -1,3 +1,231 @@
+/* Thème de l'éditeur (outil local, non publié). */
+
+/*
+  Direction : épurée et minimaliste. Un seul thème sombre cohérent du menu
+  aux résultats, un seul geste de personnalité (le mot-clé "MILIGUESSR"),
+  le reste reste discret pour ne pas alourdir la lecture.
+*/
+:root {
+  --bg: #1b1c15;
+  --bg-alt: #24251b;
+  --paper: #e7dfc6;
+  --signal: #cb4b22;
+  --signal-dark: #a83c1a;
+  --caution: #e3b23c;
+  --sage: #8b9279;
+  --identified: #5c9448;
+  --identified-soft: #a8d69a;
+  --alert: #b23d3d;
+  --alert-soft: #e6a3a3;
+
+  --font-display: "Big Shoulders Stencil Display", sans-serif;
+  --font-body: "Archivo", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--paper);
+  min-height: 100vh;
+}
+
+.hidden {
+  display: none !important;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--caution);
+  outline-offset: 2px;
+}
+
+/* --- En-tête / wordmark ----------------------------------------------- */
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  color: var(--caution);
+  text-transform: uppercase;
+  border: 1px solid var(--sage);
+  border-radius: var(--radius);
+  padding: 0.3rem 0.65rem;
+  margin-bottom: 0.9rem;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.3rem, 11vw, 3.2rem);
+  letter-spacing: 0.01em;
+  line-height: 0.95;
+  margin: 0;
+  color: var(--paper);
+}
+
+.wordmark span {
+  color: var(--signal);
+}
+
+.wordmark--sm {
+  font-size: clamp(1.5rem, 7vw, 2rem);
+  margin-bottom: 1.25rem;
+}
+
+.subhead {
+  font-size: 0.9rem;
+  color: var(--sage);
+  margin: 0.6rem 0 1.75rem;
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--sage);
+  padding: 1.25rem 0;
+}
+
+/* --- Boutons ------------------------------------------------------------ */
+.btn-primary {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  background: var(--signal);
+  color: var(--paper);
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: var(--signal-dark);
+}
+
+.btn-primary:disabled {
+  background: var(--bg-alt);
+  color: var(--sage);
+  cursor: default;
+}
+
+.btn-secondary {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  background: transparent;
+  color: var(--paper);
+  border: 1px solid var(--sage);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  border-color: var(--paper);
+}
+
+.editor-link {
+  display: inline-block;
+  margin-top: 1.25rem;
+  color: var(--sage);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.editor-link:hover {
+  color: var(--paper);
+  text-decoration: underline;
+}
+
+.feedback {
+  min-height: 2.2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  border-radius: var(--radius);
+  padding: 0 0.75rem;
+}
+
+.feedback--success {
+  background: rgba(92, 148, 72, 0.16);
+  color: var(--identified-soft);
+}
+
+.feedback--error {
+  background: rgba(178, 61, 61, 0.16);
+  color: var(--alert-soft);
+}
+
+.bar-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  text-align: left;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 3fr) 40px;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.bar-label {
+  font-size: 0.85rem;
+  color: var(--paper);
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+.bar-track {
+  height: 8px;
+  background: var(--bg-alt);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+}
+
+.bar-fill--strength {
+  background: var(--identified);
+}
+
+.bar-fill--weakness {
+  background: var(--alert);
+}
+
+.bar-fill--neutral {
+  background: var(--caution);
+}
+
+.bar-value {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--sage);
+  text-align: right;
+}
+
+/* --- Révision : liste et fiches ----------------------------------------- */
+.btn-secondary:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
 .editor-wrap {
   max-width: 960px;
   margin: 0 auto;

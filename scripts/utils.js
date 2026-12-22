@@ -1,13 +1,13 @@
 // Fonctions utilitaires : normalisation de texte, mélange aléatoire.
 
+// Clé de comparaison : accents, majuscules, espaces, tirets, points et barres ne comptent pas
+// (« t72b3 » et « T-72 B3 » désignent la même chose). Reprise par check-data.py.
 function normalize(str) {
   return str
     .normalize("NFD")
     .replace(/[̀-ͯ]/g, "")
-    .trim()
     .toLowerCase()
-    .replace(/[-_]/g, " ")
-    .replace(/\s+/g, " ");
+    .replace(/[\s\-_./]+/g, "");
 }
 
 function isCorrectAnswer(inputText, vehicle) {

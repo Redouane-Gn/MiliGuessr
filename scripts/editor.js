@@ -7,6 +7,12 @@ let countries = [];
 let vehicles = [];
 let editingId = null;
 let pickedImageFiles = [];
+let saving = false;
+const imageUrls = new Map(); // chemin -> adresse locale : chaque photo n'est lue qu'une fois
+
+const IMAGE_EXTENSIONS = ["jpg", "jpeg", "jfif", "png", "webp", "avif", "gif"];
+const MAX_PHOTO_SIDE = 1600; // pixels
+const MAX_PHOTO_BYTES = 600 * 1000;
 
 const filters = { search: "", category: "", country: "" };
 
@@ -72,19 +78,27 @@ async function resolvePath(relativePath) {
 }
 
 async function readImageUrl(relativePath) {
+  if (imageUrls.has(relativePath)) return imageUrls.get(relativePath);
   try {
     const { dir, filename } = await resolvePath(relativePath);
     const file = await (await dir.getFileHandle(filename)).getFile();
-    return URL.createObjectURL(file);
+    imageUrls.set(relativePath, URL.createObjectURL(file));
+    return imageUrls.get(relativePath);
   } catch (err) {
     return null;
   }
+}
+
+function forgetImageUrl(relativePath) {
+  if (imageUrls.has(relativePath)) URL.revokeObjectURL(imageUrls.get(relativePath));
+  imageUrls.delete(relativePath);
 }
 
 async function deleteImageFile(relativePath) {
   try {
     const { dir, filename } = await resolvePath(relativePath);
     await dir.removeEntry(filename);
+    forgetImageUrl(relativePath);
   } catch (err) {
     // fichier déjà absent, on ignore
   }
@@ -110,6 +124,30 @@ async function fileExists(dir, filename) {
   }
 }
 
+// Allège une photo avant de l'enregistrer : 1600 px au plus, en JPEG. Une photo déjà légère,
+// un GIF ou un fichier que le navigateur ne sait pas redessiner est gardé tel quel.
+async function shrinkPhoto(file) {
+  const original = { file, ext: file.name.split(".").pop().toLowerCase() };
+  if (original.ext === "gif") return original;
+  try {
+    const bitmap = await createImageBitmap(file); // respecte l'orientation de l'appareil photo
+    const scale = Math.min(1, MAX_PHOTO_SIDE / Math.max(bitmap.width, bitmap.height));
+    if (scale === 1 && file.size <= MAX_PHOTO_BYTES) return original;
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.round(bitmap.width * scale);
+    canvas.height = Math.round(bitmap.height * scale);
+    const context = canvas.getContext("2d");
+    context.fillStyle = "#fff"; // le JPEG n'a pas de transparence
+    context.fillRect(0, 0, canvas.width, canvas.height);
+    context.imageSmoothingQuality = "high";
+    context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.85));
+    return blob && blob.size < file.size ? { file: blob, ext: "jpg" } : original;
+  } catch (err) {
+    return original;
+  }
+}
+
 // Écrit une photo dans img/<categorie>/ sous le premier nom libre (id, id-2, id-3...).
 // Un fichier existant n'est jamais écrasé : après le retrait d'une photo, ou entre deux
 // véhicules « x » et « x-2 », le nom suivant dans l'ordre peut déjà être pris.
@@ -128,6 +166,7 @@ async function saveImage(category, id, file, ext) {
   const writable = await fileHandle.createWritable();
   await writable.write(file);
   await writable.close();
+  forgetImageUrl(path);
   return path;
 }
 
@@ -181,7 +220,7 @@ async function connectFolder() {
     countries = await readJsonFile(scriptsDir, "countries.json");
     vehicles = await readJsonFile(scriptsDir, "vehicles.json");
   } catch (err) {
-    showFeedback("Dossier invalide : sélectionne le dossier IDENTIF (celui qui contient index.html, scripts/ et img/).", "error");
+    showFeedback("Dossier invalide : sélectionne le dossier du projet (celui qui contient index.html, scripts/ et img/).", "error");
     return;
   }
   dirHandle = handle;
@@ -265,7 +304,7 @@ function filteredVehicles() {
     .filter((v) => !filters.country || v.country === filters.country)
     .filter((v) => {
       if (!search) return true;
-      const haystack = normalize([v.name, v.id, ...(v.aliases || [])].join(" "));
+      const haystack = normalize([v.name, v.id, ...(v.aliases || [])].join("|"));
       return haystack.includes(search);
     })
     .sort((a, b) => a.name.localeCompare(b.name));
@@ -384,12 +423,18 @@ async function renderExistingImageGallery(vehicle) {
 }
 
 async function removeExistingImage(vehicle, path) {
+  if ((vehicle.images || []).length < 2) {
+    showFeedback("Un véhicule doit garder au moins une photo : ajoute d'abord la nouvelle.", "error");
+    return;
+  }
   if (!confirm("Supprimer cette photo ?")) return;
   const updated = { ...vehicle, images: (vehicle.images || []).filter((p) => p !== path) };
+  const before = vehicles;
   vehicles = vehicles.map((v) => (v.id === vehicle.id ? updated : v));
   try {
     await persistVehicles();
   } catch (err) {
+    vehicles = before;
     showFeedback("Erreur lors de l'enregistrement : " + err.message, "error");
     return;
   }
@@ -468,6 +513,19 @@ function closeForm() {
 
 async function handleFormSubmit(event) {
   event.preventDefault();
+  if (saving) return; // un second clic pendant la copie des photos créerait un doublon
+  const submit = document.getElementById("btn-submit-form");
+  saving = true;
+  submit.disabled = true;
+  try {
+    await saveForm();
+  } finally {
+    saving = false;
+    submit.disabled = false;
+  }
+}
+
+async function saveForm() {
   const name = document.getElementById("field-name").value.trim();
   let id = slugify(document.getElementById("field-id").value.trim() || name);
   const category = document.getElementById("field-category").value;
@@ -484,6 +542,19 @@ async function handleFormSubmit(event) {
   }
   id = uniqueId(id, editingId);
 
+  // Une réponse écrite ne doit désigner qu'un seul véhicule (même règle que check-data.py).
+  const taken = new Set(vehicles.filter((v) => v.id !== editingId).flatMap((v) => [v.name, ...(v.aliases || [])]).map(normalize));
+  const clash = [name, ...aliases].find((answer) => taken.has(normalize(answer)));
+  if (clash) {
+    showFeedback("« " + clash + " » désigne déjà un autre véhicule : choisis un autre nom ou alias.", "error");
+    return;
+  }
+  const unsupported = pickedImageFiles.find((file) => !IMAGE_EXTENSIONS.includes(file.name.split(".").pop().toLowerCase()));
+  if (unsupported) {
+    showFeedback("Les navigateurs n'affichent pas « " + unsupported.name + " » : utilise JPG, PNG, WEBP ou AVIF.", "error");
+    return;
+  }
+
   const previous = editingId ? vehicles.find((v) => v.id === editingId) : null;
   let images = previous ? [...(previous.images || [])] : [];
   const previousImages = [...images];
@@ -497,8 +568,8 @@ async function handleFormSubmit(event) {
     if (previous && (previous.category !== category || previous.id !== id)) {
       images = await copyImages(images, category, id, previous.id === id);
     }
-    for (const file of pickedImageFiles) {
-      const ext = (file.name.split(".").pop() || "jpg").toLowerCase();
+    for (const picked of pickedImageFiles) {
+      const { file, ext } = await shrinkPhoto(picked);
       images.push(await saveImage(category, id, file, ext));
     }
   } catch (err) {
@@ -511,6 +582,7 @@ async function handleFormSubmit(event) {
   const specs = readSpecFields();
   if (Object.keys(specs).length) vehicle.specs = specs;
 
+  const before = [...vehicles];
   if (previous) {
     vehicles = vehicles.map((v) => (v.id === editingId ? vehicle : v));
   } else {
@@ -520,27 +592,31 @@ async function handleFormSubmit(event) {
   try {
     await persistVehicles();
   } catch (err) {
+    vehicles = before;
     showFeedback("Erreur lors de l'enregistrement de vehicles.json : " + err.message, "error");
     return;
   }
   // Les anciens fichiers ne sont supprimés qu'une fois le nouvel état enregistré.
   await deleteUnusedImages(previousImages);
 
-  showFeedback((previous ? "Véhicule modifié : " : "Véhicule ajouté : ") + name + " (" + images.length + " photo" + (images.length > 1 ? "s" : "") + ")", "success");
+  showFeedback((previous ? "Véhicule modifié : " : "Véhicule ajouté : ") + name + " (" + images.length + " photo" + (images.length > 1 ? "s" : "") + ").", "success");
   closeForm();
   renderAll();
 }
 
 async function deleteVehicle(vehicle) {
-  if (!confirm('Supprimer "' + vehicle.name + '" ? (les images sur le disque ne sont pas supprimées)')) return;
+  if (!confirm('Supprimer « ' + vehicle.name + ' » ? (les images sur le disque ne sont pas supprimées)')) return;
+  const before = vehicles;
   vehicles = vehicles.filter((v) => v.id !== vehicle.id);
   try {
     await persistVehicles();
   } catch (err) {
+    vehicles = before;
     showFeedback("Erreur lors de l'enregistrement : " + err.message, "error");
     return;
   }
-  showFeedback("Véhicule supprimé : " + vehicle.name, "success");
+  if (editingId === vehicle.id) closeForm(); // sinon « Enregistrer » le recréerait
+  showFeedback("Véhicule supprimé : " + vehicle.name + ".", "success");
   renderAll();
 }
 

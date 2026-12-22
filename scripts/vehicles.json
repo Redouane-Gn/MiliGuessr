@@ -13,8 +13,7 @@
     ],
     "aliases": [
       "ah64",
-      "apache",
-      "AH-64"
+      "apache"
     ],
     "specs": {
       "armementPrincipal": "Canon 30 mm M230",
@@ -337,9 +336,7 @@
       "img/genie/bat-2-4.jpg",
       "img/genie/bat-2-5.jpg"
     ],
-    "aliases": [
-      "BAT2"
-    ],
+    "aliases": [],
     "specs": {
       "equipage": "2 (+ 6 sapeurs)",
       "masse": "39,7 t",
@@ -360,9 +357,7 @@
       "img/vbci/bmd-1-4.jpg",
       "img/vbci/bmd-1-5.jpg"
     ],
-    "aliases": [
-      "BMD1"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 73 mm 2A28 ; missile antichar 9M14 Malyutka",
       "armementSecondaire": "3 mitrailleuses 7,62 mm",
@@ -385,9 +380,7 @@
       "img/vbci/bmd-2-4.jpg",
       "img/vbci/bmd-2-5.jpg"
     ],
-    "aliases": [
-      "BMD2"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 30 mm 2A42 ; missiles antichars Konkurs",
       "armementSecondaire": "2 mitrailleuses 7,62 mm",
@@ -410,9 +403,7 @@
       "img/vbci/bmd-3-4.jpg",
       "img/vbci/bmd-3-5.jpg"
     ],
-    "aliases": [
-      "BMD3"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 30 mm 2A42 ; missiles antichars Konkurs ou Fagot",
       "armementSecondaire": "Lance-grenades 30 mm AGS-17 ; mitrailleuses 7,62 mm et 5,45 mm",
@@ -435,9 +426,7 @@
       "img/vbci/bmd-4-4.jpg",
       "img/vbci/bmd-4-5.jpg"
     ],
-    "aliases": [
-      "BMD4"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 100 mm 2A70 (tir de missiles) ; canon 30 mm 2A72",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -460,9 +449,7 @@
       "img/vbci/bmp-1-4.jpg",
       "img/vbci/bmp-1-5.jpg"
     ],
-    "aliases": [
-      "BMP1"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 73 mm 2A28 ; missile antichar 9M14 Malyutka",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -485,9 +472,7 @@
       "img/vbci/bmp-2-4.jpg",
       "img/vbci/bmp-2-5.jpg"
     ],
-    "aliases": [
-      "BMP2"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 30 mm 2A42 ; missiles antichars Fagot ou Konkurs",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -510,9 +495,7 @@
       "img/vbci/bmp-3-4.jpg",
       "img/vbci/bmp-3-5.jpg"
     ],
-    "aliases": [
-      "BMP3"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 100 mm 2A70 (tir de missiles) ; canon 30 mm 2A72",
       "armementSecondaire": "3 mitrailleuses 7,62 mm",
@@ -535,9 +518,7 @@
       "img/vbtt/bmr-600-4.jpg",
       "img/vbtt/bmr-600-5.jpg"
     ],
-    "aliases": [
-      "BMR600"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Mitrailleuse 12,7 mm, 7,62 mm ou lance-grenades 40 mm selon version",
       "equipage": "2 + 11 passagers",
@@ -578,7 +559,6 @@
       "img/reco/brdm-2.jpg",
       "img/reco/brdm-2-2.jpg",
       "img/reco/brdm-2-3.jpg",
-      "img/reco/brdm-2-4.jpg",
       "img/reco/brdm-2-5.jpg"
     ],
     "specs": {
@@ -590,9 +570,7 @@
       "autonomie": "750 km",
       "utilisateurs": "Russie, Ukraine et plus de 40 pays"
     },
-    "aliases": [
-      "BRDM2"
-    ]
+    "aliases": []
   },
   {
     "id": "brdm-2-at5",
@@ -649,9 +627,7 @@
       "img/reco/brm-1-4.jpg",
       "img/reco/brm-1-5.jpg"
     ],
-    "aliases": [
-      "BRM1"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 73 mm 2A28 Grom",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -674,9 +650,7 @@
       "img/reco/brm-3-4.jpg",
       "img/reco/brm-3-5.jpg"
     ],
-    "aliases": [
-      "BRM3"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 30 mm 2A72",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -699,9 +673,7 @@
       "img/vbtt/btr-60-4.jpg",
       "img/vbtt/btr-60-5.jpg"
     ],
-    "aliases": [
-      "BTR60"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Mitrailleuse 14,5 mm KPVT",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -724,9 +696,7 @@
       "img/vbtt/btr-70-4.jpg",
       "img/vbtt/btr-70-5.jpg"
     ],
-    "aliases": [
-      "BTR70"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Mitrailleuse 14,5 mm KPVT (ou 12,7 mm DShK)",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -749,9 +719,7 @@
       "img/vbtt/btr-80-4.jpg",
       "img/vbtt/btr-80-5.jpg"
     ],
-    "aliases": [
-      "BTR80"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Mitrailleuse 14,5 mm KPVT",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -774,9 +742,7 @@
       "img/vbtt/btr-80a-4.jpg",
       "img/vbtt/btr-80a-5.jpg"
     ],
-    "aliases": [
-      "BTR80A"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 30 mm 2A72",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -889,9 +855,7 @@
       "img/genie/gmz-3-4.jpg",
       "img/genie/gmz-3-5.jpg"
     ],
-    "aliases": [
-      "GMZ3"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Mitrailleuse 7,62 mm",
       "equipage": "3",
@@ -913,9 +877,7 @@
       "img/genie/imr-2-4.jpg",
       "img/genie/imr-2-5.jpg"
     ],
-    "aliases": [
-      "IMR2"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Mitrailleuse 12,7 mm NSV",
       "equipage": "2",
@@ -937,9 +899,7 @@
       "img/helicopteres/ka-50-4.jpg",
       "img/helicopteres/ka-50-5.jpg"
     ],
-    "aliases": [
-      "KA50"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 30 mm 2A42",
       "armementSecondaire": "12 missiles antichars Vikhr, roquettes 80 mm",
@@ -977,6 +937,12 @@
     "name": "LEOPARD 2 A5/6",
     "category": "chars",
     "country": "allemagne",
+    "aliases": [
+      "LEOPARD 2 A5",
+      "LEOPARD 2 A6",
+      "LEO 2 A5",
+      "LEO 2 A6"
+    ],
     "images": [
       "img/chars/leopard-2-a5-6.jpg",
       "img/chars/leopard-2-a5-6-2.jpg",
@@ -1096,9 +1062,7 @@
       "img/genie/mdk-2-4.jpg",
       "img/genie/mdk-2-5.jpg"
     ],
-    "aliases": [
-      "MDK2"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Aucun (excavatrice rotative montée sur tracteur AT-T)",
       "equipage": "2",
@@ -1165,8 +1129,7 @@
     ],
     "aliases": [
       "MI24",
-      "HIND",
-      "MI-24"
+      "HIND"
     ],
     "specs": {
       "armementPrincipal": "Mitrailleuse 12,7 mm Yak-B (ou canon 23/30 mm selon version)",
@@ -1192,8 +1155,7 @@
     ],
     "aliases": [
       "MI28",
-      "HAVOC",
-      "MI-28"
+      "HAVOC"
     ],
     "specs": {
       "armementPrincipal": "Canon 30 mm 2A42",
@@ -1238,9 +1200,7 @@
       "img/genie/mtu-72-4.jpg",
       "img/genie/mtu-72-5.jpg"
     ],
-    "aliases": [
-      "MTU72"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Aucun (pose un pont de 20 m)",
       "equipage": "2",
@@ -1310,9 +1270,7 @@
       "img/artillerie/plz-07-4.png",
       "img/artillerie/plz-07-5.jpg"
     ],
-    "aliases": [
-      "PLZ07"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Obusier 122 mm",
       "armementSecondaire": "Mitrailleuse 12,7 mm",
@@ -1335,9 +1293,7 @@
       "img/chars/pt-91-4.jpg",
       "img/chars/pt-91-5.jpg"
     ],
-    "aliases": [
-      "PT91"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 125 mm 2A46",
       "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
@@ -1360,9 +1316,7 @@
       "img/genie/pts-02-4.jpg",
       "img/genie/pts-02-5.jpg"
     ],
-    "aliases": [
-      "PTS02"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Aucun",
       "equipage": "2",
@@ -1405,9 +1359,7 @@
       "img/genie/pzm-4.jpg",
       "img/genie/pzm-5.jpg"
     ],
-    "aliases": [
-      "PZM2"
-    ],
+    "aliases": [],
     "specs": {
       "equipage": "2",
       "masse": "12,8 t",
@@ -1470,9 +1422,7 @@
       "img/chars/t-55-4.jpg",
       "img/chars/t-55-5.jpg"
     ],
-    "aliases": [
-      "T55"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon rayé 100 mm D-10T",
       "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm DShK",
@@ -1495,9 +1445,7 @@
       "img/chars/t-62-4.jpg",
       "img/chars/t-62-5.jpg"
     ],
-    "aliases": [
-      "T62"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon lisse 115 mm U-5TS",
       "armementSecondaire": "Mitrailleuse 7,62 mm PKT ; mitrailleuse 12,7 mm DShK (selon version)",
@@ -1516,7 +1464,7 @@
     "images": [
       "img/chars/t-64-4.jpg",
       "img/chars/t-64-5.jpg",
-      "img/chars/t-64-3.jpg",
+      "img/chars/t-64-3.webp",
       "img/chars/t-64-5.webp"
     ],
     "specs": {
@@ -1528,9 +1476,7 @@
       "autonomie": "500 km",
       "utilisateurs": "Ukraine, Russie, Ouzbékistan, RD Congo"
     },
-    "aliases": [
-      "T64"
-    ]
+    "aliases": []
   },
   {
     "id": "t-72",
@@ -1553,9 +1499,7 @@
       "autonomie": "500 km",
       "utilisateurs": "Russie, Ukraine, Syrie, Inde, Pologne, Iran et plus de 40 pays"
     },
-    "aliases": [
-      "T72"
-    ]
+    "aliases": []
   },
   {
     "id": "t-80",
@@ -1563,7 +1507,6 @@
     "category": "chars",
     "country": "russie",
     "images": [
-      "img/chars/t-80.jpg",
       "img/chars/t-80-2.jpg",
       "img/chars/t-80-3.jpg",
       "img/chars/t-80-4.jpg",
@@ -1578,9 +1521,7 @@
       "autonomie": "335 km",
       "utilisateurs": "Russie, Ukraine, Biélorussie, Kazakhstan, Ouzbékistan"
     },
-    "aliases": [
-      "T80"
-    ]
+    "aliases": []
   },
   {
     "id": "t-90",
@@ -1603,9 +1544,7 @@
       "autonomie": "550 km",
       "utilisateurs": "Russie, Inde, Algérie, Azerbaïdjan, Irak, Vietnam, Turkménistan, Arménie"
     },
-    "aliases": [
-      "T90"
-    ]
+    "aliases": []
   },
   {
     "id": "t-14",
@@ -1619,9 +1558,7 @@
       "img/chars/t-14-4.png",
       "img/chars/t-14-5.jpg"
     ],
-    "aliases": [
-      "T14"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon lisse 125 mm 2A82-1M (tourelle téléopérée)",
       "armementSecondaire": "Mitrailleuse 12,7 mm Kord ; mitrailleuse 7,62 mm",
@@ -1666,9 +1603,7 @@
       "img/genie/tmm-3-4.jpg",
       "img/genie/tmm-3-5.jpg"
     ],
-    "aliases": [
-      "TMM3"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Aucun (pont mécanisé de 4 travées de 10,5 m)",
       "equipage": "8 servants pour le pont complet (4 véhicules)",
@@ -1690,9 +1625,7 @@
       "img/genie/tmm-6-4.jpg",
       "img/genie/tmm-6-5.jpg"
     ],
-    "aliases": [
-      "TMM6"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Aucun (pont mécanisé)",
       "equipage": "2",
@@ -1710,12 +1643,10 @@
     "images": [
       "img/chars/ztz-98.jpg",
       "img/chars/ztz-98-2.jpg",
-      "img/chars/ztz-98-3.png",
-      "img/chars/ztz-98-4.png"
+      "img/chars/ztz-98-3.jpg",
+      "img/chars/ztz-98-4.jpg"
     ],
-    "aliases": [
-      "ZTZ98"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon lisse 125 mm",
       "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
@@ -1738,9 +1669,7 @@
       "img/chars/ztz-99-4.jpg",
       "img/chars/ztz-99-5.jpg"
     ],
-    "aliases": [
-      "ZTZ99"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon lisse 125 mm",
       "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
@@ -1788,7 +1717,7 @@
       "equipage": "7",
       "masse": "6,5 t (6,8 t en version automotrice)",
       "autonomie": "2 km en tir direct (5 km avec le missile 9M119, 12 km en tir explosif)",
-      "utilisateurs": "Russie, Ukraine, Viêt Nam, Mexique"
+      "utilisateurs": "Russie, Ukraine, Vietnam, Mexique"
     }
   },
   {
@@ -1868,8 +1797,7 @@
       "img/helicopteres/ah-1-cobra-5.jpg"
     ],
     "aliases": [
-      "AH-1",
-      "AH1"
+      "AH-1"
     ],
     "specs": {
       "armementPrincipal": "Canon 20 mm M197",
@@ -1915,8 +1843,7 @@
       "img/reco/amx-10-rc-5.jpg"
     ],
     "aliases": [
-      "AMX-10",
-      "AMX10"
+      "AMX-10"
     ],
     "specs": {
       "armementPrincipal": "Canon 105 mm F2 à moyenne pression",
@@ -2006,9 +1933,7 @@
       "img/vbtt/bmo-t-4.jpg",
       "img/vbtt/bmo-t-5.jpg"
     ],
-    "aliases": [
-      "BMOT"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Mitrailleuse 7,62 mm",
       "equipage": "2 + 7 passagers",
@@ -2253,7 +2178,6 @@
     ],
     "aliases": [
       "CH-47",
-      "CH47",
       "CHINOOK"
     ],
     "specs": {
@@ -2301,7 +2225,6 @@
     ],
     "aliases": [
       "MI-8",
-      "MI8",
       "HIP"
     ],
     "specs": {
@@ -2325,9 +2248,7 @@
       "img/avions/f-16-4.jpg",
       "img/avions/f-16-5.jpg"
     ],
-    "aliases": [
-      "F16"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 20 mm M61 Vulcan",
       "armementSecondaire": "Jusqu'à 7,7 t de missiles et bombes sur 9 points d'emport",
@@ -2350,9 +2271,7 @@
       "img/avions/f-35-4.jpg",
       "img/avions/f-35-5.webp"
     ],
-    "aliases": [
-      "F35"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 25 mm GAU-22/A (interne sur F-35A)",
       "armementSecondaire": "Missiles et bombes : 2,6 t en soute, jusqu'à 8,2 t au total avec les points externes",
@@ -2375,9 +2294,7 @@
       "img/avions/f-15-4.jpg",
       "img/avions/f-15-5.jpg"
     ],
-    "aliases": [
-      "F15"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 20 mm M61 Vulcan",
       "armementSecondaire": "Jusqu'à 7,3 t sur 9 points d'emport (missiles AIM-7, AIM-9, AIM-120) ; plus pour le F-15E",
@@ -2469,9 +2386,7 @@
       "img/avions/mig-29-4.jpg",
       "img/avions/mig-29-5.avif"
     ],
-    "aliases": [
-      "MIG29"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 30 mm GSh-30-1",
       "armementSecondaire": "Jusqu'à 4 t sur 7 points d'emport",
@@ -2494,9 +2409,7 @@
       "img/avions/su-27-4.jpg",
       "img/avions/su-27-5.jpg"
     ],
-    "aliases": [
-      "SU27"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 30 mm GSh-30-1",
       "armementSecondaire": "Jusqu'à 4,4 t de missiles sur 10 points d'emport",
@@ -2519,9 +2432,7 @@
       "img/avions/su-35-4.jpeg",
       "img/avions/su-35-5.jpg"
     ],
-    "aliases": [
-      "SU35"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 30 mm GSh-30-1",
       "armementSecondaire": "Jusqu'à 8 t sur 12 points d'emport",
@@ -2544,9 +2455,7 @@
       "img/avions/j-10-4.jpg",
       "img/avions/j-10-5.jpg"
     ],
-    "aliases": [
-      "J10"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 23 mm GSh-23",
       "armementSecondaire": "Jusqu'à 5,6 t sur 11 points d'emport",
@@ -2569,9 +2478,7 @@
       "img/armement-leger/ak-47-4.jpg",
       "img/armement-leger/ak-47-5.jpg"
     ],
-    "aliases": [
-      "AK47"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Fusil d'assaut 7,62 × 39 mm, chargeur 30 coups, cadence 600 coups/min",
       "masse": "3,47 kg (vide)",
@@ -2591,9 +2498,7 @@
       "img/armement-leger/aks-47-4.png",
       "img/armement-leger/aks-47-5.jpg"
     ],
-    "aliases": [
-      "AKS47"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Fusil d'assaut 7,62 × 39 mm à crosse repliable, chargeur 30 coups",
       "masse": "4,3 kg (vide)",
@@ -2631,9 +2536,7 @@
       "img/armement-leger/ak-74-3.png",
       "img/armement-leger/ak-74-4.jpg"
     ],
-    "aliases": [
-      "AK74"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Fusil d'assaut 5,45 × 39 mm, chargeur 30 coups, cadence 650 coups/min",
       "masse": "3,07 kg (vide)",
@@ -2672,9 +2575,7 @@
       "img/helicopteres/wz-10-2-3.jpg",
       "img/helicopteres/wz-10-2-4.jpg"
     ],
-    "aliases": [
-      "WZ10"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 23 mm PX-10A",
       "armementSecondaire": "Missiles air-sol HJ-8, HJ-9, AKD-10, roquettes 57 à 90 mm, missiles air-air TY-90",
@@ -2697,9 +2598,7 @@
       "img/helicopteres/wz-09-4.jpg",
       "img/helicopteres/wz-09-5.jpg"
     ],
-    "aliases": [
-      "WZ09"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "2 canons 23 mm (versions armées)",
       "armementSecondaire": "Missiles antichars HJ-8, roquettes, missiles air-air TY-90",
@@ -2789,9 +2688,7 @@
       "img/reco/ptl-02-4.jpg",
       "img/reco/ptl-02-5.jpg"
     ],
-    "aliases": [
-      "PTL02"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 100 mm",
       "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
@@ -2873,7 +2770,6 @@
     "country": "royaume-uni",
     "images": [
       "img/vbci/ajax.jpg",
-      "img/vbci/ajax-2.jpg",
       "img/vbci/ajax-3.jpg",
       "img/vbci/ajax-4.jpg",
       "img/vbci/ajax-5.jpg"
@@ -2898,8 +2794,7 @@
       "img/vbtt/bmp-boumerang-3.jpg"
     ],
     "aliases": [
-      "BOUMERANG",
-      "BMPBOUMERANG"
+      "BOUMERANG"
     ],
     "specs": {
       "armementPrincipal": "Tourelle Bumerang-BM : canon 30 mm 2A42 et missiles antichars Kornet (ou canon 57 mm sur tourelle Baïkal)",
@@ -2924,8 +2819,7 @@
     ],
     "aliases": [
       "KURGANETS-25",
-      "KURGANETS",
-      "KURGANETS25"
+      "KURGANETS"
     ],
     "specs": {
       "armementPrincipal": "Tourelleau téléopéré avec mitrailleuse 12,7 mm (version transport de troupes)",
@@ -2970,7 +2864,6 @@
       "img/vbtt/pandur.jpg",
       "img/vbtt/pandur-2.jpg",
       "img/vbtt/pandur-3.jpg",
-      "img/vbtt/pandur-4.jpg",
       "img/vbtt/pandur-5.jpg"
     ],
     "specs": {
@@ -2993,9 +2886,7 @@
       "img/vbci/t-15-3.jpg",
       "img/vbci/t-15-4.jpg"
     ],
-    "aliases": [
-      "T15"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Tourelle Bumerang-BM : canon 30 mm 2A42 et missiles antichars Kornet",
       "armementSecondaire": "Mitrailleuse 7,62 mm (12,7 mm selon version)",
@@ -3040,30 +2931,6 @@
     }
   },
   {
-    "id": "pmm-2",
-    "name": "PMM-2",
-    "category": "genie",
-    "country": "russie",
-    "images": [
-      "img/genie/pmm-2.jpg",
-      "img/genie/pmm-2-2.png",
-      "img/genie/pmm-2-3.png",
-      "img/genie/pmm-2-4.png",
-      "img/genie/pmm-2-5.jpg"
-    ],
-    "aliases": [
-      "PMM2"
-    ],
-    "specs": {
-      "armementPrincipal": "Aucun (bac automoteur amphibie)",
-      "equipage": "3",
-      "masse": "36 t",
-      "vitesse": "55 km/h sur route",
-      "autonomie": "500 km",
-      "utilisateurs": "Russie, Ukraine"
-    }
-  },
-  {
     "id": "m9-ace",
     "name": "M9 ACE",
     "category": "genie",
@@ -3099,9 +2966,7 @@
       "img/chars/ztd-05-4.jpg",
       "img/chars/ztd-05-5.jpg"
     ],
-    "aliases": [
-      "ZTD05"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 105 mm",
       "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
@@ -3124,9 +2989,7 @@
       "img/chars/type-10-4.jpg",
       "img/chars/type-10-5.jpg"
     ],
-    "aliases": [
-      "TYPE10"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 120 mm L44",
       "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
@@ -3216,7 +3079,6 @@
     ],
     "aliases": [
       "FV-433",
-      "FV433",
       "ABBOT"
     ],
     "specs": {
@@ -3321,9 +3183,7 @@
       "img/armement-leger/aks-74u-4.jpg",
       "img/armement-leger/aks-74u-5.jpg"
     ],
-    "aliases": [
-      "AKS74U"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Carabine courte 5,45 × 39 mm, chargeur 30 coups, cadence 700 coups/min",
       "masse": "2,7 kg (vide)",
@@ -3362,9 +3222,7 @@
       "img/armement-leger/type-56-4.jpg",
       "img/armement-leger/type-56-5.jpg"
     ],
-    "aliases": [
-      "TYPE56"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Fusil d'assaut 7,62 × 39 mm (copie chinoise de l'AK-47), chargeur 30 coups, cadence 650 coups/min",
       "masse": "3,8 kg (vide)",
@@ -3403,14 +3261,12 @@
       "img/armement-leger/amd-63-4.jpg",
       "img/armement-leger/amd-63-5.webp"
     ],
-    "aliases": [
-      "AMD63"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Fusil d'assaut 7,62 × 39 mm (version hongroise de l'AKM), chargeur 30 coups",
       "masse": "3,1 kg",
       "autonomie": "350 m",
-      "utilisateurs": "Hongrie (retiré) ; la famille AMD a été exportée (Afghanistan, Géorgie, Libye, Maroc, Syrie, Viêt Nam…)"
+      "utilisateurs": "Hongrie (retiré) ; la famille AMD a été exportée (Afghanistan, Géorgie, Libye, Maroc, Syrie, Vietnam…)"
     }
   },
   {
@@ -3490,7 +3346,6 @@
     ],
     "aliases": [
       "SA-6",
-      "SA6",
       "GAINFUL"
     ],
     "specs": {
@@ -3516,7 +3371,6 @@
     ],
     "aliases": [
       "SA-8",
-      "SA8",
       "GECKO"
     ],
     "specs": {
@@ -3542,7 +3396,6 @@
     ],
     "aliases": [
       "SA-11",
-      "SA11",
       "GADFLY"
     ],
     "specs": {
@@ -3563,12 +3416,10 @@
       "img/autres/bm-21.jpg",
       "img/autres/bm-21-2.jpeg",
       "img/autres/bm-21-3.jpg",
-      "img/autres/bm-21-4.png",
+      "img/autres/bm-21-4.jpg",
       "img/autres/bm-21-5.jpg"
     ],
-    "aliases": [
-      "BM21"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "40 tubes de 122 mm (système Grad)",
       "equipage": "3",
@@ -3590,9 +3441,7 @@
       "img/autres/bm-30-4.jpeg",
       "img/autres/bm-30-5.jpg"
     ],
-    "aliases": [
-      "BM30"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "12 tubes de 300 mm (système Smerch)",
       "equipage": "3",
@@ -3614,9 +3463,7 @@
       "img/autres/rm-70-4.jpg",
       "img/autres/rm-70-5.jpg"
     ],
-    "aliases": [
-      "RM70"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "40 tubes de 122 mm (+ 40 roquettes de rechargement)",
       "armementSecondaire": "Mitrailleuse 7,62 mm vz. 59",
@@ -3641,7 +3488,6 @@
     ],
     "aliases": [
       "MQ-9",
-      "MQ9",
       "REAPER"
     ],
     "specs": {
@@ -3733,8 +3579,7 @@
       "img/autres/rq-20-puma-5.jpg"
     ],
     "aliases": [
-      "RQ-20",
-      "RQ20"
+      "RQ-20"
     ],
     "specs": {
       "armementPrincipal": "Reconnaissance (caméras jour/nuit)",
@@ -3759,7 +3604,6 @@
     ],
     "aliases": [
       "RQ-11",
-      "RQ11",
       "RAVEN"
     ],
     "specs": {
@@ -3783,9 +3627,7 @@
       "img/autres/orlan-10-4.jpg",
       "img/autres/orlan-10-5.jpg"
     ],
-    "aliases": [
-      "ORLAN10"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Reconnaissance, réglage d'artillerie, guerre électronique",
       "equipage": "Aucun à bord",
@@ -3807,9 +3649,7 @@
       "img/autres/leleka-100-4.avif",
       "img/autres/leleka-100-5.jpg"
     ],
-    "aliases": [
-      "LELEKA100"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Reconnaissance",
       "equipage": "Aucun à bord (lancé à la main)",
@@ -4041,9 +3881,7 @@
       "img/autres/tos-1-4.jpg",
       "img/autres/tos-1-5.jpg"
     ],
-    "aliases": [
-      "TOS1"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "30 tubes de 220 mm à roquettes thermobariques (24 sur TOS-1A)",
       "equipage": "3",
@@ -4065,9 +3903,7 @@
       "img/chars/pt-76-4.jpg",
       "img/chars/pt-76-5.jpg"
     ],
-    "aliases": [
-      "PT76"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 76,2 mm D-56T",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -4090,9 +3926,7 @@
       "img/chars/t-64-bv-4.jpg",
       "img/chars/t-64-bv-5.jpg"
     ],
-    "aliases": [
-      "T64 BV"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon lisse 125 mm 2A46 (tir de missiles)",
       "armementSecondaire": "Mitrailleuse 7,62 mm ; mitrailleuse 12,7 mm",
@@ -4135,9 +3969,7 @@
       "img/chars/bmpt2-3.jpg",
       "img/chars/bmpt-2-4.jpg"
     ],
-    "aliases": [
-      "BMPT2"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "2 canons 30 mm 2A42 ; 4 lance-missiles antichars Ataka-T 130 mm",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -4159,9 +3991,7 @@
       "img/chars/bmpt-72-3.jpg",
       "img/chars/bmpt-72-4.webp"
     ],
-    "aliases": [
-      "BMPT72"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "2 canons 30 mm 2A42 ; 4 lance-missiles antichars Ataka-T 130 mm",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -4273,9 +4103,7 @@
       "img/vbtt/wz-551-4.jpg",
       "img/vbtt/wz-551-5.jpg"
     ],
-    "aliases": [
-      "WZ551"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 25 mm (ZSL-92) ; 12,7 mm ou 30 mm selon version",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -4298,9 +4126,7 @@
       "img/vbci/zbd-05-4.webp",
       "img/vbci/zbd-05-5.jpg"
     ],
-    "aliases": [
-      "ZBD05"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 30 mm ; missile antichar HJ-73",
       "armementSecondaire": "Mitrailleuse 7,62 mm",
@@ -4323,9 +4149,7 @@
       "img/vbci/zbd-04-4.jpg",
       "img/vbci/zbd-04-5.jpg"
     ],
-    "aliases": [
-      "ZBD04"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 100 mm ; canon automatique 30 mm",
       "armementSecondaire": "Mitrailleuse 7,62 mm ; missiles antichars HJ-8 ou HJ-10 (versions AT)",
@@ -4390,7 +4214,6 @@
     "images": [
       "img/chars/type-85-2.jpg",
       "img/chars/type-85-2-2.jpg",
-      "img/chars/type-85-2-3.jpg",
       "img/chars/type-85-2-4.jpg",
       "img/chars/type-85-2-5.webp"
     ],
@@ -4403,9 +4226,7 @@
       "autonomie": "500 km",
       "utilisateurs": "Pakistan, Ouganda"
     },
-    "aliases": [
-      "TYPE85"
-    ]
+    "aliases": []
   },
   {
     "id": "ztz-96",
@@ -4415,12 +4236,9 @@
     "images": [
       "img/chars/ztz-96.jpg",
       "img/chars/ztz-96-2.jpg",
-      "img/chars/ztz-96-3.jpg",
-      "img/chars/ztz-96-4.jpg"
+      "img/chars/ztz-96-3.jpg"
     ],
-    "aliases": [
-      "ZTZ96"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon lisse 125 mm",
       "armementSecondaire": "Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm",
@@ -4616,9 +4434,7 @@
       "img/vbci/lav-25-4.jpg",
       "img/vbci/lav-25-5.jpg"
     ],
-    "aliases": [
-      "LAV25"
-    ],
+    "aliases": [],
     "specs": {
       "armementPrincipal": "Canon 25 mm M242 Bushmaster",
       "armementSecondaire": "2 mitrailleuses 7,62 mm M240",
@@ -4737,8 +4553,7 @@
       "img/autres/shturm-s-5.jpg"
     ],
     "aliases": [
-      "SHTURM",
-      "SHTURMS"
+      "SHTURM"
     ],
     "specs": {
       "armementPrincipal": "Missiles antichars 9M114 Shturm (AT-6)",
@@ -4919,15 +4734,14 @@
     ],
     "aliases": [
       "2A29",
-      "MT-12",
-      "MT12"
+      "MT-12"
     ],
     "specs": {
       "armementPrincipal": "Canon lisse remorqué 100 mm (tir du missile 9K117 Kastet)",
       "equipage": "6",
       "masse": "3,1 t",
       "autonomie": "3 km en tir direct (8,2 km en tir indirect)",
-      "utilisateurs": "Russie, Ukraine, Algérie, Bulgarie, Géorgie, Kazakhstan, Syrie, Viêt Nam et d'autres pays"
+      "utilisateurs": "Russie, Ukraine, Algérie, Bulgarie, Géorgie, Kazakhstan, Syrie, Vietnam et d'autres pays"
     }
   },
   {
@@ -4945,8 +4759,7 @@
     "aliases": [
       "KRIZANTEMA-S",
       "KRIZANTEMA",
-      "KHRIZANTEMA",
-      "KHRIZANTEMAS"
+      "KHRIZANTEMA"
     ],
     "specs": {
       "armementPrincipal": "Missiles antichars 9M123 Khrizantema (2 en position de tir)",
@@ -4970,8 +4783,7 @@
       "img/chars/leopard-2-a7-5.webp"
     ],
     "aliases": [
-      "LEO 2 A7",
-      "LEOPARD 2A7"
+      "LEO 2 A7"
     ],
     "specs": {
       "armementPrincipal": "Canon 120 mm L55",
@@ -5017,8 +4829,7 @@
       "img/helicopteres/mi-35-hind-5.jpeg"
     ],
     "aliases": [
-      "MI-35",
-      "MI35"
+      "MI-35"
     ],
     "specs": {
       "armementPrincipal": "Canon 23 mm GSh-23V (tourelle)",
@@ -5044,7 +4855,6 @@
     ],
     "aliases": [
       "MI-26",
-      "MI26",
       "HALO"
     ],
     "specs": {
@@ -5070,9 +4880,7 @@
     ],
     "aliases": [
       "UH-60",
-      "UH60",
-      "BLACK HAWK",
-      "BLACKHAWK"
+      "BLACK HAWK"
     ],
     "specs": {
       "armementPrincipal": "2 mitrailleuses de sabord 7,62 mm (M240 ou Minigun) ou 12,7 mm",
@@ -5098,7 +4906,6 @@
     ],
     "aliases": [
       "CH-53",
-      "CH53",
       "SEA STALLION"
     ],
     "specs": {
@@ -5147,7 +4954,6 @@
     ],
     "aliases": [
       "SA-18",
-      "SA18",
       "GROUSE",
       "IGLA"
     ],

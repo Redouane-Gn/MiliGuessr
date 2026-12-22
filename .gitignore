@@ -2,3 +2,6 @@
 Thumbs.db
 dist/
 .claude/
+thumbs/
+# Essais d'interface : restent sur la machine, ni commités ni publiés.
+maquettes/

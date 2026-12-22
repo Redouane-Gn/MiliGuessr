@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Vérifie la cohérence des données de MiliGuessr (vehicles.json, catégories, pays, photos, mode CEITO).
+"""Vérifie la cohérence des données de MiliGuessr (vehicles.json, catégories, pays, photos).
 
 Usage : python scripts/check-data.py
 Code de sortie 1 s'il y a au moins une ERREUR (le déploiement GitHub Pages est alors bloqué),
 0 sinon. Les AVERTISSEMENTS sont affichés mais ne bloquent rien.
 """
+import hashlib
 import json
 import os
 import re
@@ -29,9 +30,8 @@ def load(path):
 
 def norm(text):  # identique à normalize() de scripts/utils.js
     text = unicodedata.normalize("NFD", text)
-    text = re.sub("[̀-ͯ]", "", text).strip().lower()
-    text = re.sub(r"[-_]", " ", text)
-    return re.sub(r"\s+", " ", text)
+    text = re.sub("[̀-ͯ]", "", text).lower()
+    return re.sub(r"[\s\-_./]+", "", text)
 
 
 errors = defaultdict(list)
@@ -113,6 +113,17 @@ for path, owners in photo_owner.items():
     if len(owners) > 1:
         warnings["photo partagée entre véhicules"].append(f"{path}: {sorted(owners)}")
 
+# Deux fichiers différents mais identiques sur deux véhicules : la question devient ambiguë.
+contents = defaultdict(set)
+for v in vehicles:
+    for path in v.get("images") or []:
+        if os.path.isfile(path):
+            with open(path, "rb") as f:
+                contents[hashlib.md5(f.read()).hexdigest()].add((v.get("id"), path))
+for copies in contents.values():
+    if len({vid for vid, _ in copies}) > 1:
+        warnings["photo identique sur deux véhicules"].append(" = ".join(sorted(path for _, path in copies)))
+
 # Une réponse écrite ne doit valoir que pour un seul véhicule.
 forms = defaultdict(set)
 for v in vehicles:
@@ -122,23 +133,6 @@ for form, owners in sorted(forms.items()):
     if len(owners) > 1:
         errors["réponse ambiguë (valable pour plusieurs véhicules)"].append(f"'{form}' -> {sorted(owners)}")
 
-# Mode CEITO : ids existants, sans doublon, et option « toute la liste » à jour.
-with open("scripts/nav.js", encoding="utf-8") as f:
-    block = re.search(r"CEITO_VEHICLE_IDS = \[(.*?)\];", f.read(), re.S).group(1)
-ceito = re.findall(r'"([^"]+)"', block)
-for cid in ceito:
-    if cid not in ids:
-        errors["CEITO : identifiant introuvable"].append(cid)
-for cid, count in Counter(ceito).items():
-    if count > 1:
-        errors["CEITO : identifiant en double"].append(cid)
-with open("index.html", encoding="utf-8") as f:
-    option = re.search(r'<option value="(\d+)">\d+ \(toute la liste\)', f.read())
-if not option or int(option.group(1)) != len(ceito):
-    errors["CEITO : l'option « toute la liste » de index.html ne vaut pas " + str(len(ceito))].append(
-        option.group(1) if option else "option absente"
-    )
-
 # Photos présentes sur le disque mais utilisées par aucun véhicule.
 on_disk = [os.path.join(d, f).replace("\\", "/") for d, _, files in os.walk("img") for f in files]
 for path in sorted(on_disk):
@@ -146,7 +140,7 @@ for path in sorted(on_disk):
         warnings["photo orpheline (aucun véhicule ne l'utilise)"].append(path)
 
 print(f"{len(vehicles)} véhicules, {sum(len(v.get('images') or []) for v in vehicles)} photos, "
-      f"{len(category_ids)} catégories, {len(country_ids)} pays, CEITO : {len(ceito)} véhicules")
+      f"{len(category_ids)} catégories, {len(country_ids)} pays")
 
 
 def report(title, groups):

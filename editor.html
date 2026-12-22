@@ -8,7 +8,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Archivo:ital,wght@0,400;0,600;0,700;0,800;1,600&family=IBM+Plex+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="style/style.css">
 <link rel="stylesheet" href="style/editor.css">
 </head>
 <body>
@@ -17,14 +16,14 @@
       <span class="eyebrow">Accès administrateur — local uniquement</span>
       <h1 class="wordmark wordmark--sm">Éditeur</h1>
       <p class="subhead">Ajoute, modifie ou supprime des véhicules et leurs images, directement dans le projet.</p>
-      <a href="index.html" class="editor-link">← Retour au test</a>
+      <a href="index.html" class="editor-link">← Retour au quiz</a>
     </header>
 
     <p id="editor-feedback" class="feedback hidden"></p>
 
     <div id="connect-panel" class="connect-panel">
-      <button id="btn-connect" class="btn-primary" style="width:auto; padding:0 1.5rem;">📁 Connecter le dossier IDENTIF</button>
-      <p class="connect-status">Ouvre cette page via <code>http://localhost:8000/editor.html</code> (pas en double-cliquant sur le fichier), avec Chrome ou Edge. Choisis ensuite le dossier <strong>IDENTIF</strong> (celui qui contient <code>index.html</code>, <code>scripts/</code> et <code>img/</code>).</p>
+      <button id="btn-connect" class="btn-primary" style="width:auto; padding:0 1.5rem;">📁 Connecter le dossier du projet</button>
+      <p class="connect-status">Ouvre cette page via <code>http://localhost:8000/editor.html</code> (pas en double-cliquant sur le fichier), avec Chrome ou Edge. Choisis ensuite le dossier du projet (celui qui contient <code>index.html</code>, <code>scripts/</code> et <code>img/</code>).</p>
     </div>
 
     <div id="editor-body" class="hidden">
@@ -76,8 +75,8 @@
               <select id="field-country"></select>
             </div>
             <div class="form-field form-field--full">
-              <label for="field-aliases">Alias (séparés par des virgules, optionnel)</label>
-              <input type="text" id="field-aliases" placeholder="ex : m4, m4a1">
+              <label for="field-aliases">Alias (séparés par des virgules, optionnels)</label>
+              <input type="text" id="field-aliases" placeholder="ex. : m4, m4a1">
             </div>
             <div class="form-field form-field--full">
               <label>Photos existantes</label>
@@ -88,34 +87,34 @@
               <input type="file" id="field-image" accept="image/*" multiple>
               <div id="new-image-previews" class="image-gallery"></div>
             </div>
-            <h4 class="form-section-title form-field--full">Caractéristiques (optionnel, affichées dans la Révision)</h4>
+            <h4 class="form-section-title form-field--full">Caractéristiques (optionnelles, affichées dans la Révision)</h4>
             <div class="form-field form-field--full">
               <label for="field-spec-armementPrincipal">Armement principal</label>
-              <input type="text" id="field-spec-armementPrincipal" data-spec="armementPrincipal" placeholder="ex : Canon 120 mm">
+              <input type="text" id="field-spec-armementPrincipal" data-spec="armementPrincipal" placeholder="ex. : Canon 120 mm">
             </div>
             <div class="form-field form-field--full">
               <label for="field-spec-armementSecondaire">Armement secondaire</label>
-              <input type="text" id="field-spec-armementSecondaire" data-spec="armementSecondaire" placeholder="ex : Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm">
+              <input type="text" id="field-spec-armementSecondaire" data-spec="armementSecondaire" placeholder="ex. : Mitrailleuse 12,7 mm ; mitrailleuse 7,62 mm">
             </div>
             <div class="form-field">
               <label for="field-spec-equipage">Équipage</label>
-              <input type="text" id="field-spec-equipage" data-spec="equipage" placeholder="ex : 3">
+              <input type="text" id="field-spec-equipage" data-spec="equipage" placeholder="ex. : 3">
             </div>
             <div class="form-field">
               <label for="field-spec-masse">Masse</label>
-              <input type="text" id="field-spec-masse" data-spec="masse" placeholder="ex : 57 t">
+              <input type="text" id="field-spec-masse" data-spec="masse" placeholder="ex. : 57 t">
             </div>
             <div class="form-field">
               <label for="field-spec-vitesse">Vitesse max.</label>
-              <input type="text" id="field-spec-vitesse" data-spec="vitesse" placeholder="ex : 72 km/h">
+              <input type="text" id="field-spec-vitesse" data-spec="vitesse" placeholder="ex. : 72 km/h">
             </div>
             <div class="form-field">
               <label for="field-spec-autonomie">Autonomie / portée</label>
-              <input type="text" id="field-spec-autonomie" data-spec="autonomie" placeholder="ex : 550 km">
+              <input type="text" id="field-spec-autonomie" data-spec="autonomie" placeholder="ex. : 550 km">
             </div>
             <div class="form-field form-field--full">
               <label for="field-spec-utilisateurs">Utilisateurs</label>
-              <input type="text" id="field-spec-utilisateurs" data-spec="utilisateurs" placeholder="ex : France, Émirats arabes unis, Jordanie">
+              <input type="text" id="field-spec-utilisateurs" data-spec="utilisateurs" placeholder="ex. : France, Émirats arabes unis, Jordanie">
             </div>
           </div>
           <div class="form-actions">

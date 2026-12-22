@@ -1,8 +1,8 @@
-$root = Split-Path -Parent $PSScriptRoot
+﻿$root = Split-Path -Parent $PSScriptRoot
 $listener = New-Object System.Net.HttpListener
 $listener.Prefixes.Add("http://localhost:8000/")
 $listener.Start()
-Write-Host "Serving $root on http://localhost:8000/ (Ctrl+C pour arrêter)"
+Write-Host "Serveur lancé sur http://localhost:8000/ depuis $root (Ctrl+C pour arrêter)"
 
 $mime = @{
   ".html" = "text/html"; ".css" = "text/css"; ".js" = "application/javascript";
@@ -31,7 +31,7 @@ while ($listener.IsListening) {
       $res.StatusCode = 404
     }
   } catch {
-    # Client disconnecté ou autre erreur transitoire : on ignore et on continue de servir.
+    # Client déconnecté ou autre erreur transitoire : on ignore et on continue de servir.
   } finally {
     try { $res.OutputStream.Close() } catch {}
   }
